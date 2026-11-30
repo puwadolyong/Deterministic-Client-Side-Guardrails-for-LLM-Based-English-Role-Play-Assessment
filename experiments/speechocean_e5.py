@@ -1,6 +1,6 @@
 """E5, real learner speech. The stratified sample of 100 SpeechOcean762 test recordings (non-native English read
-speech with expert sentence- and word-level scores) used in the authors' companion study (rev_e5_speechocean.py,
-random.Random(42), 33 low / 33 mid / 34 high accuracy, balanced adult/youth) is sent to each model as a voice turn of
+speech with expert sentence- and word-level scores), drawn with
+random.Random(42) (33 low / 33 mid / 34 high accuracy, balanced adult/youth), is sent to each model as a voice turn of
 the application's free-conversation scene, exactly as speech_e4.py sends a turn. The guard's utterance u is the
 model's transcription; the reference is the prompted text. Raw responses: results/e5_calls[_model].jsonl.
 
@@ -35,7 +35,7 @@ lock = threading.Lock()
 
 
 def sample():
-    """The companion study's selection, reproduced step for step (same seed, same order of draws)."""
+    """The stratified selection, reproduced step for step (same seed, same order of draws)."""
     import pyarrow.parquet as pq
     rows = pq.read_table(PARQUET).to_pylist()
     rng = random.Random(42)
