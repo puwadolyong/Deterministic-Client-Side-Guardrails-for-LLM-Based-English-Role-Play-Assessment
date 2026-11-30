@@ -37,12 +37,13 @@ the labels in the paper:
 | E4 | Second model as validator | `validator_e6.py` | `results/e6_judge.jsonl` | `results/e6_summary.json` |
 | E5 | Synthesized speech | `synth_sapi.ps1`, `speech_e4.py` | `results/e4_calls*.jsonl` | `results/e4_summary.json` |
 | E6 | Real learner speech (SpeechOcean762) | `speechocean_e5.py` | `results/e5_calls*.jsonl`, `results/e5_sample.json` | `results/e5_summary.json` |
+| E7 | E1 and E2 with a second provider (OpenAI gpt-6.1-terra, gpt-6-luna) | `openai_e7.py` | `results/e7_e1_calls_*.jsonl`, `results/e7_e2_calls_*.jsonl` | `results/e7_summary.json` |
 
 Further analyses: `sensitivity.py` (threshold sweep, `results/sensitivity.json`), `ci_extra.py` (confidence
 intervals for E3–E6, `results/ci_extra.json`), and `review_extra.py` (V4 by utterance type, the score condition of R4,
 R5 decision paths, resampling baseline, short sentences of SpeechOcean762; `results/review_extra.json`).
-In every `*_calls*.jsonl` file, files without a model suffix hold `gemini-3.6-flash` and files with the suffix
-`gemini-3.5-flash-lite` hold the lite model.
+In the Gemini `*_calls*.jsonl` files, files without a model suffix hold `gemini-3.6-flash` and files with the suffix
+`gemini-3.5-flash-lite` hold the lite model; the E7 files name their OpenAI model.
 
 ## Reproducing the analyses (no API calls)
 
@@ -58,6 +59,7 @@ python baseline_repair.py analyze  # E3
 python validator_e6.py analyze     # E4
 python speech_e4.py analyze        # E5
 python speechocean_e5.py analyze   # E6
+python openai_e7.py analyze        # E7
 python ci_extra.py                 # confidence intervals for E3-E6
 python review_extra.py             # additional analyses (needs the SpeechOcean762 test split, see below)
 ```
@@ -71,7 +73,8 @@ The live scripts call the Gemini API (`generateContent`, v1beta) with the applic
 (`coach_prompt_body.txt`), response schema (`exp_common.py`), and scenarios at commit `204cd21`
 (`snapshot/BuiltInScenarios_204cd21.cs`). Set `GEMINI_API_KEY`, or put the key in `experiments/gemini.key`
 (git-ignored). Responses are nondeterministic and hosted models change, so a rerun will not reproduce the recorded
-responses exactly; the analyses above use the recorded ones.
+responses exactly; the analyses above use the recorded ones. E7 calls the OpenAI Chat Completions API with the same
+instruction and the schema in strict form; set `OPENAI_API_KEY`.
 
 ```bash
 python runs.py e1 gemini-3.6-flash 5
@@ -81,6 +84,8 @@ python validator_e6.py run
 powershell -File synth_sapi.ps1               # Windows only: writes audio_sapi/ with the built-in voices
 python speech_e4.py run gemini-3.6-flash 3
 python speechocean_e5.py run gemini-3.6-flash 3
+python openai_e7.py run gpt-6.1-terra e1 3
+python openai_e7.py run gpt-6-luna e2 3
 ```
 
 **SpeechOcean762.** E6 and part of `review_extra.py` read the test split of SpeechOcean762 (Zhang et al., Interspeech
