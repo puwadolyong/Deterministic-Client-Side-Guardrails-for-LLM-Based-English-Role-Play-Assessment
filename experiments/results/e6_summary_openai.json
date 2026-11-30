@@ -1,0 +1,109 @@
+{
+ "trials": 3,
+ "judges": {
+  "gpt-6.1-terra": {
+   "requests": 768,
+   "flagged_trials": 384,
+   "conforming_trials": 384,
+   "parse_failures": 0,
+   "detected_pct": 95.83333333333334,
+   "false_alarm_pct": 14.84375,
+   "by_violation": {
+    "V3": {
+     "n": 48,
+     "detected_pct": 100.0,
+     "named_pct": 100.0
+    },
+    "V4": {
+     "n": 327,
+     "detected_pct": 97.55351681957187,
+     "named_pct": 97.55351681957187
+    },
+    "V6": {
+     "n": 51,
+     "detected_pct": 84.31372549019608,
+     "named_pct": 82.35294117647058
+    }
+   },
+   "false_alarm_by_class": {
+    "A": 19.791666666666664,
+    "B": 12.5,
+    "C": 23.958333333333336,
+    "D": 3.125
+   },
+   "false_alarm_problems": {
+    "objective_not_earned": 28,
+    "correction_replaces_sentence": 23
+   },
+   "false_alarm_kinds": {
+    "unverified_semantic": 34,
+    "fragment_expansion": 23
+   },
+   "verdict_unanimous_pct": 97.65625,
+   "ms_median": 2807.115999999951,
+   "ms_p90": 3692.9998699999514,
+   "prompt_tokens_median": 1780.0,
+   "detected_ci": [
+    92.44791666666666,
+    98.69791666666666
+   ],
+   "false_alarm_ci": [
+    9.114583333333332,
+    21.09375
+   ]
+  },
+  "gpt-6-luna": {
+   "requests": 768,
+   "flagged_trials": 384,
+   "conforming_trials": 384,
+   "parse_failures": 0,
+   "detected_pct": 98.69791666666666,
+   "false_alarm_pct": 16.40625,
+   "by_violation": {
+    "V3": {
+     "n": 48,
+     "detected_pct": 100.0,
+     "named_pct": 70.83333333333334
+    },
+    "V4": {
+     "n": 327,
+     "detected_pct": 99.69418960244649,
+     "named_pct": 98.77675840978594
+    },
+    "V6": {
+     "n": 51,
+     "detected_pct": 92.15686274509804,
+     "named_pct": 92.15686274509804
+    }
+   },
+   "false_alarm_by_class": {
+    "A": 11.458333333333332,
+    "B": 28.125,
+    "C": 17.708333333333336,
+    "D": 8.333333333333332
+   },
+   "false_alarm_problems": {
+    "objective_not_earned": 39,
+    "correction_replaces_sentence": 26,
+    "correction_with_high_score": 1
+   },
+   "false_alarm_kinds": {
+    "unverified_semantic": 44,
+    "fragment_expansion": 17,
+    "contradicted_by_payload": 2
+   },
+   "verdict_unanimous_pct": 94.921875,
+   "ms_median": 1707.4495499996374,
+   "ms_p90": 2383.6679600000025,
+   "prompt_tokens_median": 1780.0,
+   "detected_ci": [
+    96.875,
+    100.0
+   ],
+   "false_alarm_ci": [
+    10.9375,
+    22.65625
+   ]
+  }
+ }
+}

@@ -128,17 +128,19 @@ def run(workers=6):
 LOCK = threading.Lock()
 
 
-def analyze():
+def analyze(out_file=None, judges=None, summary="e6_summary.json"):
+    out_file = out_file or OUT
+    judges = judges or MODELS
     global SRC
     fl, co = payload_set()
     SRC = {(it["exp"], it["src_key"]): it for it in fl + co}
     recs = {}
-    for l in open(OUT, encoding="utf-8"):
+    for l in open(out_file, encoding="utf-8"):
         if l.strip():
             r = json.loads(l)
             recs[r["key"]] = r
     out = {"trials": TRIALS, "judges": {}}
-    for judge in MODELS:
+    for judge in judges:
         R = [r for r in recs.values() if r["judge"] == judge and r["verdict_raw"]]
         flag, conf = [r for r in R if r["violations"]], [r for r in R if not r["violations"]]
         res = {"requests": len(R), "flagged_trials": len(flag), "conforming_trials": len(conf)}
@@ -196,7 +198,7 @@ def analyze():
         res["ms_p90"] = float(np.quantile([r["ms"] for r in R], 0.9))
         res["prompt_tokens_median"] = float(np.median([r["prompt_tokens"] for r in R]))
         out["judges"][judge] = res
-    json.dump(out, open(os.path.join(RES, "e6_summary.json"), "w"), indent=1)
+    json.dump(out, open(os.path.join(RES, summary), "w"), indent=1)
     print(json.dumps(out, indent=1))
 
 

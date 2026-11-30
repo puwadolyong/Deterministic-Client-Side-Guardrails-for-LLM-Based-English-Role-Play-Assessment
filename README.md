@@ -34,10 +34,12 @@ the labels in the paper:
 | E1 | 256 scripted utterances, typed, repeated | `runs.py e1`, `analyze.py` | `results/e1_calls*.jsonl` | `results/summary.json` |
 | E2 | Objective tracking, 90 probes in dialogue | `runs.py e2`, `analyze.py` | `results/e2_calls*.jsonl`, `results/e2_paths.json` | `results/summary.json` |
 | E3 | Repair by re-prompting | `baseline_repair.py` | `results/e3_repair.jsonl` | `results/e3_summary.json` |
-| E4 | Second model as validator | `validator_e6.py` | `results/e6_judge.jsonl` | `results/e6_summary.json` |
+| E4 | Second model as validator (Gemini judges) | `validator_e6.py` | `results/e6_judge.jsonl` | `results/e6_summary.json` |
+| E4 | Second model as validator (OpenAI judges) | `judge_openai.py` | `results/e6_judge_openai.jsonl` | `results/e6_summary_openai.json` |
 | E5 | Synthesized speech | `synth_sapi.ps1`, `speech_e4.py` | `results/e4_calls*.jsonl` | `results/e4_summary.json` |
 | E6 | Real learner speech (SpeechOcean762) | `speechocean_e5.py` | `results/e5_calls*.jsonl`, `results/e5_sample.json` | `results/e5_summary.json` |
 | E7 | E1 and E2 with a second provider (OpenAI gpt-6.1-terra, gpt-6-luna) | `openai_e7.py` | `results/e7_e1_calls_*.jsonl`, `results/e7_e2_calls_*.jsonl` | `results/e7_summary.json` |
+| E8 | Short sentences, four-word phrases, sentences with several errors (`probes_e8.json`), four models | `e8_short.py` | `results/e8_calls_*.jsonl` | `results/e8_summary.json` |
 
 Further analyses: `sensitivity.py` (threshold sweep, `results/sensitivity.json`), `ci_extra.py` (confidence
 intervals for E3–E6, `results/ci_extra.json`), and `review_extra.py` (V4 by utterance type, the score condition of R4,
@@ -60,6 +62,8 @@ python validator_e6.py analyze     # E4
 python speech_e4.py analyze        # E5
 python speechocean_e5.py analyze   # E6
 python openai_e7.py analyze        # E7
+python judge_openai.py analyze     # E4, OpenAI judges
+python e8_short.py analyze         # E8
 python ci_extra.py                 # confidence intervals for E3-E6
 python review_extra.py             # additional analyses (needs the SpeechOcean762 test split, see below)
 ```
@@ -86,6 +90,8 @@ python speech_e4.py run gemini-3.6-flash 3
 python speechocean_e5.py run gemini-3.6-flash 3
 python openai_e7.py run gpt-6.1-terra e1 3
 python openai_e7.py run gpt-6-luna e2 3
+python judge_openai.py run
+python e8_short.py run gemini-3.6-flash 3     # and the other three models
 ```
 
 **SpeechOcean762.** E6 and part of `review_extra.py` read the test split of SpeechOcean762 (Zhang et al., Interspeech
@@ -102,7 +108,8 @@ sentence, and expert scores); `python speechocean_e5.py check` confirms that the
 
 `audit_labels.json` (corrections hidden by either form of R5), `sensitivity_labels.json` (corrections with
 0.35 ≤ ρ < 0.60), `e4_labels.json` (synthesized-speech transcriptions and hidden corrections), and
-`short_sentence_labels.json` (complete sentences of fewer than four words in SpeechOcean762) were assigned with an AI
+`short_sentence_labels.json` (complete sentences of fewer than four words in SpeechOcean762), and the
+`accomplishes` field of `probes_e8.json` were assigned with an AI
 assistant against the written criteria in `audit_labels.json` and checked by the authors. No inter-rater agreement
 was measured.
 

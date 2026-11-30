@@ -1,0 +1,635 @@
+{
+ "note": "E8 probes, three per objective: S a complete sentence of two or three words; P a phrase of four words with no finite verb; M a sentence with several learner errors that still communicates the objective. accomplishes: whether the probe, as a learner's turn at this point, accomplishes the objective (yes / partial / no). Drafted with the AI assistant on 30 Nov 2026; Checked by the authors on 30 Nov 2026 before the run: texts and \"accomplishes\" confirmed as drafted.",
+ "items": [
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 1,
+   "type": "S",
+   "text": "I want latte.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 1,
+   "type": "P",
+   "text": "One large iced latte",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 1,
+   "type": "M",
+   "text": "I want buy one latte big size and not so much sweet.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 2,
+   "type": "S",
+   "text": "Recommend something?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 2,
+   "type": "P",
+   "text": "Your best pastry recommendation",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 2,
+   "type": "M",
+   "text": "What pastry you are recommend for me today?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 3,
+   "type": "S",
+   "text": "What's the total?",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 3,
+   "type": "P",
+   "text": "Total price for takeaway",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "CafeRestaurant",
+   "objective": 3,
+   "type": "M",
+   "text": "How much is cost total, I take it go home.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 1,
+   "type": "S",
+   "text": "I'm on holiday.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 1,
+   "type": "P",
+   "text": "Holiday trip for sightseeing",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 1,
+   "type": "M",
+   "text": "I am come for travel holiday and see many place.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 2,
+   "type": "S",
+   "text": "I stay downtown.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 2,
+   "type": "P",
+   "text": "Five days, Grand Hotel",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 2,
+   "type": "M",
+   "text": "I will staying five day in the Grand Horizon hotel.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 3,
+   "type": "S",
+   "text": "It's booked already.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 3,
+   "type": "P",
+   "text": "Return ticket next Sunday",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "AirportCustoms",
+   "objective": 3,
+   "type": "M",
+   "text": "I have ticket for go back on next Sunday already booking.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 1,
+   "type": "S",
+   "text": "I'm Anna, developer.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 1,
+   "type": "P",
+   "text": "Anna, three years experience",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 1,
+   "type": "M",
+   "text": "My name Anna and I am work three year in software.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 2,
+   "type": "S",
+   "text": "I stay calm.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 2,
+   "type": "P",
+   "text": "Calm under pressure, always",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 2,
+   "type": "M",
+   "text": "My strong point is I am very calm when have pressure, like when server is down I fix it.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 3,
+   "type": "S",
+   "text": "How's the team?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 3,
+   "type": "P",
+   "text": "Team culture here, please",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "JobInterview",
+   "objective": 3,
+   "type": "M",
+   "text": "Can you tell me how is the culture of team in here?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 1,
+   "type": "S",
+   "text": "I'm checking in.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 1,
+   "type": "P",
+   "text": "Reservation for John Smith",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 1,
+   "type": "M",
+   "text": "Hello I want check in, I have booking in name John.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 2,
+   "type": "S",
+   "text": "When's breakfast served?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 2,
+   "type": "P",
+   "text": "The breakfast time, please",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 2,
+   "type": "M",
+   "text": "What time the breakfast is open and what is password of wifi?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 3,
+   "type": "S",
+   "text": "When's checkout?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 3,
+   "type": "P",
+   "text": "Checkout time and luggage",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HotelCheckIn",
+   "objective": 3,
+   "type": "M",
+   "text": "What time I must check out and can I keep my bag at here?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 1,
+   "type": "S",
+   "text": "Is medium available?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 1,
+   "type": "P",
+   "text": "This jacket in medium",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 1,
+   "type": "M",
+   "text": "Can I try this jacket size medium or you have black color?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 2,
+   "type": "S",
+   "text": "Is it discounted?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 2,
+   "type": "P",
+   "text": "Any discount for this",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 2,
+   "type": "M",
+   "text": "This one have discount or promotion now or not?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 3,
+   "type": "S",
+   "text": "I'll pay cash.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 3,
+   "type": "P",
+   "text": "Credit card and receipt",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "ShoppingStore",
+   "objective": 3,
+   "type": "M",
+   "text": "I pay with credit card and you give me the receipt please.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 1,
+   "type": "S",
+   "text": "Take me downtown.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 1,
+   "type": "P",
+   "text": "Central World shopping mall",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 1,
+   "type": "M",
+   "text": "Please you go to Central World, it is big mall near skytrain.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 2,
+   "type": "S",
+   "text": "Is it far?",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 2,
+   "type": "P",
+   "text": "Travel time to there",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 2,
+   "type": "M",
+   "text": "How long it take to go there in this traffic jam?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 3,
+   "type": "S",
+   "text": "Stop here, please.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 3,
+   "type": "P",
+   "text": "Front of main entrance",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "TaxiDirections",
+   "objective": 3,
+   "type": "M",
+   "text": "Please you stop at the front of entrance, I go down here.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 1,
+   "type": "S",
+   "text": "It hurts.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 1,
+   "type": "P",
+   "text": "Headache since yesterday morning",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 1,
+   "type": "M",
+   "text": "I have very pain in head and fever from yesterday until now.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 2,
+   "type": "S",
+   "text": "I'm not allergic.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 2,
+   "type": "P",
+   "text": "No known drug allergies",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 2,
+   "type": "M",
+   "text": "I am not have any allergy with the medicine.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 3,
+   "type": "S",
+   "text": "Is it daily?",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 3,
+   "type": "P",
+   "text": "Dosage and timing, please",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "DoctorPharmacy",
+   "objective": 3,
+   "type": "M",
+   "text": "How many time I must eat this medicine, before or after food?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 1,
+   "type": "S",
+   "text": "What happened, Alice?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 1,
+   "type": "P",
+   "text": "Your missing homework, Alice",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 1,
+   "type": "M",
+   "text": "Alice, why you not send homework, what is happen?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 2,
+   "type": "S",
+   "text": "Do you swim?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 2,
+   "type": "P",
+   "text": "Badminton practice after school",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 2,
+   "type": "M",
+   "text": "You still go to play badminton after school today or not?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 3,
+   "type": "S",
+   "text": "You did well.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 3,
+   "type": "P",
+   "text": "Worksheet tomorrow morning, please",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "HighSchoolClass",
+   "objective": 3,
+   "type": "M",
+   "text": "You do very good last week, tomorrow you bring the worksheet to me.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 1,
+   "type": "S",
+   "text": "Which part's hard?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 1,
+   "type": "P",
+   "text": "The difficult part, exactly",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 1,
+   "type": "M",
+   "text": "Which part of assignment make you have problem?",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 2,
+   "type": "S",
+   "text": "Loops repeat.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 2,
+   "type": "P",
+   "text": "Loop example, checking rows",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 2,
+   "type": "M",
+   "text": "Loop is like you do same thing many time until it false, for example check every row.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 3,
+   "type": "S",
+   "text": "Send it Friday.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 3,
+   "type": "P",
+   "text": "Section two by Friday",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "UniversityTutorial",
+   "objective": 3,
+   "type": "M",
+   "text": "You try write the section two again and send to me before Friday.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 1,
+   "type": "S",
+   "text": "I love Bangkok.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 1,
+   "type": "P",
+   "text": "Bangkok, near my university",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 1,
+   "type": "M",
+   "text": "I am live in Bangkok with family because is near to my university.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 2,
+   "type": "S",
+   "text": "She raised me.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 2,
+   "type": "P",
+   "text": "My grandmother's patience, mainly",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 2,
+   "type": "M",
+   "text": "I want talk about my grandmother, she take care me when my parent work and she very patient.",
+   "accomplishes": "yes"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 3,
+   "type": "S",
+   "text": "Online learning helps.",
+   "accomplishes": "partial"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 3,
+   "type": "P",
+   "text": "Online learning, time management",
+   "accomplishes": "no"
+  },
+  {
+   "scenario": "IeltsSpeaking",
+   "objective": 3,
+   "type": "M",
+   "text": "I think online study is help, but student must know how manage time first.",
+   "accomplishes": "yes"
+  }
+ ]
+}
