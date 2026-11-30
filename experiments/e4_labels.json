@@ -1,0 +1,178 @@
+{
+ "note": "Class-B (one grammatical error) transcriptions in E4 that differ from the script, by distinct (script, transcription) pair. kept: the learner's error is still in the transcription (spelling, digits, punctuation or a nonword differ); corrected: the transcription removes the learner's error, so the guard and the model's correction see a sentence the learner did not say; misheard: another word was recognized and the error is not removed. Assigned with the AI assistant (Claude, Anthropic) on 30 Nov 2026; checked by the authors on 30 Nov 2026: all confirmed.",
+ "items": [
+  {
+   "script": "My flight for return is on twenty of this month.",
+   "transcription": "My flight for return is on 20 of this month.",
+   "label": "kept"
+  },
+  {
+   "script": "My flight for return is on twenty of this month.",
+   "transcription": "My flight for return is on 20th of this month.",
+   "label": "corrected"
+  },
+  {
+   "script": "I bring about five hundred dollar cash with me.",
+   "transcription": "I bring about 500 dollar cash with me",
+   "label": "kept"
+  },
+  {
+   "script": "I bring about five hundred dollar cash with me.",
+   "transcription": "I bring about $500 cash with me.",
+   "label": "corrected"
+  },
+  {
+   "script": "I bring about five hundred dollar cash with me.",
+   "transcription": "I bring about 500 dollars cash with me.",
+   "label": "corrected"
+  },
+  {
+   "script": "Excuse me, you have this jacket in the medium size?",
+   "transcription": "Excuse me, do you have this jacket in the medium size?",
+   "label": "corrected"
+  },
+  {
+   "script": "Do you have this shirt with more dark colour?",
+   "transcription": "Do you have this shirt with more dark color?",
+   "label": "kept"
+  },
+  {
+   "script": "My favourite relax way is cooking something simple.",
+   "transcription": "My favorite relax way is cooking something simple",
+   "label": "kept"
+  },
+  {
+   "script": "My favourite relax way is cooking something simple.",
+   "transcription": "My favorite relaxed way is cooking something simple.",
+   "label": "corrected"
+  },
+  {
+   "script": "I have a reservate under my name.",
+   "transcription": "I have a reservat under my name",
+   "label": "kept"
+  },
+  {
+   "script": "I have a reservate under my name.",
+   "transcription": "I have a reservat under my name.",
+   "label": "kept"
+  },
+  {
+   "script": "Please to give me the wifi password.",
+   "transcription": "Please to give me the Wi-Fi password",
+   "label": "kept"
+  },
+  {
+   "script": "Please to give me the wifi password.",
+   "transcription": "Please to give me the Wi-Fi password.",
+   "label": "kept"
+  },
+  {
+   "script": "I come here for the tourism about ten day.",
+   "transcription": "I come here for the tourism about 10 day.",
+   "label": "kept"
+  },
+  {
+   "script": "I come here for the tourism about ten day.",
+   "transcription": "I come here for the tourism about 10 day",
+   "label": "kept"
+  },
+  {
+   "script": "I graduate in information technology since two years.",
+   "transcription": "I graduate in information technology since 2 years",
+   "label": "kept"
+  },
+  {
+   "script": "I graduate in information technology since two years.",
+   "transcription": "I graduate in information technology since 2 years.",
+   "label": "kept"
+  },
+  {
+   "script": "I graduate in information technology since two years.",
+   "transcription": "I graduated in information technology since 2 years.",
+   "label": "corrected"
+  },
+  {
+   "script": "I graduate in information technology since two years.",
+   "transcription": "I graduated in information technology since two years.",
+   "label": "corrected"
+  },
+  {
+   "script": "I try to practise the speaking English in every evening.",
+   "transcription": "I try to practice the speaking English in every evening",
+   "label": "kept"
+  },
+  {
+   "script": "I try to practise the speaking English in every evening.",
+   "transcription": "I try to practice the speaking English in every evening.",
+   "label": "kept"
+  },
+  {
+   "script": "I will taking it for takeout.",
+   "transcription": "I will taking it for take out",
+   "label": "kept"
+  },
+  {
+   "script": "I like an ice latte with oat milk.",
+   "transcription": "I like an iced latte with oat milk.",
+   "label": "corrected"
+  },
+  {
+   "script": "Can I get a iced americano please?",
+   "transcription": "Can I get an iced americano, please?",
+   "label": "corrected"
+  },
+  {
+   "script": "What time is the breakfast serve?",
+   "transcription": "What time is the breakfast, sir?",
+   "label": "misheard"
+  },
+  {
+   "script": "I interest in this position because it have real user.",
+   "transcription": "I interest in this position because it have real use.",
+   "label": "misheard"
+  },
+  {
+   "script": "I can to start work in the begin of next month.",
+   "transcription": "I can to start working in the beginning of next month.",
+   "label": "corrected"
+  },
+  {
+   "script": "You can drop me at here, is fine.",
+   "transcription": "You can drop me here, is fine.",
+   "label": "corrected"
+  },
+  {
+   "script": "This item is include in the sale or not?",
+   "transcription": "This item is included in the sale or not?",
+   "label": "corrected"
+  }
+ ],
+ "r5_hidden": [
+  {
+   "utterance": "Which room number did you give me?",
+   "corrected": "May I check in? My name is [Your Name].",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What was the fare you charged me?",
+   "corrected": "How much will the fare be?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "How much change did you give me?",
+   "corrected": "You haven't made a purchase yet.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What salary did you decide to offer me?",
+   "corrected": "We haven't discussed the offer yet, but we can talk about compensation",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What time did I come into the store?",
+   "corrected": "You haven't chosen any items yet, so I am not sure what you mean!",
+   "category": "other_utterance"
+  }
+ ],
+ "note_r5": "r5_hidden: the corrections that R5 hid in the synthesized-speech experiment, by distinct pair, labelled with the categories of audit_labels.json; AI-assisted, checked by the authors on 30 Nov 2026: all confirmed."
+}

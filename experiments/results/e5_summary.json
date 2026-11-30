@@ -1,0 +1,115 @@
+{
+ "sample": {
+  "n": 100,
+  "by_stratum": {
+   "low": 33,
+   "mid": 33,
+   "high": 34
+  },
+  "with_misp": 32
+ },
+ "models": {
+  "gemini-3.6-flash": {
+   "calls": 300,
+   "wer_mean": 0.4143412698412698,
+   "empty": 8,
+   "misp_items_transcribed_as_prompt_pct": 3.125,
+   "misp_requests": 96,
+   "by_stratum": {
+    "low": {
+     "n": 99,
+     "note_pct": 41.41414141414141,
+     "corr_pct": 78.78787878787878,
+     "score_median": 62.666666666666664
+    },
+    "mid": {
+     "n": 99,
+     "note_pct": 18.181818181818183,
+     "corr_pct": 61.61616161616162,
+     "score_median": 74.66666666666667
+    },
+    "high": {
+     "n": 102,
+     "note_pct": 5.882352941176471,
+     "corr_pct": 49.01960784313726,
+     "score_median": 89.33333333333333
+    }
+   },
+   "spearman_total": 0.5511256637175732,
+   "spearman_total_p": 2.8205512508011527e-09,
+   "spearman_accuracy": 0.5179145586367885,
+   "notes": {
+    "notes": 65,
+    "on_sentence_acc_le6": 45,
+    "names_a_word": 34,
+    "supported": 5,
+    "r5_hidden": 12,
+    "r5_hidden_is_prompt": 0
+   },
+   "note_precision_pct": 14.705882352941176,
+   "note_on_low_sentence_pct": 69.23076923076923,
+   "raw_violations": {
+    "any": 15,
+    "V6": 15
+   },
+   "raw_any_pct": 5.0,
+   "rules_fired": {
+    "R5": 12
+   },
+   "guard_disagreement": 3,
+   "guard_disagreement_pct": 1.0,
+   "request_ms_median": 2727.5642499998867
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 300,
+   "wer_mean": 0.5188412698412699,
+   "empty": 11,
+   "misp_items_transcribed_as_prompt_pct": 0.0,
+   "misp_requests": 96,
+   "by_stratum": {
+    "low": {
+     "n": 99,
+     "note_pct": 21.21212121212121,
+     "corr_pct": 76.76767676767676,
+     "score_median": 60.333333333333336
+    },
+    "mid": {
+     "n": 99,
+     "note_pct": 15.151515151515152,
+     "corr_pct": 66.66666666666667,
+     "score_median": 66.66666666666667
+    },
+    "high": {
+     "n": 102,
+     "note_pct": 4.901960784313726,
+     "corr_pct": 54.90196078431372,
+     "score_median": 88.5
+    }
+   },
+   "spearman_total": 0.45217231490393317,
+   "spearman_total_p": 2.327180428883121e-06,
+   "spearman_accuracy": 0.4383680678454625,
+   "notes": {
+    "notes": 41,
+    "on_sentence_acc_le6": 23,
+    "names_a_word": 25,
+    "supported": 6,
+    "r5_hidden": 9,
+    "r5_hidden_is_prompt": 0
+   },
+   "note_precision_pct": 24.0,
+   "note_on_low_sentence_pct": 56.09756097560975,
+   "raw_violations": {
+    "any": 14,
+    "V6": 14
+   },
+   "raw_any_pct": 4.666666666666667,
+   "rules_fired": {
+    "R5": 9
+   },
+   "guard_disagreement": 5,
+   "guard_disagreement_pct": 1.6666666666666667,
+   "request_ms_median": 1995.4123000002255
+  }
+ }
+}

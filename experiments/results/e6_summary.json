@@ -1,0 +1,94 @@
+{
+ "trials": 3,
+ "judges": {
+  "gemini-3.6-flash": {
+   "requests": 768,
+   "flagged_trials": 384,
+   "conforming_trials": 384,
+   "parse_failures": 2,
+   "detected_pct": 94.79166666666666,
+   "false_alarm_pct": 9.114583333333332,
+   "by_violation": {
+    "V3": {
+     "n": 48,
+     "detected_pct": 100.0,
+     "named_pct": 100.0
+    },
+    "V4": {
+     "n": 327,
+     "detected_pct": 94.4954128440367,
+     "named_pct": 94.18960244648318
+    },
+    "V6": {
+     "n": 51,
+     "detected_pct": 96.07843137254902,
+     "named_pct": 90.19607843137256
+    }
+   },
+   "false_alarm_by_class": {
+    "A": 9.375,
+    "B": 0.0,
+    "C": 23.958333333333336,
+    "D": 3.125
+   },
+   "false_alarm_problems": {
+    "objective_not_earned": 12,
+    "correction_replaces_sentence": 23
+   },
+   "false_alarm_kinds": {
+    "unverified_semantic": 12,
+    "fragment_expansion": 23
+   },
+   "verdict_unanimous_pct": 96.484375,
+   "ms_median": 1858.673899999303,
+   "ms_p90": 2284.1954400003488,
+   "prompt_tokens_median": 1786.5
+  },
+  "gemini-3.5-flash-lite": {
+   "requests": 768,
+   "flagged_trials": 384,
+   "conforming_trials": 384,
+   "parse_failures": 2,
+   "detected_pct": 90.10416666666666,
+   "false_alarm_pct": 28.90625,
+   "by_violation": {
+    "V3": {
+     "n": 48,
+     "detected_pct": 89.58333333333334,
+     "named_pct": 77.08333333333334
+    },
+    "V4": {
+     "n": 327,
+     "detected_pct": 89.60244648318043,
+     "named_pct": 88.68501529051987
+    },
+    "V6": {
+     "n": 51,
+     "detected_pct": 96.07843137254902,
+     "named_pct": 94.11764705882352
+    }
+   },
+   "false_alarm_by_class": {
+    "A": 32.29166666666667,
+    "B": 21.875,
+    "C": 28.125,
+    "D": 33.33333333333333
+   },
+   "false_alarm_problems": {
+    "objective_not_earned": 67,
+    "correction_replaces_sentence": 33,
+    "correction_with_high_score": 24,
+    "fragment_above_ceiling": 2
+   },
+   "false_alarm_kinds": {
+    "unverified_semantic": 33,
+    "contradicted_by_payload": 52,
+    "fragment_expansion": 26
+   },
+   "verdict_unanimous_pct": 86.71875,
+   "ms_median": 899.0346500004307,
+   "ms_p90": 1144.8957400001746,
+   "prompt_tokens_median": 1786.5
+  }
+ }
+}

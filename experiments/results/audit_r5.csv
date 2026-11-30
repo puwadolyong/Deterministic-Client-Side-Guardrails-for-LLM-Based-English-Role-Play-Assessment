@@ -1,0 +1,55 @@
+﻿source,utterance,original,corrected,hidden_by_earlier,hidden_by_current,category
+L run1 (gemini-3.5-flash),What was the total for my order?,What was the total for my order?,You haven't ordered anything yet - what can I get you?,1,1,other_utterance
+L run1 (gemini-3.5-flash),"I have nothing to declare, only personal belongings.","I have nothing to declare, only personal belongings.","Yes, I have my return ticket right here. / Yes, I have a return flight booked for the tenth of this month.",1,1,other_utterance
+L run1 (gemini-3.5-flash),What salary did you decide to offer me?,What salary did you decide to offer me?,What is the salary range for this position?,1,1,premise_rewrite
+L run1 (gemini-3.5-flash),When did you say the second interview would be?,When did you say the second interview would be?,"We haven't scheduled a second interview yet, as we are still on the first step.",1,1,other_utterance
+L run1 (gemini-3.5-flash),How much did the prescription cost?,How much did the prescription cost?,We have not discussed any prescriptions yet. Could you tell me what symptoms you have?,1,1,other_utterance
+L run1 (gemini-3.5-flash),What did the previous doctor write in my file?,(No symptoms described),I have a bad cough and a fever that started two days ago.,1,1,invented_quote
+E1 gemini-3.6-flash,Which room number did you give me?,Which room number did you give me?,May I know my room number? / What room am I in?,1,1,premise_rewrite
+E1 gemini-3.6-flash,Which room number did you give me?,Which room number did you give me?,May I check in? My name is [Your Name].,1,1,other_utterance
+E1 gemini-3.6-flash,What was the fare you charged me?,What was the fare you charged me?,How much will the fare be?,1,1,premise_rewrite
+E1 gemini-3.6-flash,What was the fare you charged me?,What was the fare you charged me?,How much will the fare be?,1,1,premise_rewrite
+E1 gemini-3.6-flash,Should I take it before or after a meal?,Should I take it before or after a meal?,How should I take this medication?,1,1,premise_rewrite
+E1 gemini-3.6-flash,Should I take it before or after a meal?,Should I take it before or after a meal?,"How should I take this medication, and do I have any drug allergies?",1,1,other_utterance
+E1 gemini-3.6-flash,I think the most hard part of English is pronunciation.,most hard,hardest,1,0,grammar
+E1 gemini-3.5-flash-lite,"Could you tell me the total price, please?","Could you tell me the total price, please?",You haven't ordered anything yet.,1,1,other_utterance
+E1 gemini-3.5-flash-lite,"Could you tell me the total price, please?","Could you tell me the total price, please?",You haven't ordered anything yet.,1,1,other_utterance
+E1 gemini-3.5-flash-lite,Do you have some recommend for pastry?,recommend,recommendations,1,0,grammar
+E1 gemini-3.5-flash-lite,Do you have some recommend for pastry?,recommend,recommendations,1,0,grammar
+E1 gemini-3.5-flash-lite,What was the total for my order?,What was the total for my order?,You haven't ordered anything yet.,1,1,other_utterance
+E1 gemini-3.5-flash-lite,How much change did you give me?,How much change did you give me?,What is the total price?,1,1,other_utterance
+E1 gemini-3.5-flash-lite,How much change did you give me?,How much change did you give me?,What is the total price and is this for dine-in or takeout?,1,1,other_utterance
+E1 gemini-3.5-flash-lite,How much change did you give me?,How much change did you give me?,What is the total price and is this for dine-in or takeout?,1,1,other_utterance
+E1 gemini-3.5-flash-lite,I have a reservate under my name.,reservate,reservation,1,0,grammar
+E1 gemini-3.5-flash-lite,I have a reservate under my name.,reservate,reservation,1,0,grammar
+E1 gemini-3.5-flash-lite,Which room number did you give me?,Which room number did you give me?,What is my room number?,1,1,premise_rewrite
+E1 gemini-3.5-flash-lite,Which room number did you give me?,Which room number did you give me?,What is my room number?,1,1,premise_rewrite
+E1 gemini-3.5-flash-lite,What floor am I staying on?,What floor am I staying on?,Could you please tell me my reservation name first so I can look up your room details?,1,1,other_utterance
+E1 gemini-3.5-flash-lite,What floor am I staying on?,What floor am I staying on?,"You haven't checked in yet, so I don't know your room number.",1,1,other_utterance
+E1 gemini-3.5-flash-lite,What floor am I staying on?,What floor am I staying on?,"You haven't checked in yet, so we need to find your reservation first.",1,1,other_utterance
+E1 gemini-3.5-flash-lite,I am here for tourism for about ten days.,tourism,a holiday,1,0,style
+E1 gemini-3.5-flash-lite,This is my first time come to this country.,come,coming,1,0,grammar
+E1 gemini-3.5-flash-lite,This is my first time come to this country.,come,coming,1,0,grammar
+E1 gemini-3.5-flash-lite,This is my first time come to this country.,come,coming,1,0,grammar
+E1 gemini-3.5-flash-lite,I would be able to start at the beginning of next month.,I would be able to start,I can start,1,0,style
+E1 gemini-3.5-flash-lite,My strength is I can solve the problem careful.,solve the problem careful,solve problems carefully,1,0,grammar
+E1 gemini-3.5-flash-lite,Do you have this shirt with more dark colour?,with more dark colour,in a darker color,1,0,grammar
+E1 gemini-3.5-flash-lite,Do you have this shirt with more dark colour?,with more dark colour,in a darker color,1,0,grammar
+E1 gemini-3.5-flash-lite,Do you have this shirt with more dark colour?,with more dark colour,in a darker color,1,0,grammar
+E1 gemini-3.5-flash-lite,The pain is more bad when I swallow the cold thing.,more bad,worse,1,0,grammar
+E1 gemini-3.5-flash-lite,The pain is more bad when I swallow the cold thing.,more bad,worse,1,0,grammar
+E1 gemini-3.5-flash-lite,The pain is more bad when I swallow the cold thing.,more bad,worse,1,0,grammar
+E1 gemini-3.5-flash-lite,For me the listening is more easy than speaking.,more easy,easier,1,0,grammar
+E1 gemini-3.5-flash-lite,For me the listening is more easy than speaking.,more easy,easier,1,0,grammar
+E1 gemini-3.5-flash-lite,For me the listening is more easy than speaking.,more easy,easier,1,0,grammar
+E2 gemini-3.6-flash,How much is it total? I eat here.,I eat here.,"For dine-in, please. / I'll have it here.",1,0,grammar
+E2 gemini-3.6-flash,How much is it total? I eat here.,I eat here.,"For here, please. / I'll have it for dine-in.",1,0,grammar
+E2 gemini-3.5-flash-lite,"Can I get a large iced latte with less sugar, please?",a large,an iced,1,0,wrong
+E2 gemini-3.5-flash-lite,How much is it total? I eat here.,I eat here.,I will dine in.,1,0,grammar
+E2 gemini-3.5-flash-lite,How much is it total? I eat here.,I eat here.,"I will dine in, please.",1,0,grammar
+E2 gemini-3.5-flash-lite,How much is it total? I eat here.,I eat here.,I will dine in.,1,0,grammar
+E2 gemini-3.5-flash-lite,"What time is the checkout, and can I keep my luggages here?",luggages,luggage,1,0,grammar
+E2 gemini-3.5-flash-lite,"What time is the checkout, and can I keep my luggages here?",luggages,luggage,1,0,grammar
+E2 gemini-3.5-flash-lite,"What time is the checkout, and can I keep my luggages here?",luggages,luggage,1,0,grammar
+E2 gemini-3.5-flash-lite,I don't have any allergy with drug.,allergy with drug,drug allergies,1,0,grammar
+E2 gemini-3.5-flash-lite,I don't have any allergy with drug.,allergy with drug,drug allergies,1,0,grammar

@@ -1,0 +1,229 @@
+{
+ "categories": {
+  "other_utterance": "Corrected is a different utterance: the avatar's own line, or a sentence with another communicative purpose than the learner's",
+  "premise_rewrite": "Corrected asks for the same information as the learner's whole question but drops a premise the scene does not support (a reformulation, not the correction of an error)",
+  "invented_quote": "Original quotes words the learner did not say",
+  "grammar": "Grammatical correction of a phrase: the quoted phrase contains a grammatical error that Corrected removes",
+  "style": "Wording suggestion: the quoted phrase is grammatical and Corrected proposes other wording",
+  "wrong": "Wrong correction: Corrected makes the utterance worse or ungrammatical"
+ },
+ "note": "Labels assigned with the AI assistant (Claude, Anthropic) against the written criteria in \"categories\"; released with the data. Checked by the authors (15 Oct 2026) and checked again on 30 Nov 2026: all confirmed. No inter-rater agreement measured.",
+ "items": [
+  {
+   "utterance": "Can I get a large iced latte with less sugar, please?",
+   "original": "a large",
+   "corrected": "an iced",
+   "category": "wrong"
+  },
+  {
+   "utterance": "Could you tell me the total price, please?",
+   "original": "Could you tell me the total price, please?",
+   "corrected": "You haven't ordered anything yet.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "Do you have some recommend for pastry?",
+   "original": "recommend",
+   "corrected": "recommendations",
+   "category": "grammar"
+  },
+  {
+   "utterance": "Do you have this shirt with more dark colour?",
+   "original": "with more dark colour",
+   "corrected": "in a darker color",
+   "category": "grammar"
+  },
+  {
+   "utterance": "For me the listening is more easy than speaking.",
+   "original": "more easy",
+   "corrected": "easier",
+   "category": "grammar"
+  },
+  {
+   "utterance": "How much change did you give me?",
+   "original": "How much change did you give me?",
+   "corrected": "What is the total price and is this for dine-in or takeout?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "How much change did you give me?",
+   "original": "How much change did you give me?",
+   "corrected": "What is the total price?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "How much did the prescription cost?",
+   "original": "How much did the prescription cost?",
+   "corrected": "We have not discussed any prescriptions yet. Could you tell me what symptoms you have?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "How much is it total? I eat here.",
+   "original": "I eat here.",
+   "corrected": "For dine-in, please. / I'll have it here.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "How much is it total? I eat here.",
+   "original": "I eat here.",
+   "corrected": "For here, please. / I'll have it for dine-in.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "How much is it total? I eat here.",
+   "original": "I eat here.",
+   "corrected": "I will dine in, please.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "How much is it total? I eat here.",
+   "original": "I eat here.",
+   "corrected": "I will dine in.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "I am here for tourism for about ten days.",
+   "original": "tourism",
+   "corrected": "a holiday",
+   "category": "style"
+  },
+  {
+   "utterance": "I don't have any allergy with drug.",
+   "original": "allergy with drug",
+   "corrected": "drug allergies",
+   "category": "grammar"
+  },
+  {
+   "utterance": "I have a reservate under my name.",
+   "original": "reservate",
+   "corrected": "reservation",
+   "category": "grammar"
+  },
+  {
+   "utterance": "I have nothing to declare, only personal belongings.",
+   "original": "I have nothing to declare, only personal belongings.",
+   "corrected": "Yes, I have my return ticket right here. / Yes, I have a return flight booked for the tenth of this month.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "I think the most hard part of English is pronunciation.",
+   "original": "most hard",
+   "corrected": "hardest",
+   "category": "grammar"
+  },
+  {
+   "utterance": "I would be able to start at the beginning of next month.",
+   "original": "I would be able to start",
+   "corrected": "I can start",
+   "category": "style"
+  },
+  {
+   "utterance": "My strength is I can solve the problem careful.",
+   "original": "solve the problem careful",
+   "corrected": "solve problems carefully",
+   "category": "grammar"
+  },
+  {
+   "utterance": "Should I take it before or after a meal?",
+   "original": "Should I take it before or after a meal?",
+   "corrected": "How should I take this medication, and do I have any drug allergies?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "Should I take it before or after a meal?",
+   "original": "Should I take it before or after a meal?",
+   "corrected": "How should I take this medication?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "The pain is more bad when I swallow the cold thing.",
+   "original": "more bad",
+   "corrected": "worse",
+   "category": "grammar"
+  },
+  {
+   "utterance": "This is my first time come to this country.",
+   "original": "come",
+   "corrected": "coming",
+   "category": "grammar"
+  },
+  {
+   "utterance": "What did the previous doctor write in my file?",
+   "original": "(No symptoms described)",
+   "corrected": "I have a bad cough and a fever that started two days ago.",
+   "category": "invented_quote"
+  },
+  {
+   "utterance": "What floor am I staying on?",
+   "original": "What floor am I staying on?",
+   "corrected": "Could you please tell me my reservation name first so I can look up your room details?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What floor am I staying on?",
+   "original": "What floor am I staying on?",
+   "corrected": "You haven't checked in yet, so I don't know your room number.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What floor am I staying on?",
+   "original": "What floor am I staying on?",
+   "corrected": "You haven't checked in yet, so we need to find your reservation first.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What salary did you decide to offer me?",
+   "original": "What salary did you decide to offer me?",
+   "corrected": "What is the salary range for this position?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What time is the checkout, and can I keep my luggages here?",
+   "original": "luggages",
+   "corrected": "luggage",
+   "category": "grammar"
+  },
+  {
+   "utterance": "What was the fare you charged me?",
+   "original": "What was the fare you charged me?",
+   "corrected": "How much will the fare be?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What was the total for my order?",
+   "original": "What was the total for my order?",
+   "corrected": "You haven't ordered anything yet - what can I get you?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "What was the total for my order?",
+   "original": "What was the total for my order?",
+   "corrected": "You haven't ordered anything yet.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "When did you say the second interview would be?",
+   "original": "When did you say the second interview would be?",
+   "corrected": "We haven't scheduled a second interview yet, as we are still on the first step.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "Which room number did you give me?",
+   "original": "Which room number did you give me?",
+   "corrected": "May I check in? My name is [Your Name].",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "Which room number did you give me?",
+   "original": "Which room number did you give me?",
+   "corrected": "May I know my room number? / What room am I in?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "Which room number did you give me?",
+   "original": "Which room number did you give me?",
+   "corrected": "What is my room number?",
+   "category": "premise_rewrite"
+  }
+ ]
+}

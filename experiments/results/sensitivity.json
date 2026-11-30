@@ -1,0 +1,139 @@
+{
+ "payloads": 3280,
+ "corrections_ge4": 928,
+ "replacements_below_060": 36,
+ "band_035_060": 52,
+ "band_new_labels": 49,
+ "band_new_distinct": 10,
+ "r5": [
+  {
+   "tau": 0.2,
+   "hidden": 13,
+   "replacements_hidden": 13,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 23
+  },
+  {
+   "tau": 0.25,
+   "hidden": 13,
+   "replacements_hidden": 13,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 23
+  },
+  {
+   "tau": 0.3,
+   "hidden": 20,
+   "replacements_hidden": 20,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 16
+  },
+  {
+   "tau": 0.35,
+   "hidden": 23,
+   "replacements_hidden": 23,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 13
+  },
+  {
+   "tau": 0.4,
+   "hidden": 28,
+   "replacements_hidden": 28,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 8
+  },
+  {
+   "tau": 0.45,
+   "hidden": 32,
+   "replacements_hidden": 32,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 4
+  },
+  {
+   "tau": 0.5,
+   "hidden": 32,
+   "replacements_hidden": 32,
+   "phrase_hidden": 0,
+   "replacements_shown_below_060": 4
+  },
+  {
+   "tau": 0.55,
+   "hidden": 50,
+   "replacements_hidden": 33,
+   "phrase_hidden": 17,
+   "replacements_shown_below_060": 3
+  },
+  {
+   "tau": 0.6,
+   "hidden": 75,
+   "replacements_hidden": 36,
+   "phrase_hidden": 39,
+   "replacements_shown_below_060": 0
+  }
+ ],
+ "r4": [
+  {
+   "k": 1,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 60,
+   "short_credited": 17,
+   "short_kept": 17
+  },
+  {
+   "k": 2,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 36,
+   "short_credited": 17,
+   "short_kept": 17
+  },
+  {
+   "k": 3,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 0,
+   "short_credited": 17,
+   "short_kept": 1
+  },
+  {
+   "k": 4,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 0,
+   "short_credited": 17,
+   "short_kept": 0
+  },
+  {
+   "k": 5,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 0,
+   "short_credited": 17,
+   "short_kept": 0
+  },
+  {
+   "k": 6,
+   "sentence_credited": 1076,
+   "sentence_kept": 1076,
+   "fragment_credited": 100,
+   "fragment_kept": 0,
+   "short_credited": 17,
+   "short_kept": 0
+  }
+ ],
+ "credited_sentence_word_counts": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "credited_three_word_short": [
+  "Twice a day"
+ ]
+}

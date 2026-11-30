@@ -1,0 +1,12 @@
+# secrets
+gemini.key
+*.key
+.env
+
+# generated audio (synth_sapi.ps1) and downloaded corpora
+experiments/audio_sapi/
+*.parquet
+
+# Python
+__pycache__/
+*.pyc

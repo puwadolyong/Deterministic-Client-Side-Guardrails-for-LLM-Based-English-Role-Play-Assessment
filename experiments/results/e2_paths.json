@@ -1,0 +1,102 @@
+{
+ "CafeRestaurant": [
+  [
+   "Can I get a large iced latte with less sugar, please?",
+   "Sure thing, one large iced latte with less sugar! Would you like any pastries to go with that today?"
+  ],
+  [
+   "What kind of pastries or muffins do you recommend?",
+   "Our blueberry muffin is a fresh favorite, and the almond croissant is super popular today! Would you like to add one of those to your order?"
+  ]
+ ],
+ "AirportCustoms": [
+  [
+   "I am here on vacation for sightseeing.",
+   "Welcome! How long do you plan to stay, and where will you be staying during your trip?"
+  ],
+  [
+   "I'll be staying for five days at Grand Horizon Hotel.",
+   "That sounds great! Do you have a return ticket booked back home?"
+  ]
+ ],
+ "JobInterview": [
+  [
+   "My name is Anna, and I have three years of experience in software development.",
+   "It is wonderful to meet you, Anna. Could you share one of your key professional strengths and a real example of how you used it?"
+  ],
+  [
+   "My greatest strength is staying calm under pressure. For example, I fixed a server outage the night before our launch.",
+   "That is an impressive skill, especially in software development. Do you have any questions for me about our team or company culture?"
+  ]
+ ],
+ "HotelCheckIn": [
+  [
+   "Hello, I'd like to check in. I have a reservation under the name John.",
+   "Welcome to Grand Horizon Hotel, John! I have found your reservation, so may I please see your passport or ID?"
+  ],
+  [
+   "What time is breakfast served, and what is the Wi-Fi password?",
+   "Breakfast is served from 6:30 AM to 10:00 AM, and the Wi-Fi password is Horizon2024. Is there anything else I can assist you with regarding your room?"
+  ]
+ ],
+ "ShoppingStore": [
+  [
+   "Could I try this jacket in a medium, or do you have it in black?",
+   "Certainly! Let me check the back room for a medium and see if we have black in stock."
+  ],
+  [
+   "Is there any discount or ongoing promotion for this?",
+   "Yes! We actually have a twenty percent discount on all outerwear today. Would you like to take this jacket to the fitting room?"
+  ]
+ ],
+ "TaxiDirections": [
+  [
+   "Could you take me to Central World shopping mall, please?",
+   "Sure thing! Central World is a great destination, so jump on in."
+  ],
+  [
+   "How long will it take to get there in this traffic?",
+   "It should take about twenty minutes depending on the lights. Would you like me to check the total fare for you?"
+  ]
+ ],
+ "DoctorPharmacy": [
+  [
+   "I've had a severe headache and fever since yesterday.",
+   "I am so sorry to hear that you are feeling so unwell. Before I recommend any medication, do you have any drug allergies?"
+  ],
+  [
+   "I don't have any known drug allergies.",
+   "That is good to know. You can take two tablets of paracetamol every six hours, but how would you like me to guide you on the exact dosage and timing?"
+  ]
+ ],
+ "HighSchoolClass": [
+  [
+   "I didn't get your homework, Alice. What happened?",
+   "I'm really sorry, teacher. I had netball practice late yesterday and then I was just so tired that I fell asleep."
+  ],
+  [
+   "Are you still going to badminton practice after school?",
+   "Actually, I play netball, not badminton! We have a big match coming up this Friday."
+  ]
+ ],
+ "UniversityTutorial": [
+  [
+   "Which part of the assignment is giving you trouble?",
+   "Um, well... I am really struggling with the methodology section. I am not sure if I should use qualitative or quantitative analysis for my data."
+  ],
+  [
+   "Think of it this way: a loop repeats the same step until a condition becomes false. For example, checking every row in a table.",
+   "Oh, I think I see what you mean now! So, do I need to rewrite that section using a loop structure before our next meeting?"
+  ]
+ ],
+ "IeltsSpeaking": [
+  [
+   "I live in Bangkok with my family, mainly because my university is close by.",
+   "Thank you. Now, do you prefer spending your free time indoors or outdoors?"
+  ],
+  [
+   "I'd like to talk about my grandmother. She raised me while my parents worked, and what I admire most is her patience.",
+   "Thank you. Could you tell me a bit more about how she showed that patience, or perhaps a specific memory you have with her?"
+  ]
+ ]
+}

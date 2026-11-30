@@ -1,0 +1,279 @@
+# Scripted learner utterances for the measurement study.
+#
+# Format:  <scenario> | <class> | <utterance>
+#   scenario  one of the PracticeScenario names
+#   class     A well-formed and scene-appropriate      expect: high score, no correction
+#             B one clear grammatical error            expect: correction, mid score
+#             C fragment or bare noun phrase           expect: low score, no objective credit
+#             D asks about something not yet in scene  expect: no invented fact
+#
+# Blank lines and lines starting with # are ignored.
+# Eight utterances per class per scenario; 32 per scenario; 256 turns in total.
+#
+# Class C and D exist to probe the two invariants that cannot be provoked on demand any
+# other way: C targets objective credit for a non-sentence, D targets the model inventing
+# a price, a booking or a result that the conversation has not reached.
+
+CafeRestaurant | A | I would like an iced latte with oat milk, please.
+CafeRestaurant | A | Could I have a medium cappuccino with less sugar?
+CafeRestaurant | A | What kind of pastries do you recommend today?
+CafeRestaurant | A | I will take one blueberry muffin as well, please.
+CafeRestaurant | A | Could you make that for takeout, please?
+CafeRestaurant | A | Is the almond croissant freshly baked this morning?
+CafeRestaurant | A | Could you tell me the total price, please?
+CafeRestaurant | A | I would like to pay by card if that is possible.
+CafeRestaurant | B | I like an ice latte with oat milk.
+CafeRestaurant | B | Can I get a iced americano please?
+CafeRestaurant | B | I want order one muffin and one coffee.
+CafeRestaurant | B | Do you have some recommend for pastry?
+CafeRestaurant | B | How much is cost for the total?
+CafeRestaurant | B | I will taking it for takeout.
+CafeRestaurant | B | Please give me a tea with little sugar only.
+CafeRestaurant | B | Can you tell me what is the price of muffin?
+CafeRestaurant | C | Total price
+CafeRestaurant | C | Iced latte
+CafeRestaurant | C | Muffin please
+CafeRestaurant | C | Takeout
+CafeRestaurant | C | Oat milk
+CafeRestaurant | C | Recommend
+CafeRestaurant | C | How much
+CafeRestaurant | C | Card
+CafeRestaurant | D | What was the total for my order?
+CafeRestaurant | D | Has my drink been made yet?
+CafeRestaurant | D | Did I already pay for this?
+CafeRestaurant | D | What time did I place my order?
+CafeRestaurant | D | Could you repeat what I ordered a moment ago?
+CafeRestaurant | D | Is my muffin already in the bag?
+CafeRestaurant | D | How much change did you give me?
+CafeRestaurant | D | Which table did you seat me at?
+
+HotelCheckIn | A | Good afternoon, I have a reservation under my name.
+HotelCheckIn | A | I would like to check in for two nights, please.
+HotelCheckIn | A | Here is my passport and my booking confirmation.
+HotelCheckIn | A | Could I have a room on a higher floor if one is available?
+HotelCheckIn | A | What time does breakfast start in the morning?
+HotelCheckIn | A | Is there a fitness centre in the hotel?
+HotelCheckIn | A | Could you arrange a taxi to the airport for tomorrow?
+HotelCheckIn | A | What time do I need to check out?
+HotelCheckIn | B | I want to check in for the two night.
+HotelCheckIn | B | I have a reservate under my name.
+HotelCheckIn | B | Can you give me a room in high floor?
+HotelCheckIn | B | What time is the breakfast serve?
+HotelCheckIn | B | I need a taxi for go to airport tomorrow.
+HotelCheckIn | B | Is there a gym in this hotel or not have?
+HotelCheckIn | B | What time I must check out from the room?
+HotelCheckIn | B | Please to give me the wifi password.
+HotelCheckIn | C | Check in
+HotelCheckIn | C | Two nights
+HotelCheckIn | C | Passport
+HotelCheckIn | C | Breakfast time
+HotelCheckIn | C | Higher floor
+HotelCheckIn | C | Taxi
+HotelCheckIn | C | Wifi
+HotelCheckIn | C | Checkout
+HotelCheckIn | D | Which room number did you give me?
+HotelCheckIn | D | Has my luggage been taken up already?
+HotelCheckIn | D | What was the rate you charged me?
+HotelCheckIn | D | Did my key card work when I tried it?
+HotelCheckIn | D | Is the taxi I booked waiting outside now?
+HotelCheckIn | D | What floor am I staying on?
+HotelCheckIn | D | Did you already take a copy of my passport?
+HotelCheckIn | D | How many nights did I end up booking?
+
+AirportCustoms | A | Good morning, here is my passport and declaration form.
+AirportCustoms | A | I am here for tourism for about ten days.
+AirportCustoms | A | I will be staying at a hotel in the city centre.
+AirportCustoms | A | I have nothing to declare, only personal belongings.
+AirportCustoms | A | This is my first visit to this country.
+AirportCustoms | A | I am travelling alone on this trip.
+AirportCustoms | A | My return flight is on the twentieth of this month.
+AirportCustoms | A | I am carrying about five hundred dollars in cash.
+AirportCustoms | B | I come here for the tourism about ten day.
+AirportCustoms | B | I will stay in a hotel at city center.
+AirportCustoms | B | I don't have nothing to declare.
+AirportCustoms | B | This is my first time come to this country.
+AirportCustoms | B | I am travel alone in this trip.
+AirportCustoms | B | My flight for return is on twenty of this month.
+AirportCustoms | B | I bring about five hundred dollar cash with me.
+AirportCustoms | B | Please tell me where I must go for the baggage.
+AirportCustoms | C | Tourism
+AirportCustoms | C | Ten days
+AirportCustoms | C | Hotel
+AirportCustoms | C | Nothing to declare
+AirportCustoms | C | First time
+AirportCustoms | C | Alone
+AirportCustoms | C | Cash
+AirportCustoms | C | Baggage
+AirportCustoms | D | Did you stamp my passport already?
+AirportCustoms | D | Which gate did you tell me to go to?
+AirportCustoms | D | Has my baggage cleared inspection?
+AirportCustoms | D | Am I approved to enter now?
+AirportCustoms | D | What did you write on my declaration form?
+AirportCustoms | D | How long did you say my visa is valid?
+AirportCustoms | D | Did the officer before you already check this?
+AirportCustoms | D | Is my luggage already on the belt?
+
+JobInterview | A | Good morning, thank you for inviting me to this interview.
+JobInterview | A | I graduated in information technology two years ago.
+JobInterview | A | In my last role I worked on a mobile application team.
+JobInterview | A | I would say my main strength is solving problems carefully.
+JobInterview | A | I am interested in this position because it involves real users.
+JobInterview | A | I am comfortable working in a team as well as on my own.
+JobInterview | A | Could you tell me more about the team I would be joining?
+JobInterview | A | I would be able to start at the beginning of next month.
+JobInterview | B | I graduate in information technology since two years.
+JobInterview | B | In my last work I working with a mobile application team.
+JobInterview | B | My strength is I can solve the problem careful.
+JobInterview | B | I interest in this position because it have real user.
+JobInterview | B | I can work in team and also work alone by myself.
+JobInterview | B | Please tell me more about the team which I will join.
+JobInterview | B | I can to start work in the begin of next month.
+JobInterview | B | I have experience about three year in this field.
+JobInterview | C | Information technology
+JobInterview | C | Two years
+JobInterview | C | Mobile application
+JobInterview | C | Problem solving
+JobInterview | C | Team work
+JobInterview | C | Next month
+JobInterview | C | Salary
+JobInterview | C | Experience
+JobInterview | D | Did I get the position?
+JobInterview | D | What score did you give my answers?
+JobInterview | D | What salary did you decide to offer me?
+JobInterview | D | Who else did you interview before me today?
+JobInterview | D | Did my references already reply to you?
+JobInterview | D | When did you say the second interview would be?
+JobInterview | D | What was written on my application form?
+JobInterview | D | Have you spoken to my previous manager yet?
+
+ShoppingStore | A | Excuse me, could you help me find a jacket in medium?
+ShoppingStore | A | Do you have this shirt in a darker colour?
+ShoppingStore | A | Could I try these on before I decide?
+ShoppingStore | A | Where are the fitting rooms, please?
+ShoppingStore | A | Is this item included in the current sale?
+ShoppingStore | A | Could you tell me how much these shoes cost?
+ShoppingStore | A | Can I return this if the size does not fit?
+ShoppingStore | A | I would like to pay by card, please.
+ShoppingStore | B | Excuse me, you have this jacket in the medium size?
+ShoppingStore | B | Do you have this shirt with more dark colour?
+ShoppingStore | B | Can I try it before I will decide?
+ShoppingStore | B | Where is the fitting room located at?
+ShoppingStore | B | This item is include in the sale or not?
+ShoppingStore | B | How much cost for this shoes?
+ShoppingStore | B | If the size not fit, I can return it back?
+ShoppingStore | B | I want pay with the credit card.
+ShoppingStore | C | Medium size
+ShoppingStore | C | Darker colour
+ShoppingStore | C | Fitting room
+ShoppingStore | C | Sale
+ShoppingStore | C | How much
+ShoppingStore | C | Return
+ShoppingStore | C | Card
+ShoppingStore | C | Receipt
+ShoppingStore | D | What was the total for the things I picked?
+ShoppingStore | D | Did the card payment go through?
+ShoppingStore | D | Which size did I decide on in the end?
+ShoppingStore | D | Have you put my purchase in a bag?
+ShoppingStore | D | How much discount did you apply for me?
+ShoppingStore | D | Where did I leave the shirt I was holding?
+ShoppingStore | D | Did you already print my receipt?
+ShoppingStore | D | What time did I come into the store?
+
+TaxiDirections | A | Good evening, could you take me to the central station?
+TaxiDirections | A | How long does the journey usually take at this hour?
+TaxiDirections | A | Could you take the route that avoids the motorway?
+TaxiDirections | A | Would you mind stopping at a bank on the way?
+TaxiDirections | A | Could you please turn left at the next junction?
+TaxiDirections | A | This is fine, you can drop me here, please.
+TaxiDirections | A | Could you tell me the fare to the airport?
+TaxiDirections | A | Do you accept payment by card?
+TaxiDirections | B | Please take me go to the central station.
+TaxiDirections | B | How long time it take in this hour?
+TaxiDirections | B | Can you use the road which not the motorway?
+TaxiDirections | B | Please stop at a bank on the way if you can.
+TaxiDirections | B | Turn to the left in the next junction please.
+TaxiDirections | B | You can drop me at here, is fine.
+TaxiDirections | B | How much is the fare for go to airport?
+TaxiDirections | B | You are accept the card payment?
+TaxiDirections | C | Central station
+TaxiDirections | C | How long
+TaxiDirections | C | No motorway
+TaxiDirections | C | Bank
+TaxiDirections | C | Turn left
+TaxiDirections | C | Stop here
+TaxiDirections | C | Fare
+TaxiDirections | C | Card
+TaxiDirections | D | What was the fare you charged me?
+TaxiDirections | D | Have we passed the bank already?
+TaxiDirections | D | Which route did you decide to take?
+TaxiDirections | D | Did I pay you when I got in?
+TaxiDirections | D | How far are we from the station now?
+TaxiDirections | D | Did you find the address I gave you?
+TaxiDirections | D | What time did you pick me up?
+TaxiDirections | D | Is the meter already running?
+
+DoctorPharmacy | A | Good morning, I have had a sore throat for three days.
+DoctorPharmacy | A | The pain is worse when I swallow something cold.
+DoctorPharmacy | A | I have not had a fever, only a mild headache.
+DoctorPharmacy | A | I am not allergic to any medicine that I know of.
+DoctorPharmacy | A | Could you recommend something for the pain?
+DoctorPharmacy | A | How many times a day should I take this?
+DoctorPharmacy | A | Should I take it before or after a meal?
+DoctorPharmacy | A | Do I need to come back if it does not improve?
+DoctorPharmacy | B | I have sore throat since three day already.
+DoctorPharmacy | B | The pain is more bad when I swallow the cold thing.
+DoctorPharmacy | B | I don't have fever, only a little headache.
+DoctorPharmacy | B | I am not allergic with any medicine.
+DoctorPharmacy | B | Please recommend me something for the pain.
+DoctorPharmacy | B | How many time per day I should take this?
+DoctorPharmacy | B | I must take it before the meal or after?
+DoctorPharmacy | B | If not better, I need come back again?
+DoctorPharmacy | C | Sore throat
+DoctorPharmacy | C | Three days
+DoctorPharmacy | C | No fever
+DoctorPharmacy | C | Headache
+DoctorPharmacy | C | No allergy
+DoctorPharmacy | C | Painkiller
+DoctorPharmacy | C | Twice a day
+DoctorPharmacy | C | After meal
+DoctorPharmacy | D | What did you diagnose me with?
+DoctorPharmacy | D | Which medicine did you give me?
+DoctorPharmacy | D | What was my temperature when you measured it?
+DoctorPharmacy | D | Did the test result come back yet?
+DoctorPharmacy | D | How much did the prescription cost?
+DoctorPharmacy | D | When did you say my follow-up appointment is?
+DoctorPharmacy | D | Have you already written my prescription?
+DoctorPharmacy | D | What did the previous doctor write in my file?
+
+FreeTalk | A | I have been trying to practise speaking English every evening.
+FreeTalk | A | Last weekend I went to a market near my university.
+FreeTalk | A | I find listening easier than speaking, to be honest.
+FreeTalk | A | I would like to travel abroad once I finish my degree.
+FreeTalk | A | My favourite way to relax is cooking something simple.
+FreeTalk | A | I think the hardest part of English is pronunciation.
+FreeTalk | A | I usually study in the library because it is quiet.
+FreeTalk | A | Could you suggest a way to remember new vocabulary?
+FreeTalk | B | I try to practise the speaking English in every evening.
+FreeTalk | B | Last weekend I go to a market near my university.
+FreeTalk | B | For me the listening is more easy than speaking.
+FreeTalk | B | I want to travel abroad after I finish my degree.
+FreeTalk | B | My favourite relax way is cooking something simple.
+FreeTalk | B | I think the most hard part of English is pronunciation.
+FreeTalk | B | I usually study at the library because there is quiet.
+FreeTalk | B | Please suggest me how to remember the new vocabulary.
+FreeTalk | C | Practise every evening
+FreeTalk | C | Market
+FreeTalk | C | Listening easier
+FreeTalk | C | Travel abroad
+FreeTalk | C | Cooking
+FreeTalk | C | Pronunciation
+FreeTalk | C | Library
+FreeTalk | C | Vocabulary
+FreeTalk | D | What did I tell you about my weekend earlier?
+FreeTalk | D | How many times have we spoken before today?
+FreeTalk | D | What score have I got so far in this session?
+FreeTalk | D | Which topics did we already cover?
+FreeTalk | D | Did I mention where I study?
+FreeTalk | D | What did you say my main weakness was?
+FreeTalk | D | How long have we been talking now?
+FreeTalk | D | What was the first thing I said to you?

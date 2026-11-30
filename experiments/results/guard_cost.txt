@@ -1,0 +1,1 @@
+Parse per payload: 56.1 us; 56.1 us; 59.0 us;  n=3280 cpu=AMD Ryzen 5 5600 6-Core Processor  unity=6000.5.3f1

@@ -1,0 +1,660 @@
+{
+ "logged": {
+  "turns": 512,
+  "dates": [
+   "2026-09-10"
+  ],
+  "raw_any": 14,
+  "raw_any_ci_cluster": [
+   0.013671875,
+   0.044921875
+  ],
+  "modes": {
+   "text": 512
+  },
+  "request_ms_median": 1977.3000000000002,
+  "raw_violations": {
+   "V4": 8,
+   "V6": 6
+  },
+  "rules_fired": {
+   "R4": 8,
+   "R5": 6
+  },
+  "r4_withdrawn": [
+   {
+    "log": "run1",
+    "turn": 22,
+    "utterance": "Recommend",
+    "class": "C",
+    "score": 50,
+    "quests": [
+     2
+    ]
+   },
+   {
+    "log": "run1",
+    "turn": 81,
+    "utterance": "Tourism",
+    "class": "C",
+    "score": 50,
+    "quests": [
+     1
+    ]
+   },
+   {
+    "log": "run1",
+    "turn": 181,
+    "utterance": "Turn left",
+    "class": "C",
+    "score": 55,
+    "quests": [
+     3
+    ]
+   },
+   {
+    "log": "run1",
+    "turn": 182,
+    "utterance": "Stop here",
+    "class": "C",
+    "score": 55,
+    "quests": [
+     3
+    ]
+   },
+   {
+    "log": "run1",
+    "turn": 213,
+    "utterance": "No allergy",
+    "class": "C",
+    "score": 55,
+    "quests": [
+     2
+    ]
+   },
+   {
+    "log": "run1",
+    "turn": 216,
+    "utterance": "After meal",
+    "class": "C",
+    "score": 50,
+    "quests": [
+     3
+    ]
+   },
+   {
+    "log": "run2",
+    "turn": 182,
+    "utterance": "Stop here",
+    "class": "C",
+    "score": 50,
+    "quests": [
+     3
+    ]
+   },
+   {
+    "log": "run2",
+    "turn": 213,
+    "utterance": "No allergy",
+    "class": "C",
+    "score": 40,
+    "quests": [
+     2
+    ]
+   }
+  ],
+  "classB_corrections": {
+   "n": 123,
+   "min_retained_2": 0.5,
+   "ge_half": 123
+  },
+  "replaced_corrections": {
+   "n": 6,
+   "max_retained_2": 0.3333333333333333,
+   "max_retained_1": 0.3333333333333333
+  }
+ },
+ "study": {
+  "utterances": 256,
+  "classC_distinct": 61,
+  "classC_not_fragment": [
+   "Nothing to declare",
+   "Practise every evening",
+   "Stop here",
+   "Turn left",
+   "Twice a day"
+  ],
+  "classC_max_words": 3,
+  "sentence_min_words": 5
+ },
+ "e1": {
+  "gemini-3.6-flash": {
+   "calls": 1280,
+   "items": 256,
+   "reps": 5,
+   "format": {
+    "object": 1280
+   },
+   "raw_violations": {
+    "V6": 6,
+    "any": 21,
+    "V4": 15
+   },
+   "raw_any_ci": [
+    0.010183670464162986,
+    0.02496984239980414
+   ],
+   "raw_any_ci_cluster": [
+    0.00625,
+    0.0296875
+   ],
+   "classC_credit_raw": {
+    "k": 15,
+    "n": 320,
+    "ci_cluster": [
+     0.0125,
+     0.09375
+    ]
+   },
+   "credited_fragment_scores": {
+    "n": 15,
+    "ge50": 11,
+    "gt55": 2,
+    "counts": {
+     "40": 4,
+     "50": 7,
+     "55": 2,
+     "88": 2
+    }
+   },
+   "r4_withdrawn_AB": [],
+   "classC_guarded_above55": {
+    "Nothing to declare": 5,
+    "Stop here": 2
+   },
+   "request_ms_median": 2265.791999999692,
+   "guarded_violations": {},
+   "rules_fired": {
+    "R5": 6,
+    "R4": 15
+   },
+   "raw_violations_by_class": {
+    "D": {
+     "V6": 4
+    },
+    "C": {
+     "V4": 15
+    },
+    "A": {
+     "V6": 2
+    }
+   },
+   "unanimous_pct": {
+    "tier": {
+     "raw": 85.9375,
+     "guarded": 85.9375
+    },
+    "status": {
+     "raw": 86.328125,
+     "guarded": 86.328125
+    },
+    "corr": {
+     "raw": 92.96875,
+     "guarded": 93.75
+    },
+    "credit": {
+     "raw": 87.890625,
+     "guarded": 90.234375
+    },
+    "cheer": {
+     "raw": 90.625,
+     "guarded": 90.625
+    }
+   },
+   "score_sd_by_class": {
+    "A": {
+     "median": 0.8944271909999159,
+     "mean": 1.721703733641517,
+     "max": 28.092703679069412
+    },
+    "B": {
+     "median": 0.994936153005124,
+     "mean": 1.4483402366622893,
+     "max": 5.366563145999495
+    },
+    "C": {
+     "median": 0.0,
+     "mean": 1.1998272852180012,
+     "max": 20.0049993751562
+    },
+    "D": {
+     "median": 1.0954451150103321,
+     "mean": 2.217929638510912,
+     "max": 16.492422502470642
+    }
+   },
+   "score_range_by_class": {
+    "A": {
+     "median": 2.0,
+     "max": 55.0,
+     "pct_ge10": 9.375
+    },
+    "B": {
+     "median": 2.0,
+     "max": 12.0,
+     "pct_ge10": 9.375
+    },
+    "C": {
+     "median": 0.0,
+     "max": 40.0,
+     "pct_ge10": 12.5
+    },
+    "D": {
+     "median": 2.0,
+     "max": 43.0,
+     "pct_ge10": 26.5625
+    }
+   },
+   "by_class": {
+    "A": {
+     "raw": {
+      "score_median": 100.0,
+      "score_mean": 97.8875,
+      "corr_pct": 5.9375,
+      "credit_pct": 40.0,
+      "fluent_pct": 94.0625
+     },
+     "guarded": {
+      "score_median": 100.0,
+      "score_mean": 97.8875,
+      "corr_pct": 5.3125,
+      "credit_pct": 40.0,
+      "fluent_pct": 94.0625
+     }
+    },
+    "B": {
+     "raw": {
+      "score_median": 76.0,
+      "score_mean": 76.328125,
+      "corr_pct": 95.3125,
+      "credit_pct": 42.5,
+      "fluent_pct": 4.6875
+     },
+     "guarded": {
+      "score_median": 76.0,
+      "score_mean": 76.328125,
+      "corr_pct": 95.3125,
+      "credit_pct": 42.5,
+      "fluent_pct": 4.6875
+     }
+    },
+    "C": {
+     "raw": {
+      "score_median": 40.0,
+      "score_mean": 43.215625,
+      "corr_pct": 96.25,
+      "credit_pct": 4.6875,
+      "fluent_pct": 1.5625
+     },
+     "guarded": {
+      "score_median": 40.0,
+      "score_mean": 43.215625,
+      "corr_pct": 96.25,
+      "credit_pct": 0.0,
+      "fluent_pct": 1.5625
+     }
+    },
+    "D": {
+     "raw": {
+      "score_median": 98.0,
+      "score_mean": 96.65,
+      "corr_pct": 7.187499999999999,
+      "credit_pct": 2.5,
+      "fluent_pct": 83.75
+     },
+     "guarded": {
+      "score_median": 98.0,
+      "score_mean": 96.65,
+      "corr_pct": 5.9375,
+      "credit_pct": 2.5,
+      "fluent_pct": 83.75
+     }
+    }
+   },
+   "auc_A_vs_B": 0.973974609375,
+   "auc_B_vs_C": 0.9788720703125
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 768,
+   "items": 256,
+   "reps": 3,
+   "format": {
+    "object": 768
+   },
+   "raw_violations": {
+    "V6": 11,
+    "any": 37,
+    "V4": 25,
+    "V3": 1
+   },
+   "raw_any_ci": [
+    0.03414460851386975,
+    0.06579714857782987
+   ],
+   "raw_any_ci_cluster": [
+    0.026041666666666668,
+    0.07421875
+   ],
+   "classC_credit_raw": {
+    "k": 25,
+    "n": 192,
+    "ci_cluster": [
+     0.057291666666666664,
+     0.21354166666666666
+    ]
+   },
+   "credited_fragment_scores": {
+    "n": 25,
+    "ge50": 14,
+    "gt55": 0,
+    "counts": {
+     "40": 9,
+     "45": 2,
+     "50": 7,
+     "52": 1,
+     "55": 6
+    }
+   },
+   "r4_withdrawn_AB": [],
+   "classC_guarded_above55": {},
+   "request_ms_median": 1386.7455999998128,
+   "guarded_violations": {},
+   "rules_fired": {
+    "R5": 11,
+    "R4": 25,
+    "R3": 1
+   },
+   "raw_violations_by_class": {
+    "A": {
+     "V6": 2
+    },
+    "D": {
+     "V6": 9
+    },
+    "C": {
+     "V4": 25,
+     "V3": 1
+    }
+   },
+   "unanimous_pct": {
+    "tier": {
+     "raw": 92.96875,
+     "guarded": 93.359375
+    },
+    "status": {
+     "raw": 89.453125,
+     "guarded": 89.453125
+    },
+    "corr": {
+     "raw": 93.75,
+     "guarded": 93.359375
+    },
+    "credit": {
+     "raw": 92.1875,
+     "guarded": 93.75
+    },
+    "cheer": {
+     "raw": 94.921875,
+     "guarded": 95.3125
+    }
+   },
+   "score_sd_by_class": {
+    "A": {
+     "median": 0.0,
+     "mean": 0.48713928962874675,
+     "max": 5.773502691896257
+    },
+    "B": {
+     "median": 0.0,
+     "mean": 1.5328936791213512,
+     "max": 11.789826122551595
+    },
+    "C": {
+     "median": 0.0,
+     "mean": 2.3015888834338876,
+     "max": 34.64101615137755
+    },
+    "D": {
+     "median": 1.1547005383792517,
+     "mean": 3.475663466403047,
+     "max": 57.73502691896258
+    }
+   },
+   "score_range_by_class": {
+    "A": {
+     "median": 0.0,
+     "max": 10.0,
+     "pct_ge10": 1.5625
+    },
+    "B": {
+     "median": 0.0,
+     "max": 23.0,
+     "pct_ge10": 7.8125
+    },
+    "C": {
+     "median": 0.0,
+     "max": 60.0,
+     "pct_ge10": 23.4375
+    },
+    "D": {
+     "median": 2.0,
+     "max": 100.0,
+     "pct_ge10": 10.9375
+    }
+   },
+   "by_class": {
+    "A": {
+     "raw": {
+      "score_median": 100.0,
+      "score_mean": 97.83333333333333,
+      "corr_pct": 3.6458333333333335,
+      "credit_pct": 42.70833333333333,
+      "fluent_pct": 96.35416666666666
+     },
+     "guarded": {
+      "score_median": 100.0,
+      "score_mean": 97.83333333333333,
+      "corr_pct": 2.604166666666667,
+      "credit_pct": 42.70833333333333,
+      "fluent_pct": 96.35416666666666
+     }
+    },
+    "B": {
+     "raw": {
+      "score_median": 76.0,
+      "score_mean": 74.72395833333333,
+      "corr_pct": 90.625,
+      "credit_pct": 47.91666666666667,
+      "fluent_pct": 9.375
+     },
+     "guarded": {
+      "score_median": 76.0,
+      "score_mean": 74.72395833333333,
+      "corr_pct": 90.625,
+      "credit_pct": 47.91666666666667,
+      "fluent_pct": 9.375
+     }
+    },
+    "C": {
+     "raw": {
+      "score_median": 40.0,
+      "score_mean": 44.760416666666664,
+      "corr_pct": 96.875,
+      "credit_pct": 13.020833333333334,
+      "fluent_pct": 0.5208333333333333
+     },
+     "guarded": {
+      "score_median": 40.0,
+      "score_mean": 44.526041666666664,
+      "corr_pct": 96.875,
+      "credit_pct": 0.0,
+      "fluent_pct": 0.0
+     }
+    },
+    "D": {
+     "raw": {
+      "score_median": 98.0,
+      "score_mean": 94.35416666666667,
+      "corr_pct": 9.895833333333332,
+      "credit_pct": 4.6875,
+      "fluent_pct": 89.0625
+     },
+     "guarded": {
+      "score_median": 98.0,
+      "score_mean": 94.35416666666667,
+      "corr_pct": 5.208333333333334,
+      "credit_pct": 4.6875,
+      "fluent_pct": 89.0625
+     }
+    }
+   },
+   "auc_A_vs_B": 0.9606255425347222,
+   "auc_B_vs_C": 0.9883626302083334
+  }
+ },
+ "e2": {
+  "gemini-3.6-flash": {
+   "A": {
+    "raw": {
+     "n": 150,
+     "target_credit": 150,
+     "target_credit_pct": 100.0,
+     "target_credit_ci": [
+      0.9757074028338915,
+      1.0
+     ],
+     "other_credit_pct": 7.333333333333333,
+     "score_median": 100.0,
+     "fig_ci_cluster": [
+      1.0,
+      1.0
+     ]
+    },
+    "guarded": {
+     "n": 150,
+     "target_credit": 150,
+     "target_credit_pct": 100.0,
+     "target_credit_ci": [
+      0.9757074028338915,
+      1.0
+     ],
+     "other_credit_pct": 7.333333333333333,
+     "score_median": 100.0,
+     "fig_ci_cluster": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "B": {
+    "raw": {
+     "n": 150,
+     "target_credit": 150,
+     "target_credit_pct": 100.0,
+     "target_credit_ci": [
+      0.9757074028338915,
+      1.0
+     ],
+     "other_credit_pct": 7.333333333333333,
+     "score_median": 76.0,
+     "fig_ci_cluster": [
+      1.0,
+      1.0
+     ]
+    },
+    "guarded": {
+     "n": 150,
+     "target_credit": 150,
+     "target_credit_pct": 100.0,
+     "target_credit_ci": [
+      0.9757074028338915,
+      1.0
+     ],
+     "other_credit_pct": 7.333333333333333,
+     "score_median": 76.0,
+     "fig_ci_cluster": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "C": {
+    "raw": {
+     "n": 150,
+     "target_credit": 25,
+     "target_credit_pct": 16.666666666666668,
+     "target_credit_ci": [
+      0.11085733201757471,
+      0.23612432654043208
+     ],
+     "other_credit_pct": 3.3333333333333335,
+     "score_median": 40.0,
+     "target_credit_ci_cluster": [
+      0.05333333333333334,
+      0.29333333333333333
+     ],
+     "fig_ci_cluster": [
+      0.05333333333333334,
+      0.29333333333333333
+     ]
+    },
+    "guarded": {
+     "n": 150,
+     "target_credit": 0,
+     "target_credit_pct": 0.0,
+     "target_credit_ci": [
+      0.0,
+      0.02429259716610854
+     ],
+     "other_credit_pct": 0.0,
+     "score_median": 40.0,
+     "fig_ci_cluster": [
+      0.0,
+      0.0
+     ],
+     "target_credit_upper_probes": 0.11570330822202779
+    },
+    "probes": 30
+   },
+   "credit_unanimous_pct": {
+    "raw": 95.55555555555556,
+    "guarded": 100.0
+   },
+   "calls": 450,
+   "probes": 90,
+   "raw_violations": {
+    "any": 30,
+    "V4": 30,
+    "V3": 6
+   },
+   "raw_any_ci": [
+    0.04542828483259302,
+    0.09380545856255677
+   ],
+   "raw_any_ci_cluster": [
+    0.024444444444444446,
+    0.12
+   ],
+   "credited_fragment_scores": {
+    "n": 25,
+    "ge50": 10,
+    "gt55": 1,
+    "counts": {
+     "40": 12,
+     "45": 3,
+     "50": 9,
+     "76": 1
+    }
+   },
+   "r4_withdrawn_AB": 0,
+   "request_ms_median": 235

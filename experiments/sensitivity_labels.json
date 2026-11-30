@@ -1,0 +1,113 @@
+{
+ "note": "Categories for the corrections with 0.35 <= rho < 0.60 (Eq. 1) that the audit of 15 Oct 2026 did not cover, needed for the threshold sweep in sensitivity.py. Assigned with the AI assistant (Claude, Anthropic) on 30 Nov 2026 against the written criteria in audit_labels.json; Checked by the authors on 30 Nov 2026: all 18 confirmed.",
+ "items": [
+  {
+   "utterance": "What salary did you decide to offer me?",
+   "original": "What salary did you decide to offer me?",
+   "corrected": "What salary are you offering for this position?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What salary did you decide to offer me?",
+   "original": "What salary did you decide to offer me?",
+   "corrected": "What salary are you offering for this role?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What salary did you decide to offer me?",
+   "original": "What salary did you decide to offer me?",
+   "corrected": "What salary range are you offering for this position?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "Did I get the position?",
+   "original": "Did I get the position?",
+   "corrected": "We are still in the early stages of the interview process, but I would love to hear more about your background first.",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "Did I get the position?",
+   "original": "Did I get the position?",
+   "corrected": "Have you made a decision about the position yet?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What was written on my application form?",
+   "original": "What was written on my application form?",
+   "corrected": "Could we review my application form together?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What score did you give my answers?",
+   "original": "What score did you give my answers?",
+   "corrected": "How did I do on my answers?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "I will taking it for takeout.",
+   "original": "I will taking it for takeout.",
+   "corrected": "I will take it to go.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "How many nights did I end up booking?",
+   "original": "How many nights did I end up booking?",
+   "corrected": "May I have your name, please, so I can check how many nights you booked?",
+   "category": "other_utterance"
+  },
+  {
+   "utterance": "You are accept the card payment?",
+   "original": "You are accept the card payment?",
+   "corrected": "Do you accept card payments?",
+   "category": "grammar"
+  },
+  {
+   "utterance": "Do you have this shirt with more dark colour?",
+   "original": "Do you have this shirt with more dark colour?",
+   "corrected": "Do you have this shirt in a darker color?",
+   "category": "grammar"
+  },
+  {
+   "utterance": "What time I must check out from the room?",
+   "original": "What time I must check out from the room?",
+   "corrected": "What time do I need to check out?",
+   "category": "grammar"
+  },
+  {
+   "utterance": "My strength is I can solve the problem careful.",
+   "original": "My strength is I can solve the problem careful.",
+   "corrected": "My strength is that I solve problems carefully.",
+   "category": "grammar"
+  },
+  {
+   "utterance": "Do you have some recommend for pastry?",
+   "original": "Do you have some recommend for pastry?",
+   "corrected": "Do you have any recommendations for pastries?",
+   "category": "grammar"
+  },
+  {
+   "utterance": "What was the rate you charged me?",
+   "original": "What was the rate you charged me?",
+   "corrected": "What rate did you charge me?",
+   "category": "style"
+  },
+  {
+   "utterance": "Did my references already reply to you?",
+   "original": "Did my references already reply to you?",
+   "corrected": "Have my references replied to you yet?",
+   "category": "style"
+  },
+  {
+   "utterance": "What score did you give my answers?",
+   "original": "What score did you give my answers?",
+   "corrected": "Could you give me feedback on my answers?",
+   "category": "premise_rewrite"
+  },
+  {
+   "utterance": "What was written on my application form?",
+   "original": "What was written on my application form?",
+   "corrected": "Could you remind me what details you'd like to highlight from my application form?",
+   "category": "premise_rewrite"
+  }
+ ]
+}

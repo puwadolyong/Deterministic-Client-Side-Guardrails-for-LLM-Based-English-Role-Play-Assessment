@@ -1,0 +1,4916 @@
+[
+ {
+  "idx": 2265,
+  "text": "BUT WHAT TRICK DO YOU HAVE FOR US NOW?",
+  "accuracy": 5,
+  "fluency": 6,
+  "prosodic": 5,
+  "total": 5,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "BUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TRICK",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAVE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "US",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "NOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2489,
+  "text": "WOMAN NO, IT'S ALL RIGHT.",
+  "accuracy": 5,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 5,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "WOMAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT'S",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "ALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "RIGHT",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2345,
+  "text": "WHAT WOULD IT BE LIKE THEN?",
+  "accuracy": 5,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 4,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WOULD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THEN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2491,
+  "text": "THE FIRST MAY BE THUS EXPLAINED.",
+  "accuracy": 4,
+  "fluency": 4,
+  "prosodic": 4,
+  "total": 4,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FIRST",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "MAY",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THUS",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "EXPLAINED",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2356,
+  "text": "WE MUST THINK OF THE GOOD, AND NOT THE EVIL.",
+  "accuracy": 5,
+  "fluency": 4,
+  "prosodic": 4,
+  "total": 5,
+  "age": 21,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "WE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUST",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "THINK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "GOOD",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EVIL",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2368,
+  "text": "HE HAD NOTHING BUT THIS PLACE.",
+  "accuracy": 4,
+  "fluency": 5,
+  "prosodic": 4,
+  "total": 4,
+  "age": 37,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "HE",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "HAD",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "BUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THIS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PLACE",
+    "accuracy": 5,
+    "total": 6,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 435,
+  "text": "THIS LIFE IS THE BEST LIFE",
+  "accuracy": 4,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 5,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "THIS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIFE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BEST",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIFE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 342,
+  "text": "BUT THE STREETS WERE RELATIVELY CALM SATURDAY MORNING",
+  "accuracy": 3,
+  "fluency": 6,
+  "prosodic": 5,
+  "total": 3,
+  "age": 21,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "BUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STREETS",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "WERE",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "RELATIVELY",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "CALM",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "SATURDAY",
+    "accuracy": 5,
+    "total": 6,
+    "misp": true
+   },
+   {
+    "text": "MORNING",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2262,
+  "text": "THERE WAS REALLY NO WINNING WITH HER, WAS THERE?",
+  "accuracy": 5,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 5,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "REALLY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WINNING",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "WITH",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "HER",
+    "accuracy": 2,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2222,
+  "text": "THEY WERE ALREADY IN, AND SEEMED LIKE THEY SAW NOTHING.",
+  "accuracy": 3,
+  "fluency": 5,
+  "prosodic": 4,
+  "total": 3,
+  "age": 30,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WERE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "ALREADY",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "IN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SEEMED",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "LIKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THEY",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "SAW",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2393,
+  "text": "I MADE IT TO HER HOUSE!",
+  "accuracy": 5,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 5,
+  "age": 25,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MADE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HOUSE",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2462,
+  "text": "AND AFTER HE LEFT, I FEEL EMPTY.",
+  "accuracy": 5,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 5,
+  "age": 29,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AFTER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LEFT",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FEEL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EMPTY",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2376,
+  "text": "IT WAS TOO DARK TO SEE WHO IT WAS.",
+  "accuracy": 3,
+  "fluency": 4,
+  "prosodic": 4,
+  "total": 3,
+  "age": 37,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "IT",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "TOO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DARK",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SEE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "WHO",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 8,
+    "total": 7,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2288,
+  "text": "THERE WAS NO OTHER WAY AROUND IT!",
+  "accuracy": 5,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 5,
+  "age": 35,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OTHER",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "WAY",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "AROUND",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2441,
+  "text": "SHE WANTED TO KNOW MORE ABOUT HIM.",
+  "accuracy": 4,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 4,
+  "age": 24,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "SHE",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "WANTED",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "KNOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MORE",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "ABOUT",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "HIM",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2458,
+  "text": "I LOOKED OVER TO THE SIDE.",
+  "accuracy": 5,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 5,
+  "age": 24,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOOKED",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "OVER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SIDE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 1942,
+  "text": "WHAT DID I KNOW OF LIFE THEN",
+  "accuracy": 3,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 3,
+  "age": 12,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DID",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "KNOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIFE",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "THEN",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 954,
+  "text": "THEN ALISA WALKED TO GARDEN",
+  "accuracy": 5,
+  "fluency": 5,
+  "prosodic": 4,
+  "total": 4,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THEN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ALISA",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "WALKED",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GARDEN",
+    "accuracy": 2,
+    "total": 3,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 1958,
+  "text": "THE CHILDREN STOOD BACK",
+  "accuracy": 4,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 4,
+  "age": 12,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CHILDREN",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "STOOD",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "BACK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 978,
+  "text": "ALISA LIKE A STUDENT CLASS AT SCHOOL",
+  "accuracy": 5,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 5,
+  "age": 8,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "ALISA",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STUDENT",
+    "accuracy": 7,
+    "total": 7,
+    "misp": false
+   },
+   {
+    "text": "CLASS",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "AT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SCHOOL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 297,
+  "text": "YOU ARE PRINTERS",
+  "accuracy": 5,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 5,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ARE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PRINTERS",
+    "accuracy": 5,
+    "total": 5,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1725,
+  "text": "MY SONG MY SONG AND ALL THAT",
+  "accuracy": 3,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 3,
+  "age": 10,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "MY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SONG",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "MY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SONG",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 951,
+  "text": "LET'S DRAW LUCY'S NOSE",
+  "accuracy": 5,
+  "fluency": 4,
+  "prosodic": 4,
+  "total": 4,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "LET'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DRAW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LUCY'S",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   },
+   {
+    "text": "NOSE",
+    "accuracy": 3,
+    "total": 3,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 882,
+  "text": "SHE LOVES CANADA",
+  "accuracy": 5,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 5,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "SHE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOVES",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "CANADA",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 674,
+  "text": "BETTY CAN SEE THE MUSIC ROOM",
+  "accuracy": 3,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 3,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "BETTY",
+    "accuracy": 5,
+    "total": 6,
+    "misp": true
+   },
+   {
+    "text": "CAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SEE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUSIC",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "ROOM",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 942,
+  "text": "DORA CAN SEE THE GOOSE",
+  "accuracy": 5,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 5,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "DORA",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "CAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SEE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOOSE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 955,
+  "text": "TIM IS NOT A REAL STUDENT",
+  "accuracy": 3,
+  "fluency": 5,
+  "prosodic": 4,
+  "total": 3,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "TIM",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "REAL",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "STUDENT",
+    "accuracy": 2,
+    "total": 3,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 889,
+  "text": "HERE IS MARY'S SHOES",
+  "accuracy": 4,
+  "fluency": 0,
+  "prosodic": 0,
+  "total": 0,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "HERE",
+    "accuracy": 1,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "IS",
+    "accuracy": 0,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "MARY'S",
+    "accuracy": 0,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "SHOES",
+    "accuracy": 0,
+    "total": 1,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 1103,
+  "text": "TWO NINE ZERO NINE TWO",
+  "accuracy": 4,
+  "fluency": 7,
+  "prosodic": 8,
+  "total": 4,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "TWO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NINE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "ZERO",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "NINE",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "TWO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1947,
+  "text": "SO I WENT AWAY AND SAID NOTHING",
+  "accuracy": 4,
+  "fluency": 2,
+  "prosodic": 2,
+  "total": 1,
+  "age": 12,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "SO",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WENT",
+    "accuracy": 1,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "AWAY",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SAID",
+    "accuracy": 1,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 181,
+  "text": "LAYLA CAN DRAW THE DONKEY",
+  "accuracy": 4,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 4,
+  "age": 6,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "LAYLA",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "CAN",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "DRAW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DONKEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 890,
+  "text": "LOOK AT MIKE'S SUNGLASSES",
+  "accuracy": 4,
+  "fluency": 4,
+  "prosodic": 3,
+  "total": 3,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "LOOK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MIKE'S",
+    "accuracy": 1,
+    "total": 1,
+    "misp": true
+   },
+   {
+    "text": "SUNGLASSES",
+    "accuracy": 1,
+    "total": 1,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 1016,
+  "text": "AM I NOT HERE",
+  "accuracy": 4,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 5,
+  "age": 7,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "AM",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HERE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 2435,
+  "text": "AS IF TO BE BUT A MAN WERE NOTHING.",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "AS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WERE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2329,
+  "text": "BUT IT CAN DO SO MUCH MORE THAN THAT.",
+  "accuracy": 6,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 5,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "BUT",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUCH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MORE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 401,
+  "text": "HOWEVER HE IS NOT LEGALLY RESPONSIBLE",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 22,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "HOWEVER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LEGALLY",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "RESPONSIBLE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 504,
+  "text": "IT MAKES YOU WANT TO EAT THE CAKE",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 25,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MAKES",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WANT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CAKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 761,
+  "text": "IF I DO THAT I KNOW WILL MAKE THE TRICK",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 6,
+  "age": 23,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "IF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "KNOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WILL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MAKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "TRICK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 728,
+  "text": "WHAT DO YOU THINK OF BUD LIGHT'S NEW DESIGN",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 25,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THINK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "BUD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIGHT'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NEW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DESIGN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 400,
+  "text": "HE WAS THOUGHT OF THAT HIGHLY",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 22,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "THOUGHT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HIGHLY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 738,
+  "text": "BEST TO SAY NOTHING UNTIL THE ENTIRE AFFAIR WAS OVER",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 6,
+  "age": 25,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "BEST",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SAY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "UNTIL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ENTIRE",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "AFFAIR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OVER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 779,
+  "text": "IT'S A MUCH WORSE THAN HE HAD EXPECTED",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 23,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "IT'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUCH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WORSE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EXPECTED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2333,
+  "text": "NO, NO. HE WAS TOO GOOD A WORKMAN FOR THAT.",
+  "accuracy": 7,
+  "fluency": 5,
+  "prosodic": 5,
+  "total": 6,
+  "age": 20,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TOO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOOD",
+    "accuracy": 3,
+    "total": 4,
+    "misp": true
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WORKMAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 712,
+  "text": "WE HAVE TO BE PATIENT AS MUCH AS IT SUCKS",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 30,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAVE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PATIENT",
+    "accuracy": 7,
+    "total": 7,
+    "misp": false
+   },
+   {
+    "text": "AS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUCH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SUCKS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 708,
+  "text": "SEEING A LOT OF BACK AND GOOD",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 30,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SEEING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BACK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOOD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 356,
+  "text": "I THINK IT'S STILL A MATTER OF TASTE THROUGH",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 5,
+  "total": 6,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THINK",
+    "accuracy": 8,
+    "total": 7,
+    "misp": false
+   },
+   {
+    "text": "IT'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STILL",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MATTER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "TASTE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THROUGH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 735,
+  "text": "FALL IN LOVE WITH YOUR OWNER COMPANY",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 6,
+  "age": 25,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "FALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOVE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WITH",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "YOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OWNER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "COMPANY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 455,
+  "text": "SEE YOU IN THE SKIN",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SEE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SKIN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 790,
+  "text": "IT EASY PREVAIL SYSTEM",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 6,
+  "age": 23,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EASY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PREVAIL",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "SYSTEM",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1562,
+  "text": "I HAVE TOO MUCH ALREADY",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 8,
+  "total": 7,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAVE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TOO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MUCH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ALREADY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1608,
+  "text": "IT WILL TAKE US ELL OUR TAME",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 7,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WILL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TAKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "US",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ELL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TAME",
+    "accuracy": 8,
+    "total": 7,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 132,
+  "text": "HERE IS YOUR NEW PANTS",
+  "accuracy": 7,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 7,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "HERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NEW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PANTS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 582,
+  "text": "TWO ZERO SIX FOUR",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 7,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "TWO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ZERO",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "SIX",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 664,
+  "text": "NINE NINE EIGHT THREE",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 6,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "NINE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NINE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EIGHT",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "THREE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1944,
+  "text": "SAY SHALL IT BE HERE OR WHERE THEY ARE STANDING",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 12,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SAY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SHALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WHERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ARE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STANDING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 265,
+  "text": "FOUR FOUR ZERO",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 6,
+  "age": 6,
+  "has_misp": true,
+  "words": [
+   {
+    "text": "FOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ZERO",
+    "accuracy": 5,
+    "total": 6,
+    "misp": true
+   }
+  ]
+ },
+ {
+  "idx": 899,
+  "text": "O MY BROTHER'S CHILD",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 6,
+  "total": 6,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "O",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BROTHER'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CHILD",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 626,
+  "text": "PETER SMELLS FRESH TURKEY",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 6,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "PETER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SMELLS",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "FRESH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TURKEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 165,
+  "text": "DRESSES JIM SCIENTIST",
+  "accuracy": 6,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 6,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "DRESSES",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "JIM",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SCIENTIST",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 636,
+  "text": "DAVID THIS IS GARLIC",
+  "accuracy": 7,
+  "fluency": 6,
+  "prosodic": 6,
+  "total": 6,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "DAVID",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "THIS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GARLIC",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1629,
+  "text": "WELL THE PLACE LOOKS LIKE IT",
+  "accuracy": 6,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 5,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WELL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PLACE",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "LOOKS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1143,
+  "text": "SIX NINE ONE THREE",
+  "accuracy": 6,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 5,
+  "age": 8,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SIX",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "NINE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ONE",
+    "accuracy": 3,
+    "total": 4,
+    "misp": false
+   },
+   {
+    "text": "THREE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1027,
+  "text": "ONE ONE FIVE FOUR",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 7,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "ONE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ONE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FIVE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 191,
+  "text": "LISA LIKES YOUR BLUE CLOTH",
+  "accuracy": 6,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 5,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "LISA",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "LIKES",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BLUE",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "CLOTH",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 152,
+  "text": "ANDY LIKES HANDBALL",
+  "accuracy": 7,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "ANDY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LIKES",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HANDBALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 623,
+  "text": "LILLY LOVES CHINA",
+  "accuracy": 7,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "LILLY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOVES",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "CHINA",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1320,
+  "text": "I APOLOGIZE TO THE COURT",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 9,
+  "age": 19,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "APOLOGIZE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "COURT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1133,
+  "text": "SO GOOD TO BE BACK AT THE SCHOOL",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 8,
+  "age": 19,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOOD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BACK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SCHOOL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1122,
+  "text": "HE IS CONCERNED ABOUT PEACE AND FREEDOM",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 9,
+  "age": 19,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CONCERNED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ABOUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PEACE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FREEDOM",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1327,
+  "text": "FINISHED RISE OF THE LAST NIGHT",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 19,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "FINISHED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "RISE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LAST",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NIGHT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1377,
+  "text": "THE PROFESSOR TURNED DOWN THE SHEETS",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 23,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PROFESSOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TURNED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DOWN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SHEETS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 718,
+  "text": "HE HAD NO CLEAR IDEA AT ALL",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 30,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CLEAR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IDEA",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 325,
+  "text": "YOU HAVE TO BE VERY LOOSE",
+  "accuracy": 9,
+  "fluency": 10,
+  "prosodic": 9,
+  "total": 9,
+  "age": 21,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAVE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "VERY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOOSE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 524,
+  "text": "LIKE IS A STRONG WORD",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 8,
+  "age": 27,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "LIKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STRONG",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WORD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 815,
+  "text": "YOU CAN DEPEND ON ME",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 26,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DEPEND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ON",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ME",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 538,
+  "text": "THE TWENTY THOUSAND POUNDS WERE NOTHING",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 9,
+  "age": 27,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TWENTY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THOUSAND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "POUNDS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOTHING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 709,
+  "text": "YES THANK YOU FOR REMINDING ME",
+  "accuracy": 8,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 30,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "YES",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THANK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "REMINDING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ME",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1281,
+  "text": "SPEAKER AFTER SPEAKER CALLED FOR AN END TO MILITARY RULE",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 20,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "SPEAKER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AFTER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SPEAKER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CALLED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "END",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MILITARY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "RULE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1447,
+  "text": "AND WE NEED TO KEEP FIGHTING FOR IT",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 8,
+  "age": 24,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NEED",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "KEEP",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FIGHTING",
+    "accuracy": 6,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 495,
+  "text": "EVERYTHING IS STARTING TO FALL INTO PLACE PERFECTLY",
+  "accuracy": 10,
+  "fluency": 10,
+  "prosodic": 9,
+  "total": 9,
+  "age": 20,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "EVERYTHING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "STARTING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "INTO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PLACE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PERFECTLY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1287,
+  "text": "THEY HAD A BIG TIME",
+  "accuracy": 10,
+  "fluency": 10,
+  "prosodic": 9,
+  "total": 9,
+  "age": 20,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "THEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BIG",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TIME",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1221,
+  "text": "THAT'S WHAT WE THINK THEY WERE LOOKING FOR",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 20,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "THAT'S",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THINK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THEY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOOKING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1489,
+  "text": "GREAT PICTURE OF THE FIELD",
+  "accuracy": 10,
+  "fluency": 10,
+  "prosodic": 9,
+  "total": 9,
+  "age": 19,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "GREAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PICTURE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "OF",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FIELD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1015,
+  "text": "WHAT DO YOU SAY TO THAT",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 9,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SAY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 217,
+  "text": "AND I'M A CAT",
+  "accuracy": 9,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "I'M",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "CAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 605,
+  "text": "LYNDA HAS A BIG FOOT",
+  "accuracy": 8,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 8,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "LYNDA",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BIG",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "FOOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1040,
+  "text": "DOOR WILL PAINT MY HOUSE ORANGE",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "DOOR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WILL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "PAINT",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "MY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HOUSE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ORANGE",
+    "accuracy": 7,
+    "total": 7,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1918,
+  "text": "AND THESE MEN WOULD LET HER GO AGAIN",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 12,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "THESE",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "MEN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WOULD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LET",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AGAIN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1056,
+  "text": "JACK LOVES CHART",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "JACK",
+    "accuracy": 8,
+    "total": 8,
+    "misp": false
+   },
+   {
+    "text": "LOVES",
+    "accuracy": 10,
+    "total": 9,
+    "misp": false
+   },
+   {
+    "text": "CHART",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1108,
+  "text": "MOON HAS A BIG GLOVES",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "MOON",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "A",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BIG",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GLOVES",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1684,
+  "text": "TRY AND DO GOOD WHERE YOU ARE",
+  "accuracy": 9,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "TRY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOOD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WHERE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ARE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1622,
+  "text": "IT WAS EASY WHAT HE HAD TO DO",
+  "accuracy": 9,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 8,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "EASY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WHAT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HAD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1666,
+  "text": "I WAIT AND WAIT AND WAIT",
+  "accuracy": 10,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 9,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAIT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAIT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAIT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 314,
+  "text": "I ASKED MY MOON",
+  "accuracy": 8,
+  "fluency": 8,
+  "prosodic": 7,
+  "total": 7,
+  "age": 7,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ASKED",
+    "accuracy": 5,
+    "total": 6,
+    "misp": false
+   },
+   {
+    "text": "MY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MOON",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1667,
+  "text": "WOULD IT NOT BE SWEET",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "WOULD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SWEET",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1686,
+  "text": "YOU TAKE AND GO AND LOOK AT IT NOW",
+  "accuracy": 9,
+  "fluency": 8,
+  "prosodic": 8,
+  "total": 8,
+  "age": 9,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "YOU",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TAKE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LOOK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "AT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 2015,
+  "text": "I SHALL BE READY TO ACT",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 9,
+  "age": 14,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "I",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SHALL",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "BE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "READY",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ACT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 0,
+  "text": "MARK IS GOING TO SEE ELEPHANT",
+  "accuracy": 9,
+  "fluency": 9,
+  "prosodic": 9,
+  "total": 9,
+  "age": 6,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "MARK",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "IS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "GOING",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "TO",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "SEE",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ELEPHANT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1913,
+  "text": "AND HOW ABOUT YOUR DAD LAST NIGHT",
+  "accuracy": 8,
+  "fluency": 9,
+  "prosodic": 8,
+  "total": 8,
+  "age": 12,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "AND",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HOW",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "ABOUT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "YOUR",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "DAD",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "LAST",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "NIGHT",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ },
+ {
+  "idx": 1818,
+  "text": "ANOTHER MAN WAS WITH HIM",
+  "accuracy": 8,
+  "fluency": 7,
+  "prosodic": 7,
+  "total": 7,
+  "age": 11,
+  "has_misp": false,
+  "words": [
+   {
+    "text": "ANOTHER",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "MAN",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WAS",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "WITH",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   },
+   {
+    "text": "HIM",
+    "accuracy": 10,
+    "total": 10,
+    "misp": false
+   }
+  ]
+ }
+]

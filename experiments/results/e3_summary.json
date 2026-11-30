@@ -1,0 +1,88 @@
+{
+ "trials": 3,
+ "max_attempts": 2,
+ "models": {
+  "gemini-3.6-flash": {
+   "payloads": 51,
+   "repair_trials": 153,
+   "fixed_first_attempt": 153,
+   "fixed_within_max": 153,
+   "fixed_first_pct": 100.0,
+   "fixed_within_max_pct": 100.0,
+   "still_violating": 0,
+   "new_violation": 0,
+   "payloads_fixed_every_trial": 51,
+   "extra_calls_mean": 1.0,
+   "extra_ms_median": 2251.945500000147,
+   "extra_ms_p90": 2695.6714799996917,
+   "reply_changed": 150,
+   "reply_changed_pct": 98.03921568627452,
+   "agrees_with_guard": 95,
+   "agrees_with_guard_pct": 62.091503267973856,
+   "same_credit_as_guard": 153,
+   "same_correction_presence_as_guard": 134,
+   "same_score_as_guard": 97,
+   "same_score_pct": 63.39869281045752,
+   "tier_differs_from_guard": 19,
+   "tier_differs_pct": 12.418300653594772,
+   "v3": {
+    "n": 18,
+    "score_le55": 18
+   },
+   "v4": {
+    "n": 135,
+    "credit_withdrawn": 135
+   },
+   "v6": {
+    "n": 18,
+    "correction_removed": 16,
+    "correction_rewritten_ok": 2
+   },
+   "turns": 1730,
+   "trigger_pct": 2.947976878612717,
+   "extra_calls_per_100_turns": 2.947976878612717,
+   "extra_ms_per_turn_mean": 68.51414899807362
+  },
+  "gemini-3.5-flash-lite": {
+   "payloads": 77,
+   "repair_trials": 231,
+   "fixed_first_attempt": 230,
+   "fixed_within_max": 231,
+   "fixed_first_pct": 99.56709956709956,
+   "fixed_within_max_pct": 100.0,
+   "still_violating": 0,
+   "new_violation": 0,
+   "payloads_fixed_every_trial": 77,
+   "extra_calls_mean": 1.0043290043290043,
+   "extra_ms_median": 1136.6115999999238,
+   "extra_ms_p90": 1420.4187000004822,
+   "reply_changed": 120,
+   "reply_changed_pct": 51.94805194805195,
+   "agrees_with_guard": 135,
+   "agrees_with_guard_pct": 58.44155844155844,
+   "same_credit_as_guard": 231,
+   "same_correction_presence_as_guard": 203,
+   "same_score_as_guard": 138,
+   "same_score_pct": 59.74025974025974,
+   "tier_differs_from_guard": 27,
+   "tier_differs_pct": 11.688311688311689,
+   "v3": {
+    "n": 30,
+    "score_le55": 30
+   },
+   "v4": {
+    "n": 192,
+    "credit_withdrawn": 192
+   },
+   "v6": {
+    "n": 33,
+    "correction_removed": 28,
+    "correction_rewritten_ok": 5
+   },
+   "turns": 1038,
+   "trigger_pct": 7.418111753371869,
+   "extra_calls_per_100_turns": 7.450224791265254,
+   "extra_ms_per_turn_mean": 85.91345324341664
+  }
+ }
+}
