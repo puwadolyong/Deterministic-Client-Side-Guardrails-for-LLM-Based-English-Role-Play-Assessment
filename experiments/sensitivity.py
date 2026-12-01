@@ -59,13 +59,15 @@ def main():
             lab[(x["utterance"], x["original"], x["corrected"])] = x["category"]
 
     # ---------------------------------------------------------------- R5
-    corr = []
+    corr, band_new_keys = [], []          # band_new_keys: the corrections themselves, to count distinct ones
     for p in P:
         m = G.SHAPE.search(G.raw_view(p["raw"])["correction"])
         if m and len(G.words(p["u"])) >= 4:
             rho = G.anchored_retention(p["u"], m.group(1), m.group(2))
             key = (p["u"], m.group(1), m.group(2))
             corr.append((rho, lab.get(key), key in audit_keys))
+            if 0.35 <= rho < 0.60 and key not in audit_keys:
+                band_new_keys.append(key)
     assert all(c is not None for rho, c, _ in corr if rho < max(TAUS)), "unlabelled correction below the sweep"
     band = [(rho, c, a) for rho, c, a in corr if 0.35 <= rho < 0.60]
     band_new = [x for x in band if not x[2]]
@@ -97,7 +99,7 @@ def main():
     sent_words = sorted({len(G.words(p["u"])) for p in credited if p["cls"] in ("A", "B", "D")})
     out = {"payloads": len(P), "corrections_ge4": len(corr), "replacements_below_060": repl_total,
            "band_035_060": len(band), "band_new_labels": len(band_new),
-           "band_new_distinct": len({(round(r, 6), c) for r, c, _ in band_new}),
+           "band_new_distinct": len({k for k in band_new_keys}),
            "r5": r5, "r4": r4, "credited_sentence_word_counts": sent_words[:5],
            "credited_three_word_short": short3}
     json.dump(out, open(os.path.join(RES, "sensitivity.json"), "w"), indent=1)
