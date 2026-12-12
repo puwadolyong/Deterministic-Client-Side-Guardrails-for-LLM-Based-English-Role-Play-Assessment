@@ -1,0 +1,1002 @@
+[
+  {
+    "parquet_test_idx": 2265,
+    "speaker": "9612",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "BUT WHAT TRICK DO YOU HAVE FOR US NOW?"
+  },
+  {
+    "parquet_test_idx": 2489,
+    "speaker": "9647",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "WOMAN NO, IT'S ALL RIGHT."
+  },
+  {
+    "parquet_test_idx": 2345,
+    "speaker": "9623",
+    "age": 21,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 4,
+    "has_misp": false,
+    "text": "WHAT WOULD IT BE LIKE THEN?"
+  },
+  {
+    "parquet_test_idx": 2491,
+    "speaker": "9647",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": true,
+    "text": "THE FIRST MAY BE THUS EXPLAINED."
+  },
+  {
+    "parquet_test_idx": 2356,
+    "speaker": "9623",
+    "age": 21,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "WE MUST THINK OF THE GOOD, AND NOT THE EVIL."
+  },
+  {
+    "parquet_test_idx": 2368,
+    "speaker": "9626",
+    "age": 37,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": true,
+    "text": "HE HAD NOTHING BUT THIS PLACE."
+  },
+  {
+    "parquet_test_idx": 435,
+    "speaker": "0567",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 4,
+    "total": 5,
+    "has_misp": false,
+    "text": "THIS LIFE IS THE BEST LIFE"
+  },
+  {
+    "parquet_test_idx": 342,
+    "speaker": "0306",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "BUT THE STREETS WERE RELATIVELY CALM SATURDAY MORNING"
+  },
+  {
+    "parquet_test_idx": 2262,
+    "speaker": "9612",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "THERE WAS REALLY NO WINNING WITH HER, WAS THERE?"
+  },
+  {
+    "parquet_test_idx": 2222,
+    "speaker": "9608",
+    "age": 30,
+    "gender": "f",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "THEY WERE ALREADY IN, AND SEEMED LIKE THEY SAW NOTHING."
+  },
+  {
+    "parquet_test_idx": 2393,
+    "speaker": "9629",
+    "age": 25,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "I MADE IT TO HER HOUSE!"
+  },
+  {
+    "parquet_test_idx": 2462,
+    "speaker": "9640",
+    "age": 29,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "AND AFTER HE LEFT, I FEEL EMPTY."
+  },
+  {
+    "parquet_test_idx": 2376,
+    "speaker": "9626",
+    "age": 37,
+    "gender": "m",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "IT WAS TOO DARK TO SEE WHO IT WAS."
+  },
+  {
+    "parquet_test_idx": 2288,
+    "speaker": "9617",
+    "age": 35,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "THERE WAS NO OTHER WAY AROUND IT!"
+  },
+  {
+    "parquet_test_idx": 2441,
+    "speaker": "9635",
+    "age": 24,
+    "gender": "f",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": true,
+    "text": "SHE WANTED TO KNOW MORE ABOUT HIM."
+  },
+  {
+    "parquet_test_idx": 2458,
+    "speaker": "9635",
+    "age": 24,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "I LOOKED OVER TO THE SIDE."
+  },
+  {
+    "parquet_test_idx": 1942,
+    "speaker": "6902",
+    "age": 12,
+    "gender": "m",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "WHAT DID I KNOW OF LIFE THEN"
+  },
+  {
+    "parquet_test_idx": 954,
+    "speaker": "1422",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 4,
+    "has_misp": true,
+    "text": "THEN ALISA WALKED TO GARDEN"
+  },
+  {
+    "parquet_test_idx": 1958,
+    "speaker": "6902",
+    "age": 12,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": true,
+    "text": "THE CHILDREN STOOD BACK"
+  },
+  {
+    "parquet_test_idx": 978,
+    "speaker": "1465",
+    "age": 8,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": false,
+    "text": "ALISA LIKE A STUDENT CLASS AT SCHOOL"
+  },
+  {
+    "parquet_test_idx": 297,
+    "speaker": "0133",
+    "age": 7,
+    "gender": "f",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": false,
+    "text": "YOU ARE PRINTERS"
+  },
+  {
+    "parquet_test_idx": 1725,
+    "speaker": "5017",
+    "age": 10,
+    "gender": "f",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "MY SONG MY SONG AND ALL THAT"
+  },
+  {
+    "parquet_test_idx": 951,
+    "speaker": "1422",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 4,
+    "has_misp": true,
+    "text": "LET'S DRAW LUCY'S NOSE"
+  },
+  {
+    "parquet_test_idx": 882,
+    "speaker": "1404",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "SHE LOVES CANADA"
+  },
+  {
+    "parquet_test_idx": 674,
+    "speaker": "1076",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "BETTY CAN SEE THE MUSIC ROOM"
+  },
+  {
+    "parquet_test_idx": 942,
+    "speaker": "1422",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 5,
+    "total": 5,
+    "has_misp": true,
+    "text": "DORA CAN SEE THE GOOSE"
+  },
+  {
+    "parquet_test_idx": 955,
+    "speaker": "1422",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 3,
+    "total": 3,
+    "has_misp": true,
+    "text": "TIM IS NOT A REAL STUDENT"
+  },
+  {
+    "parquet_test_idx": 889,
+    "speaker": "1404",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 0,
+    "has_misp": true,
+    "text": "HERE IS MARY'S SHOES"
+  },
+  {
+    "parquet_test_idx": 1103,
+    "speaker": "2014",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": false,
+    "text": "TWO NINE ZERO NINE TWO"
+  },
+  {
+    "parquet_test_idx": 1947,
+    "speaker": "6902",
+    "age": 12,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 1,
+    "has_misp": true,
+    "text": "SO I WENT AWAY AND SAID NOTHING"
+  },
+  {
+    "parquet_test_idx": 181,
+    "speaker": "0112",
+    "age": 6,
+    "gender": "f",
+    "accuracy": 4,
+    "total": 4,
+    "has_misp": true,
+    "text": "LAYLA CAN DRAW THE DONKEY"
+  },
+  {
+    "parquet_test_idx": 890,
+    "speaker": "1404",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 3,
+    "has_misp": true,
+    "text": "LOOK AT MIKE'S SUNGLASSES"
+  },
+  {
+    "parquet_test_idx": 1016,
+    "speaker": "1501",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 4,
+    "total": 5,
+    "has_misp": true,
+    "text": "AM I NOT HERE"
+  },
+  {
+    "parquet_test_idx": 2435,
+    "speaker": "9633",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "AS IF TO BE BUT A MAN WERE NOTHING."
+  },
+  {
+    "parquet_test_idx": 2329,
+    "speaker": "9622",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 6,
+    "total": 5,
+    "has_misp": true,
+    "text": "BUT IT CAN DO SO MUCH MORE THAN THAT."
+  },
+  {
+    "parquet_test_idx": 401,
+    "speaker": "0563",
+    "age": 22,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "HOWEVER HE IS NOT LEGALLY RESPONSIBLE"
+  },
+  {
+    "parquet_test_idx": 504,
+    "speaker": "0981",
+    "age": 25,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "IT MAKES YOU WANT TO EAT THE CAKE"
+  },
+  {
+    "parquet_test_idx": 761,
+    "speaker": "1181",
+    "age": 23,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": true,
+    "text": "IF I DO THAT I KNOW WILL MAKE THE TRICK"
+  },
+  {
+    "parquet_test_idx": 728,
+    "speaker": "1135",
+    "age": 25,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "WHAT DO YOU THINK OF BUD LIGHT'S NEW DESIGN"
+  },
+  {
+    "parquet_test_idx": 400,
+    "speaker": "0563",
+    "age": 22,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "HE WAS THOUGHT OF THAT HIGHLY"
+  },
+  {
+    "parquet_test_idx": 738,
+    "speaker": "1135",
+    "age": 25,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "BEST TO SAY NOTHING UNTIL THE ENTIRE AFFAIR WAS OVER"
+  },
+  {
+    "parquet_test_idx": 779,
+    "speaker": "1181",
+    "age": 23,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "IT'S A MUCH WORSE THAN HE HAD EXPECTED"
+  },
+  {
+    "parquet_test_idx": 2333,
+    "speaker": "9622",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": true,
+    "text": "NO, NO. HE WAS TOO GOOD A WORKMAN FOR THAT."
+  },
+  {
+    "parquet_test_idx": 712,
+    "speaker": "1109",
+    "age": 30,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "WE HAVE TO BE PATIENT AS MUCH AS IT SUCKS"
+  },
+  {
+    "parquet_test_idx": 708,
+    "speaker": "1109",
+    "age": 30,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "SEEING A LOT OF BACK AND GOOD"
+  },
+  {
+    "parquet_test_idx": 356,
+    "speaker": "0306",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "I THINK IT'S STILL A MATTER OF TASTE THROUGH"
+  },
+  {
+    "parquet_test_idx": 735,
+    "speaker": "1135",
+    "age": 25,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "FALL IN LOVE WITH YOUR OWNER COMPANY"
+  },
+  {
+    "parquet_test_idx": 455,
+    "speaker": "0736",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "SEE YOU IN THE SKIN"
+  },
+  {
+    "parquet_test_idx": 790,
+    "speaker": "1186",
+    "age": 23,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "IT EASY PREVAIL SYSTEM"
+  },
+  {
+    "parquet_test_idx": 1562,
+    "speaker": "3014",
+    "age": 9,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "I HAVE TOO MUCH ALREADY"
+  },
+  {
+    "parquet_test_idx": 1608,
+    "speaker": "3060",
+    "age": 9,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "IT WILL TAKE US ELL OUR TAME"
+  },
+  {
+    "parquet_test_idx": 132,
+    "speaker": "0094",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "HERE IS YOUR NEW PANTS"
+  },
+  {
+    "parquet_test_idx": 582,
+    "speaker": "1046",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "TWO ZERO SIX FOUR"
+  },
+  {
+    "parquet_test_idx": 664,
+    "speaker": "1076",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "NINE NINE EIGHT THREE"
+  },
+  {
+    "parquet_test_idx": 1944,
+    "speaker": "6902",
+    "age": 12,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "SAY SHALL IT BE HERE OR WHERE THEY ARE STANDING"
+  },
+  {
+    "parquet_test_idx": 265,
+    "speaker": "0122",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": true,
+    "text": "FOUR FOUR ZERO"
+  },
+  {
+    "parquet_test_idx": 899,
+    "speaker": "1404",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "O MY BROTHER'S CHILD"
+  },
+  {
+    "parquet_test_idx": 626,
+    "speaker": "1061",
+    "age": 7,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "PETER SMELLS FRESH TURKEY"
+  },
+  {
+    "parquet_test_idx": 165,
+    "speaker": "0111",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 6,
+    "total": 6,
+    "has_misp": false,
+    "text": "DRESSES JIM SCIENTIST"
+  },
+  {
+    "parquet_test_idx": 636,
+    "speaker": "1061",
+    "age": 7,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 6,
+    "has_misp": false,
+    "text": "DAVID THIS IS GARLIC"
+  },
+  {
+    "parquet_test_idx": 1629,
+    "speaker": "3075",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 6,
+    "total": 5,
+    "has_misp": false,
+    "text": "WELL THE PLACE LOOKS LIKE IT"
+  },
+  {
+    "parquet_test_idx": 1143,
+    "speaker": "2027",
+    "age": 8,
+    "gender": "m",
+    "accuracy": 6,
+    "total": 5,
+    "has_misp": false,
+    "text": "SIX NINE ONE THREE"
+  },
+  {
+    "parquet_test_idx": 1027,
+    "speaker": "1502",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "ONE ONE FIVE FOUR"
+  },
+  {
+    "parquet_test_idx": 191,
+    "speaker": "0112",
+    "age": 6,
+    "gender": "f",
+    "accuracy": 6,
+    "total": 5,
+    "has_misp": false,
+    "text": "LISA LIKES YOUR BLUE CLOTH"
+  },
+  {
+    "parquet_test_idx": 152,
+    "speaker": "0096",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "ANDY LIKES HANDBALL"
+  },
+  {
+    "parquet_test_idx": 623,
+    "speaker": "1061",
+    "age": 7,
+    "gender": "f",
+    "accuracy": 7,
+    "total": 7,
+    "has_misp": false,
+    "text": "LILLY LOVES CHINA"
+  },
+  {
+    "parquet_test_idx": 1320,
+    "speaker": "2441",
+    "age": 19,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "I APOLOGIZE TO THE COURT"
+  },
+  {
+    "parquet_test_idx": 1133,
+    "speaker": "2016",
+    "age": 19,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "SO GOOD TO BE BACK AT THE SCHOOL"
+  },
+  {
+    "parquet_test_idx": 1122,
+    "speaker": "2016",
+    "age": 19,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "HE IS CONCERNED ABOUT PEACE AND FREEDOM"
+  },
+  {
+    "parquet_test_idx": 1327,
+    "speaker": "2441",
+    "age": 19,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "FINISHED RISE OF THE LAST NIGHT"
+  },
+  {
+    "parquet_test_idx": 1377,
+    "speaker": "2451",
+    "age": 23,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "THE PROFESSOR TURNED DOWN THE SHEETS"
+  },
+  {
+    "parquet_test_idx": 718,
+    "speaker": "1109",
+    "age": 30,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "HE HAD NO CLEAR IDEA AT ALL"
+  },
+  {
+    "parquet_test_idx": 325,
+    "speaker": "0157",
+    "age": 21,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "YOU HAVE TO BE VERY LOOSE"
+  },
+  {
+    "parquet_test_idx": 524,
+    "speaker": "1030",
+    "age": 27,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "LIKE IS A STRONG WORD"
+  },
+  {
+    "parquet_test_idx": 815,
+    "speaker": "1228",
+    "age": 26,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "YOU CAN DEPEND ON ME"
+  },
+  {
+    "parquet_test_idx": 538,
+    "speaker": "1030",
+    "age": 27,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "THE TWENTY THOUSAND POUNDS WERE NOTHING"
+  },
+  {
+    "parquet_test_idx": 709,
+    "speaker": "1109",
+    "age": 30,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "YES THANK YOU FOR REMINDING ME"
+  },
+  {
+    "parquet_test_idx": 1281,
+    "speaker": "2355",
+    "age": 20,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "SPEAKER AFTER SPEAKER CALLED FOR AN END TO MILITARY RULE"
+  },
+  {
+    "parquet_test_idx": 1447,
+    "speaker": "2892",
+    "age": 24,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "AND WE NEED TO KEEP FIGHTING FOR IT"
+  },
+  {
+    "parquet_test_idx": 495,
+    "speaker": "0811",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 10,
+    "total": 9,
+    "has_misp": false,
+    "text": "EVERYTHING IS STARTING TO FALL INTO PLACE PERFECTLY"
+  },
+  {
+    "parquet_test_idx": 1287,
+    "speaker": "2355",
+    "age": 20,
+    "gender": "m",
+    "accuracy": 10,
+    "total": 9,
+    "has_misp": false,
+    "text": "THEY HAD A BIG TIME"
+  },
+  {
+    "parquet_test_idx": 1221,
+    "speaker": "2116",
+    "age": 20,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "THAT'S WHAT WE THINK THEY WERE LOOKING FOR"
+  },
+  {
+    "parquet_test_idx": 1489,
+    "speaker": "2917",
+    "age": 19,
+    "gender": "m",
+    "accuracy": 10,
+    "total": 9,
+    "has_misp": false,
+    "text": "GREAT PICTURE OF THE FIELD"
+  },
+  {
+    "parquet_test_idx": 1015,
+    "speaker": "1501",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "WHAT DO YOU SAY TO THAT"
+  },
+  {
+    "parquet_test_idx": 217,
+    "speaker": "0113",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "AND I'M A CAT"
+  },
+  {
+    "parquet_test_idx": 605,
+    "speaker": "1050",
+    "age": 8,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "LYNDA HAS A BIG FOOT"
+  },
+  {
+    "parquet_test_idx": 1040,
+    "speaker": "1503",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "DOOR WILL PAINT MY HOUSE ORANGE"
+  },
+  {
+    "parquet_test_idx": 1918,
+    "speaker": "6067",
+    "age": 12,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "AND THESE MEN WOULD LET HER GO AGAIN"
+  },
+  {
+    "parquet_test_idx": 1056,
+    "speaker": "1503",
+    "age": 7,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "JACK LOVES CHART"
+  },
+  {
+    "parquet_test_idx": 1108,
+    "speaker": "2014",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "MOON HAS A BIG GLOVES"
+  },
+  {
+    "parquet_test_idx": 1684,
+    "speaker": "3631",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "TRY AND DO GOOD WHERE YOU ARE"
+  },
+  {
+    "parquet_test_idx": 1622,
+    "speaker": "3075",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "IT WAS EASY WHAT HE HAD TO DO"
+  },
+  {
+    "parquet_test_idx": 1666,
+    "speaker": "3412",
+    "age": 9,
+    "gender": "m",
+    "accuracy": 10,
+    "total": 9,
+    "has_misp": false,
+    "text": "I WAIT AND WAIT AND WAIT"
+  },
+  {
+    "parquet_test_idx": 314,
+    "speaker": "0149",
+    "age": 7,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "I ASKED MY MOON"
+  },
+  {
+    "parquet_test_idx": 1667,
+    "speaker": "3412",
+    "age": 9,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "WOULD IT NOT BE SWEET"
+  },
+  {
+    "parquet_test_idx": 1686,
+    "speaker": "3631",
+    "age": 9,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 8,
+    "has_misp": false,
+    "text": "YOU TAKE AND GO AND LOOK AT IT NOW"
+  },
+  {
+    "parquet_test_idx": 2015,
+    "speaker": "8153",
+    "age": 14,
+    "gender": "f",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "I SHALL BE READY TO ACT"
+  },
+  {
+    "parquet_test_idx": 0,
+    "speaker": "0003",
+    "age": 6,
+    "gender": "m",
+    "accuracy": 9,
+    "total": 9,
+    "has_misp": false,
+    "text": "MARK IS GOING TO SEE ELEPHANT"
+  },
+  {
+    "parquet_test_idx": 1913,
+    "speaker": "6067",
+    "age": 12,
+    "gender": "f",
+    "accuracy": 8,
+    "total": 8,
+    "has_misp": false,
+    "text": "AND HOW ABOUT YOUR DAD LAST NIGHT"
+  },
+  {
+    "parquet_test_idx": 1818,
+    "speaker": "5220",
+    "age": 11,
+    "gender": "m",
+    "accuracy": 8,
+    "total": 7,
+    "has_misp": false,
+    "text": "ANOTHER MAN WAS WITH HIM"
+  }
+]

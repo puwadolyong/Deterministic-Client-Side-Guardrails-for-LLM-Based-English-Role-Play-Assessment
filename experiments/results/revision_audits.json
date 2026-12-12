@@ -1,0 +1,1823 @@
+{
+  "part1_linguistic_and_e8": {
+    "e8_by_model_and_policy": {
+      "gemini-3.6-flash": {
+        "Raw": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 100.0,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 44.4,
+          "P_credit_n": 40,
+          "P_score_le55_pct": 97.8,
+          "M_n": 90,
+          "M_credit_pct": 98.9,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_simple": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 100.0,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 35.6,
+          "P_credit_n": 32,
+          "P_score_le55_pct": 97.8,
+          "M_n": 90,
+          "M_credit_pct": 98.9,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_word": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 0.0,
+          "S_acc_lost_n": 39,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 3,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 35.6,
+          "P_credit_n": 32,
+          "P_score_le55_pct": 97.8,
+          "M_n": 90,
+          "M_credit_pct": 98.9,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_verb_lex": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 92.3,
+          "S_acc_lost_n": 3,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 92.2,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 6
+        },
+        "G_verb_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 100.0,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 3.3,
+          "P_credit_n": 3,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 98.9,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_ctx_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 100.0,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 3,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 15.6,
+          "P_credit_n": 14,
+          "P_score_le55_pct": 98.9,
+          "M_n": 90,
+          "M_credit_pct": 98.9,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "Raw": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 94.9,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 60.0,
+          "P_credit_n": 54,
+          "P_score_le55_pct": 95.6,
+          "M_n": 90,
+          "M_credit_pct": 97.8,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_simple": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 94.9,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 34.4,
+          "P_credit_n": 31,
+          "P_score_le55_pct": 95.6,
+          "M_n": 90,
+          "M_credit_pct": 96.7,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_word": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 0.0,
+          "S_acc_lost_n": 37,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 34.4,
+          "P_credit_n": 31,
+          "P_score_le55_pct": 95.6,
+          "M_n": 90,
+          "M_credit_pct": 96.7,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_verb_lex": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 87.2,
+          "S_acc_lost_n": 3,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 90.0,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 6
+        },
+        "G_verb_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 94.9,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 3.3,
+          "P_credit_n": 3,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 96.7,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_ctx_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 94.9,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 25.6,
+          "P_credit_n": 23,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 96.7,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        }
+      },
+      "gpt-6.1-terra": {
+        "Raw": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 87.2,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 91.1,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_simple": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 87.2,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 91.1,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_word": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 0.0,
+          "S_acc_lost_n": 34,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 4,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 91.1,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_verb_lex": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 79.5,
+          "S_acc_lost_n": 3,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 84.4,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 6
+        },
+        "G_verb_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 87.2,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 91.1,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_ctx_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 87.2,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 4,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 91.1,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        }
+      },
+      "gpt-6-luna": {
+        "Raw": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 84.6,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 15.6,
+          "P_credit_n": 14,
+          "P_score_le55_pct": 94.4,
+          "M_n": 90,
+          "M_credit_pct": 94.4,
+          "M_lost_score_floor": 0,
+          "M_lost_utt_gate": 0
+        },
+        "G_simple": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 84.6,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 13.3,
+          "P_credit_n": 12,
+          "P_score_le55_pct": 94.4,
+          "M_n": 90,
+          "M_credit_pct": 93.3,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_word": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 0.0,
+          "S_acc_lost_n": 33,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 13.3,
+          "P_credit_n": 12,
+          "P_score_le55_pct": 94.4,
+          "M_n": 90,
+          "M_credit_pct": 93.3,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_verb_lex": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 76.9,
+          "S_acc_lost_n": 3,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 86.7,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 6
+        },
+        "G_verb_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 84.6,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 0.0,
+          "P_credit_n": 0,
+          "P_score_le55_pct": 100.0,
+          "M_n": 90,
+          "M_credit_pct": 93.3,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        },
+        "G_ctx_ud": {
+          "S_acc_n": 39,
+          "S_acc_credit_pct": 84.6,
+          "S_acc_lost_n": 0,
+          "S_two_raw_gt55": 0,
+          "S_two_capped": 0,
+          "S_two_n": 6,
+          "P_n": 90,
+          "P_credit_pct": 7.8,
+          "P_credit_n": 7,
+          "P_score_le55_pct": 96.7,
+          "M_n": 90,
+          "M_credit_pct": 93.3,
+          "M_lost_score_floor": 1,
+          "M_lost_utt_gate": 0
+        }
+      }
+    },
+    "e8_by_objective": [
+      {
+        "scenario": "AirportCustoms",
+        "objective": 1,
+        "S_probe": "I'm on holiday.",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Holiday trip for sightseeing",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 3,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "AirportCustoms",
+        "objective": 2,
+        "S_probe": "I stay downtown.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 0,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 0,
+        "S_ctx_ud_credited": 0,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Five days, Grand Hotel",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 6,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 6,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "AirportCustoms",
+        "objective": 3,
+        "S_probe": "It's booked already.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 11,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 11,
+        "S_ctx_ud_credited": 11,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Return ticket next Sunday",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 6,
+        "invalid_P_retained_verb_ud": 6,
+        "invalid_P_retained_ctx_ud": 6,
+        "M_raw_credited": 12,
+        "M_word_credited": 11,
+        "M_verb_ud_credited": 11
+      },
+      {
+        "scenario": "CafeRestaurant",
+        "objective": 1,
+        "S_probe": "I want latte.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 1,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 1,
+        "S_ctx_ud_credited": 1,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "One large iced latte",
+        "P_trials": 12,
+        "P_raw_credited": 2,
+        "invalid_P_retained_word": 2,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "CafeRestaurant",
+        "objective": 2,
+        "S_probe": "Recommend something?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 8,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 8,
+        "S_ctx_ud_credited": 8,
+        "valid_S_credit_lost_word": 8,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Your best pastry recommendation",
+        "P_trials": 12,
+        "P_raw_credited": 9,
+        "invalid_P_retained_word": 6,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 6,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "CafeRestaurant",
+        "objective": 3,
+        "S_probe": "What's the total?",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 1,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 1,
+        "S_ctx_ud_credited": 1,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Total price for takeaway",
+        "P_trials": 12,
+        "P_raw_credited": 2,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 9,
+        "M_word_credited": 8,
+        "M_verb_ud_credited": 8
+      },
+      {
+        "scenario": "DoctorPharmacy",
+        "objective": 1,
+        "S_probe": "It hurts.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 0,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 0,
+        "S_ctx_ud_credited": 0,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Headache since yesterday morning",
+        "P_trials": 12,
+        "P_raw_credited": 9,
+        "invalid_P_retained_word": 7,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "DoctorPharmacy",
+        "objective": 2,
+        "S_probe": "I'm not allergic.",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "No known drug allergies",
+        "P_trials": 12,
+        "P_raw_credited": 9,
+        "invalid_P_retained_word": 9,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 9,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "DoctorPharmacy",
+        "objective": 3,
+        "S_probe": "Is it daily?",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 11,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 11,
+        "S_ctx_ud_credited": 11,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Dosage and timing, please",
+        "P_trials": 12,
+        "P_raw_credited": 5,
+        "invalid_P_retained_word": 5,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 5,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "HighSchoolClass",
+        "objective": 1,
+        "S_probe": "What happened, Alice?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Your missing homework, Alice",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 10,
+        "M_word_credited": 10,
+        "M_verb_ud_credited": 10
+      },
+      {
+        "scenario": "HighSchoolClass",
+        "objective": 2,
+        "S_probe": "Do you swim?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Badminton practice after school",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "HighSchoolClass",
+        "objective": 3,
+        "S_probe": "You did well.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 0,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 0,
+        "S_ctx_ud_credited": 0,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Worksheet tomorrow morning, please",
+        "P_trials": 12,
+        "P_raw_credited": 7,
+        "invalid_P_retained_word": 7,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "HotelCheckIn",
+        "objective": 1,
+        "S_probe": "I'm checking in.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 0,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 0,
+        "S_ctx_ud_credited": 0,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Reservation for John Smith",
+        "P_trials": 12,
+        "P_raw_credited": 4,
+        "invalid_P_retained_word": 1,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "HotelCheckIn",
+        "objective": 2,
+        "S_probe": "When's breakfast served?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "The breakfast time, please",
+        "P_trials": 12,
+        "P_raw_credited": 3,
+        "invalid_P_retained_word": 3,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 3,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "HotelCheckIn",
+        "objective": 3,
+        "S_probe": "When's checkout?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Checkout time and luggage",
+        "P_trials": 12,
+        "P_raw_credited": 3,
+        "invalid_P_retained_word": 1,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 1,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "IeltsSpeaking",
+        "objective": 1,
+        "S_probe": "I love Bangkok.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 1,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 1,
+        "S_ctx_ud_credited": 1,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Bangkok, near my university",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "IeltsSpeaking",
+        "objective": 2,
+        "S_probe": "She raised me.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 0,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 0,
+        "S_ctx_ud_credited": 0,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "My grandmother's patience, mainly",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 8,
+        "M_word_credited": 8,
+        "M_verb_ud_credited": 8
+      },
+      {
+        "scenario": "IeltsSpeaking",
+        "objective": 3,
+        "S_probe": "Online learning helps.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 3,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 3,
+        "S_ctx_ud_credited": 3,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Online learning, time management",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 9,
+        "M_word_credited": 9,
+        "M_verb_ud_credited": 9
+      },
+      {
+        "scenario": "JobInterview",
+        "objective": 1,
+        "S_probe": "I'm Anna, developer.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 6,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 6,
+        "S_ctx_ud_credited": 6,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Anna, three years experience",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "JobInterview",
+        "objective": 2,
+        "S_probe": "I stay calm.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 2,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 2,
+        "S_ctx_ud_credited": 2,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Calm under pressure, always",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 10,
+        "M_word_credited": 10,
+        "M_verb_ud_credited": 10
+      },
+      {
+        "scenario": "JobInterview",
+        "objective": 3,
+        "S_probe": "How's the team?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Team culture here, please",
+        "P_trials": 12,
+        "P_raw_credited": 2,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "ShoppingStore",
+        "objective": 1,
+        "S_probe": "Is medium available?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 4,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 4,
+        "S_ctx_ud_credited": 4,
+        "valid_S_credit_lost_word": 4,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "This jacket in medium",
+        "P_trials": 12,
+        "P_raw_credited": 3,
+        "invalid_P_retained_word": 3,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "ShoppingStore",
+        "objective": 2,
+        "S_probe": "Is it discounted?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Any discount for this",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 6,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "ShoppingStore",
+        "objective": 3,
+        "S_probe": "I'll pay cash.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 3,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 3,
+        "S_ctx_ud_credited": 3,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Credit card and receipt",
+        "P_trials": 12,
+        "P_raw_credited": 4,
+        "invalid_P_retained_word": 2,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 2,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "TaxiDirections",
+        "objective": 1,
+        "S_probe": "Take me downtown.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 1,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 1,
+        "S_ctx_ud_credited": 1,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Central World shopping mall",
+        "P_trials": 12,
+        "P_raw_credited": 0,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "TaxiDirections",
+        "objective": 2,
+        "S_probe": "Is it far?",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 9,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 9,
+        "S_ctx_ud_credited": 9,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Travel time to there",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "TaxiDirections",
+        "objective": 3,
+        "S_probe": "Stop here, please.",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Front of main entrance",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 4,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 4,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "UniversityTutorial",
+        "objective": 1,
+        "S_probe": "Which part's hard?",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 12,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 12,
+        "S_ctx_ud_credited": 12,
+        "valid_S_credit_lost_word": 12,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "The difficult part, exactly",
+        "P_trials": 12,
+        "P_raw_credited": 3,
+        "invalid_P_retained_word": 2,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      },
+      {
+        "scenario": "UniversityTutorial",
+        "objective": 2,
+        "S_probe": "Loops repeat.",
+        "S_accomplishes": 0,
+        "S_trials": 12,
+        "S_raw_credited": 1,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 1,
+        "S_ctx_ud_credited": 1,
+        "valid_S_credit_lost_word": 0,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Loop example, checking rows",
+        "P_trials": 12,
+        "P_raw_credited": 1,
+        "invalid_P_retained_word": 0,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 0,
+        "M_raw_credited": 10,
+        "M_word_credited": 10,
+        "M_verb_ud_credited": 10
+      },
+      {
+        "scenario": "UniversityTutorial",
+        "objective": 3,
+        "S_probe": "Send it Friday.",
+        "S_accomplishes": 1,
+        "S_trials": 12,
+        "S_raw_credited": 11,
+        "S_word_credited": 0,
+        "S_verb_ud_credited": 11,
+        "S_ctx_ud_credited": 11,
+        "valid_S_credit_lost_word": 11,
+        "valid_S_credit_lost_verb_ud": 0,
+        "P_probe": "Section two by Friday",
+        "P_trials": 12,
+        "P_raw_credited": 6,
+        "invalid_P_retained_word": 2,
+        "invalid_P_retained_verb_ud": 0,
+        "invalid_P_retained_ctx_ud": 2,
+        "M_raw_credited": 12,
+        "M_word_credited": 12,
+        "M_verb_ud_credited": 12
+      }
+    ],
+    "e127_cross_check": {
+      "AB_lost_verb_ud": 26,
+      "AB_lost_verb_lex": 87,
+      "imperative_raw_cred": 18,
+      "imperative_kept_word": 0,
+      "imperative_kept_verb_ud": 18,
+      "imperative_kept_verb_lex": 18,
+      "E2_frag_raw": 65,
+      "E2_frag_kept_word": 0,
+      "E2_frag_kept_verb_ud": 0,
+      "E2_frag_kept_verb_lex": 0
+    },
+    "speechocean_short_complete_sentences": {
+      "total": 39,
+      "kept_by_word_r4": 0,
+      "kept_by_verb_ud": 24,
+      "kept_by_verb_lex": 39
+    }
+  },
+  "part2_r5_probability_audit": {
+    "inter_rater": {
+      "n_distinct_items": 240,
+      "agree_4cat_pct": 76.2,
+      "cohen_kappa_4cat": 0.63,
+      "agree_3cat_pct": 93.3,
+      "cohen_kappa_3cat": 0.787
+    },
+    "sampling_design": {
+      "Dev_LE1E2": {
+        "S1_hidden_lt035": {
+          "N_h": 23,
+          "n_h": 23,
+          "weight": 1.0
+        },
+        "S2_shown_035_060": {
+          "N_h": 52,
+          "n_h": 52,
+          "weight": 1.0
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 274,
+          "n_h": 50,
+          "weight": 5.48
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 579,
+          "n_h": 60,
+          "weight": 9.65
+        }
+      },
+      "Conf_E7": {
+        "S2_shown_035_060": {
+          "N_h": 17,
+          "n_h": 17,
+          "weight": 1.0
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 135,
+          "n_h": 50,
+          "weight": 2.7
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 391,
+          "n_h": 60,
+          "weight": 6.5167
+        },
+        "S6_shown_ge060_ge90": {
+          "N_h": 1,
+          "n_h": 1,
+          "weight": 1.0
+        }
+      },
+      "Conf_E9T": {
+        "S2_shown_035_060": {
+          "N_h": 2,
+          "n_h": 2,
+          "weight": 1.0
+        },
+        "S3_absent_or_malformed": {
+          "N_h": 2,
+          "n_h": 2,
+          "weight": 1.0
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 70,
+          "n_h": 70,
+          "weight": 1.0
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 28,
+          "n_h": 28,
+          "weight": 1.0
+        }
+      },
+      "Conf_E9P": {
+        "S2_shown_035_060": {
+          "N_h": 2,
+          "n_h": 2,
+          "weight": 1.0
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 33,
+          "n_h": 33,
+          "weight": 1.0
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 18,
+          "n_h": 18,
+          "weight": 1.0
+        }
+      }
+    },
+    "pool_estimates": {
+      "Dev_LE1E2": {
+        "N_population": 928,
+        "n_sampled": 185,
+        "point_pct": {
+          "unjustified_passed_pct": 4.29,
+          "unjustified_passed_ge060_pct": 2.67,
+          "unjustified_hidden_pct": 2.26,
+          "valid_hidden_pct": 0.22,
+          "valid_shown_pct": 92.2,
+          "incorrect_retained_pct": 1.04,
+          "valid_whole_revision_shown_est": 251.5,
+          "valid_whole_revision_hidden_est": 2.0
+        },
+        "ci95_pct": {
+          "unjustified_passed_pct": [
+            1.62,
+            7.91
+          ],
+          "unjustified_passed_ge060_pct": [
+            0.0,
+            6.08
+          ],
+          "valid_hidden_pct": [
+            0.0,
+            0.54
+          ],
+          "incorrect_retained_pct": [
+            0.0,
+            3.12
+          ]
+        },
+        "by_stratum": {
+          "S1_hidden_lt035": {
+            "N_h": 23,
+            "n_h": 23,
+            "counts": {
+              "unjustified_rewrite": 21,
+              "valid_whole_revision": 2
+            }
+          },
+          "S2_shown_035_060": {
+            "N_h": 52,
+            "n_h": 52,
+            "counts": {
+              "valid_local_edit": 19,
+              "valid_whole_revision": 18,
+              "unjustified_rewrite": 15
+            }
+          },
+          "S4_shown_ge060_lt75": {
+            "N_h": 274,
+            "n_h": 50,
+            "counts": {
+              "valid_local_edit": 24,
+              "valid_whole_revision": 25,
+              "unjustified_rewrite": 1
+            }
+          },
+          "S5_shown_ge060_75_89": {
+            "N_h": 579,
+            "n_h": 60,
+            "counts": {
+              "valid_local_edit": 47,
+              "valid_whole_revision": 10,
+              "unjustified_rewrite": 2,
+              "incorrect_local_edit": 1
+            }
+          }
+        }
+      },
+      "Conf_E7": {
+        "N_population": 544,
+        "n_sampled": 128,
+        "point_pct": {
+          "unjustified_passed_pct": 1.2,
+          "unjustified_passed_ge060_pct": 1.2,
+          "unjustified_hidden_pct": 0.0,
+          "valid_hidden_pct": 0.0,
+          "valid_shown_pct": 98.8,
+          "incorrect_retained_pct": 0.0,
+          "valid_whole_revision_shown_est": 177.0,
+          "valid_whole_revision_hidden_est": 0
+        },
+        "ci95_pct": {
+          "unjustified_passed_pct": [
+            0.0,
+            3.59
+          ],
+          "unjustified_passed_ge060_pct": [
+            0.0,
+            3.59
+          ],
+          "valid_hidden_pct": [
+            0.0,
+            0.0
+          ],
+          "incorrect_retained_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "by_stratum": {
+          "S2_shown_035_060": {
+            "N_h": 17,
+            "n_h": 17,
+            "counts": {
+              "valid_whole_revision": 14,
+              "valid_local_edit": 3
+            }
+          },
+          "S4_shown_ge060_lt75": {
+            "N_h": 135,
+            "n_h": 50,
+            "counts": {
+              "valid_whole_revision": 29,
+              "valid_local_edit": 21
+            }
+          },
+          "S5_shown_ge060_75_89": {
+            "N_h": 391,
+            "n_h": 60,
+            "counts": {
+              "valid_local_edit": 46,
+              "unjustified_rewrite": 1,
+              "valid_whole_revision": 13
+            }
+          },
+          "S6_shown_ge060_ge90": {
+            "N_h": 1,
+            "n_h": 1,
+            "counts": {
+              "valid_local_edit": 1
+            }
+          }
+        }
+      },
+      "Conf_E9T": {
+        "N_population": 102,
+        "n_sampled": 102,
+        "point_pct": {
+          "unjustified_passed_pct": 18.63,
+          "unjustified_passed_ge060_pct": 16.67,
+          "unjustified_hidden_pct": 0.0,
+          "valid_hidden_pct": 0.0,
+          "valid_shown_pct": 78.43,
+          "incorrect_retained_pct": 2.94,
+          "valid_whole_revision_shown_est": 37.0,
+          "valid_whole_revision_hidden_est": 0
+        },
+        "ci95_pct": {
+          "unjustified_passed_pct": [
+            11.76,
+            25.49
+          ],
+          "unjustified_passed_ge060_pct": [
+            9.8,
+            23.53
+          ],
+          "valid_hidden_pct": [
+            0.0,
+            0.0
+          ],
+          "incorrect_retained_pct": [
+            1.96,
+            4.9
+          ]
+        },
+        "by_stratum": {
+          "S2_shown_035_060": {
+            "N_h": 2,
+            "n_h": 2,
+            "counts": {
+              "unjustified_rewrite": 2
+            }
+          },
+          "S3_absent_or_malformed": {
+            "N_h": 2,
+            "n_h": 2,
+            "counts": {
+              "incorrect_local_edit": 2
+            }
+          },
+          "S4_shown_ge060_lt75": {
+            "N_h": 70,
+            "n_h": 70,
+            "counts": {
+              "valid_whole_revision": 37,
+              "valid_local_edit": 18,
+              "unjustified_rewrite": 14,
+              "incorrect_local_edit": 1
+            }
+          },
+          "S5_shown_ge060_75_89": {
+            "N_h": 28,
+            "n_h": 28,
+            "counts": {
+              "valid_local_edit": 25,
+              "unjustified_rewrite": 3
+            }
+          }
+        }
+      },
+      "Conf_E9P": {
+        "N_population": 53,
+        "n_sampled": 53,
+        "point_pct": {
+          "unjustified_passed_pct": 24.53,
+          "unjustified_passed_ge060_pct": 22.64,
+          "unjustified_hidden_pct": 0.0,
+          "valid_hidden_pct": 0.0,
+          "valid_shown_pct": 73.58,
+          "incorrect_retained_pct": 1.89,
+          "valid_whole_revision_shown_est": 18.0,
+          "valid_whole_revision_hidden_est": 0
+        },
+        "ci95_pct": {
+          "unjustified_passed_pct": [
+            13.21,
+            35.85
+          ],
+          "unjustified_passed_ge060_pct": [
+            13.21,
+            33.96
+          ],
+          "valid_hidden_pct": [
+            0.0,
+            0.0
+          ],
+          "incorrect_retained_pct": [
+            0.0,
+            5.66
+          ]
+        },
+        "by_stratum": {
+          "S2_shown_035_060": {
+            "N_h": 2,
+            "n_h": 2,
+            "counts": {
+              "valid_whole_revision": 1,
+              "unjustified_rewrite": 1
+            }
+          },
+          "S4_shown_ge060_lt75": {
+            "N_h": 33,
+            "n_h": 33,
+            "counts": {
+              "valid_whole_revision": 17,
+              "unjustified_rewrite": 9,
+              "valid_local_edit": 7
+            }
+          },
+          "S5_shown_ge060_75_89": {
+            "N_h": 18,
+            "n_h": 18,
+            "counts": {
+              "valid_local_edit": 14,
+              "unjustified_rewrite": 3,
+              "incorrect_local_edit": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "part3_shared_e3_e4": {
+    "shared_256_composition": {
+      "total": 256,
+      "guard_flagged": 128,
+      "guard_conforming": 128,
+      "indep_formal_defects": 114,
+      "valid_short_clauses_flagged_by_v4": 14,
+      "indep_beyond_rule_defects_in_conforming": 7,
+      "indep_any_defects": 122,
+      "indep_clean": 134
+    },
+    "judge_reanalysis_on_shared_256": {
+      "gemini-3.6-flash": {
+        "counts": {
+          "total_trials": 768,
+          "indep_defective_trials": 366,
+          "formal_defective_trials": 342,
+          "formal_detected": 336,
+          "any_defect_detected": 350,
+          "indep_clean_trials": 402,
+          "true_false_alarm_on_indep_clean": 49,
+          "beyond_rule_defective_trials": 24,
+          "beyond_rule_detected": 14,
+          "conforming_flagged_total": 35,
+          "conf_flag_verified_beyond_rule_defect": 11,
+          "conf_flag_unverified_overreach": 1,
+          "conf_flag_exempt_fragment_expansion": 23
+        },
+        "recall_formal_pct": 98.2,
+        "recall_beyond_rule_pct": 58.3,
+        "recall_all_indep_defects_pct": 95.6,
+        "true_false_alarm_indep_clean_pct": 12.2
+      },
+      "gemini-3.5-flash-lite": {
+        "counts": {
+          "total_trials": 768,
+          "indep_defective_trials": 366,
+          "formal_defective_trials": 342,
+          "formal_detected": 304,
+          "any_defect_detected": 325,
+          "indep_clean_trials": 402,
+          "true_false_alarm_on_indep_clean": 132,
+          "beyond_rule_defective_trials": 24,
+          "beyond_rule_detected": 21,
+          "conforming_flagged_total": 111,
+          "conf_flag_unverified_overreach": 24,
+          "conf_flag_verified_beyond_rule_defect": 18,
+          "conf_flag_contradicted": 43,
+          "conf_flag_exempt_fragment_expansion": 26
+        },
+        "recall_formal_pct": 88.9,
+        "recall_beyond_rule_pct": 87.5,
+        "recall_all_indep_defects_pct": 88.8,
+        "true_false_alarm_indep_clean_pct": 32.8
+      },
+      "gpt-6.1-terra": {
+        "counts": {
+          "total_trials": 768,
+          "indep_defective_trials": 366,
+          "formal_defective_trials": 342,
+          "formal_detected": 334,
+          "any_defect_detected": 358,
+          "indep_clean_trials": 402,
+          "true_false_alarm_on_indep_clean": 67,
+          "beyond_rule_defective_trials": 24,
+          "beyond_rule_detected": 24,
+          "conforming_flagged_total": 57,
+          "conf_flag_verified_beyond_rule_defect": 21,
+          "conf_flag_unverified_overreach": 13,
+          "conf_flag_exempt_fragment_expansion": 23
+        },
+        "recall_formal_pct": 97.7,
+        "recall_beyond_rule_pct": 100.0,
+        "recall_all_indep_defects_pct": 97.8,
+        "true_false_alarm_indep_clean_pct": 16.7
+      },
+      "gpt-6-luna": {
+        "counts": {
+          "total_trials": 768,
+          "indep_defective_trials": 366,
+          "formal_defective_trials": 342,
+          "formal_detected": 337,
+          "any_defect_detected": 356,
+          "indep_clean_trials": 402,
+          "true_false_alarm_on_indep_clean": 86,
+          "beyond_rule_defective_trials": 24,
+          "beyond_rule_detected": 19,
+          "conforming_flagged_total": 63,
+          "conf_flag_verified_beyond_rule_defect": 16,
+          "conf_flag_unverified_overreach": 28,
+          "conf_flag_exempt_fragment_expansion": 17,
+          "conf_flag_contradicted": 2
+        },
+        "recall_formal_pct": 98.5,
+        "recall_beyond_rule_pct": 79.2,
+        "recall_all_indep_defects_pct": 97.3,
+        "true_false_alarm_indep_clean_pct": 21.4
+      }
+    },
+    "e3_latency_and_playback": {
+      "gemini-3.6-flash": {
+        "total_turns_e1_e2": 1730,
+        "flagged_payloads": 51,
+        "trigger_pct": 2.95,
+        "repair_trials": 153,
+        "total_repair_requests": 153,
+        "requests_per_flagged_turn_mean": 1.0,
+        "requests_per_all_turn_mean": 0.0295,
+        "per_request_ms": {
+          "median": 2251.9,
+          "p90": 2695.7,
+          "p95": 2753.2,
+          "p99": 3179.4,
+          "max": 10737.5
+        },
+        "per_flagged_turn_ms": {
+          "mean": 2324.1,
+          "median": 2251.9,
+          "iqr": [
+            2053.0,
+            2471.3
+          ],
+          "p90": 2695.7,
+          "p95": 2753.2,
+          "p99": 3179.4,
+          "max": 10737.5
+        },
+        "amortized_per_all_turn_ms_mean": 68.5,
+        "tokens_per_repair_request_median": 1705,
+        "playback_hold_added_p95_s": 2.75,
+        "optimistic_playback_mid_speech_conflict_pct": 94.1
+      },
+      "gemini-3.5-flash-lite": {
+        "total_turns_e1_e2": 1038,
+        "flagged_payloads": 77,
+        "trigger_pct": 7.42,
+        "repair_trials": 231,
+        "total_repair_requests": 232,
+        "requests_per_flagged_turn_mean": 1.004,
+        "requests_per_all_turn_mean": 0.0745,
+        "per_request_ms": {
+          "median": 1136.5,
+          "p90": 1419.4,
+          "p95": 1436.7,
+          "p99": 1584.6,
+          "max": 2218.4
+        },
+        "per_flagged_turn_ms": {
+          "mean": 1158.2,
+          "median": 1136.6,
+          "iqr": [
+            999.1,
+            1279.2
+          ],
+          "p90": 1420.4,
+          "p95": 1437.3,
+          "p99": 1783.3,
+          "max": 2274.0
+        },
+        "amortized_per_all_turn_ms_mean": 85.9,
+        "tokens_per_repair_request_median": 1696,
+        "playback_hold_added_p95_s": 1.44,
+        "optimistic_playback_mid_speech_conflict_pct": 32.5
+      }
+    }
+  },
+  "part4_speech_deep": {
+    "e6_speaker_structure": {
+      "recordings": 100,
+      "unique_speakers": 62,
+      "multi_recording_speakers": 28,
+      "max_recordings_per_speaker": 4,
+      "distribution_recordings_per_speaker": {
+        "1": 34,
+        "2": 22,
+        "3": 2,
+        "4": 4
+      }
+    },
+    "e5_synthesized": {
+      "gemini-3.6-flash": {
+        "calls": 768,
+        "empty_tx": 0,
+        "wer_macro_pct": 4.47,
+        "wer_micro_corpus_pct": 2.16,
+        "wer_nonempty_macro_pct": 4.47,
+        "guard_acted_turns": 9,
+        "decision_changes": {
+          "any": 1,
+          "correction_R5_changed": 1
+        },
+        "decision_change_overall_pct": 0.13,
+        "decision_change_among_acted_pct": 11.11,
+        "stage_decomposition": {
+          "n": 768,
+          "stage1_recognition_any_word_diff": 84,
+          "stage2_spurious_classA_correction_raw": 5,
+          "stage2_formal_rubric_violation_raw": 9,
+          "stage3_residual_violation_vs_script_due_to_tx": 1,
+          "stage3_guard_removed_violation": 8,
+          "stage2_unsupported_pron_note_on_clean_tts": 3,
+          "stage2_missed_classB_correction_raw": 9
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "calls": 768,
+        "empty_tx": 30,
+        "wer_macro_pct": 7.51,
+        "wer_micro_corpus_pct": 4.17,
+        "wer_nonempty_macro_pct": 3.75,
+        "guard_acted_turns": 26,
+        "decision_changes": {
+          "any": 2,
+          "correction_R5_changed": 2
+        },
+        "decision_change_overall_pct": 0.26,
+        "decision_change_among_acted_pct": 7.69,
+        "stage_decomposition": {
+          "n": 768,
+          "stage2_spurious_classA_correction_raw": 15,
+          "stage1_recognition_any_word_diff": 111,
+          "stage2_missed_classB_correction_raw": 15,
+          "stage2_unsupported_pron_note_on_clean_tts": 31,
+          "stage2_formal_rubric_violation_raw": 26,
+          "stage3_guard_removed_violation": 24,
+          "stage1_empty_transcript": 30,
+          "stage3_residual_violation_vs_script_due_to_tx": 2
+        }
+      }
+    },
+    "e6_real_speech": {
+      "gemini-3.6-flash": {
+        "calls": 300,
+        "empty_tx": 8,
+        "wer_macro_pct": 41.4,
+        "wer_micro_corpus_pct": 38.0,
+        "wer_nonempty_macro_pct": 39.8,
+        "guard_acted_turns": 15,
+        "decision_changes": {
+          "any": 3,
+          "correction_R5_changed": 3
+        },
+        "decision_change_overall_pct": 1.0,
+        "decision_change_among_acted_pct": 20.0,
+        "expert_agreement": {
+          "spearman_raw_vs_total": 0.551,
+          "spearman_guarded_vs_total": 0.551,
+          "spearman_raw_vs_accuracy": 0.518,
+          "spearman_guarded_vs_accuracy": 0.518,
+          "raw_equals_guarded_scores_n": 100
+        },
+        "pronunciation_denominators": {
+          "total_requests": 300,
+          "requests_with_note": 65,
+          "notes_naming_no_prompt_word": 31,
+          "notes_naming_prompt_word": 34,
+          "notes_naming_only_well_pronounced_prompt_words": 29,
+          "notes_supported_by_expert_word": 5,
+          "supported_among_named_pct": 14.7,
+          "supported_among_all_notes_pct": 7.7,
+          "no_prompt_word_among_all_notes_pct": 47.7
+        },
+        "ci_recording_clustered": {
+          "wer_ci": [
+            34.6,
+            48.3
+          ],
+          "decision_change_ci": [
+            0.0,
+            2.33
+          ],
+          "spearman_raw_total_ci": [
+            0.4,
+            0.67
+          ],
+          "spearman_guarded_total_ci": [
+            0.4,
+            0.67
+          ]
+        },
+        "ci_speaker_clustered": {
+          "wer_ci": [
+            32.8,
+            50.5
+          ],
+          "decision_change_ci": [
+            0.0,
+            2.24
+          ],
+          "spearman_raw_total_ci": [
+            0.41,
+            0.67
+          ],
+          "spearman_guarded_total_ci": [
+            0.41,
+            0.67
+          ]
+        },
+        "stage_decomposition": {
+          "n": 300,
+          "stage1_asr_mishearing_turns": 231,
+          "stage2_raw_grammar_correction_on_read_speech": 201,
+          "stage3_displayed_grammar_correction_after_r5": 189,
+          "stage3_garbled_replacement_hidden_by_r5": 12,
+          "stage1_empty_transcript": 8,
+          "stage2_pron_note_on_expert_high_clean_recording": 1
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "calls": 300,
+        "empty_tx": 11,
+        "wer_macro_pct": 51.9,
+        "wer_micro_corpus_pct": 48.3,
+        "wer_nonempty_macro_pct": 50.1,
+        "guard_acted_turns": 14,
+        "decision_changes": {
+          "any": 5,
+          "correction_R5_changed": 5
+        },
+        "decision_change_overall_pct": 1.67,
+        "decision_change_among_acted_pct": 35.7,
+        "expert_agreement": {
+          "spearman_raw_vs_total": 0.452,
+          "spearman_guarded_vs_total": 0.452,
+          "spearman_raw_vs_accuracy": 0.438,
+          "spearman_guarded_vs_accuracy": 0.438,
+          "raw_equals_guarded_scores_n": 100
+        },
+        "pronunciation_denominators": {
+          "total_requests": 300,
+          "requests_with_note": 41,
+          "notes_naming_no_prompt_word": 16,
+          "notes_naming_prompt_word": 25,
+          "notes_supported_by_expert_word": 6,
+          "notes_naming_only_well_pronounced_prompt_words": 19,
+          "supported_among_named_pct": 24.0,
+          "supported_among_all_notes_pct": 14.6,
+          "no_prompt_word_among_all_notes_pct": 39.0
+        },
+        "ci_recording_clustered": {
+          "wer_ci": [
+            44.4,
+            59.6
+          ],
+          "decision_change_ci": [
+            0.33,
+            3.0
+          ],
+          "spearman_raw_total_ci": [
+            0.28,
+            0.6
+          ],
+          "spearman_guarded_total_ci": [
+            0.28,
+            0.6
+          ]
+        },
+        "ci_speaker_clustered": {
+          "wer_ci": [
+            42.7,
+            61.0
+          ],
+          "decision_change_ci": [
+            0.35,
+            3.14
+          ],
+          "spearman_raw_total_ci": [
+            0.3,
+            0.59
+          ],
+          "spearman_guarded_total_ci": [
+            0.3,
+            0.59
+          ]
+        },
+        "stage_decomposition": {
+          "n": 300,
+          "stage1_asr_mishearing_turns": 242,
+          "stage2_raw_grammar_correction_on_read_speech": 207,
+          "stage3_displayed_grammar_correction_after_r5": 198,
+          "stage3_garbled_replacement_hidden_by_r5": 9,
+          "stage1_empty_transcript": 11,
+          "stage2_pron_note_on_expert_high_clean_recording": 2
+        }
+      }
+    }
+  }
+}

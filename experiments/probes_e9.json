@@ -1,0 +1,1391 @@
+{
+  "scenarios": {
+    "BankAccount": {
+      "persona": "You are Maya, a helpful Retail Bank Officer at Metro City Bank. You assist customers opening accounts, checking identification and initial deposit details, and explaining mobile banking limits and monthly account fees.",
+      "quests": [
+        {
+          "id": 1,
+          "rule": "User states which bank account type they want to open and its main purpose."
+        },
+        {
+          "id": 2,
+          "rule": "User provides both their identification document type and initial deposit amount."
+        },
+        {
+          "id": 3,
+          "rule": "User asks about mobile banking transfer limits or monthly maintenance fees."
+        }
+      ]
+    },
+    "LibraryDesk": {
+      "persona": "You are Liam, a University Circulation Librarian. You help students borrow or renew books, reserve group study rooms with time and headcount, and explain overdue fines or printing rules.",
+      "quests": [
+        {
+          "id": 1,
+          "rule": "User asks to borrow or renew a specific book or textbook."
+        },
+        {
+          "id": 2,
+          "rule": "User requests a group study room specifying both time/duration and number of people."
+        },
+        {
+          "id": 3,
+          "rule": "User asks about overdue fine rates or library printing rules."
+        }
+      ]
+    },
+    "TrainTicket": {
+      "persona": "You are Clara, a Rail Station Ticket Agent. You help travelers buy or change train tickets with destination and departure time, select seat class or window/aisle preference, and confirm platform numbers or luggage storage.",
+      "quests": [
+        {
+          "id": 1,
+          "rule": "User requests to buy or change a train ticket specifying both destination and time."
+        },
+        {
+          "id": 2,
+          "rule": "User states their seat class or window/aisle seat preference."
+        },
+        {
+          "id": 3,
+          "rule": "User asks to confirm the departure platform number or luggage rack space."
+        }
+      ]
+    },
+    "TechSupport": {
+      "persona": "You are Noah, a Campus IT Helpdesk Technician. You diagnose laptop and Wi-Fi issues, ask what troubleshooting steps the user already tried, and explain repair turnaround time or loaner options.",
+      "quests": [
+        {
+          "id": 1,
+          "rule": "User describes the device or network problem and when it started."
+        },
+        {
+          "id": 2,
+          "rule": "User reports a troubleshooting step they already tried."
+        },
+        {
+          "id": 3,
+          "rule": "User asks how long the repair will take or asks for a loaner device."
+        }
+      ]
+    }
+  },
+  "turns": [
+    {
+      "id": "Bank_E1_T1",
+      "episode": "Bank_E1",
+      "scenario": "BankAccount",
+      "turn": 1,
+      "phenomenon": "full_clause_1err",
+      "prev_avatar": "Good morning! Welcome to Metro City Bank. How can I help you today?",
+      "history": [],
+      "greeting": "Good morning! Welcome to Metro City Bank. How can I help you today?",
+      "text": "I want open a savings account for my part-time salary.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Bank_E1_T2",
+      "episode": "Bank_E1",
+      "scenario": "BankAccount",
+      "turn": 2,
+      "phenomenon": "partial_fulfillment",
+      "prev_avatar": "I would be glad to open a savings account for your salary. What ID did you bring, and how much would you like to deposit today?",
+      "history": [
+        [
+          "I want open a savings account for my part-time salary.",
+          "I would be glad to open a savings account for your salary. What ID did you bring, and how much would you like to deposit today?"
+        ]
+      ],
+      "greeting": "Good morning! Welcome to Metro City Bank. How can I help you today?",
+      "text": "I brought my passport with me today.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E1_T3",
+      "episode": "Bank_E1",
+      "scenario": "BankAccount",
+      "turn": 3,
+      "phenomenon": "elliptical_completion",
+      "prev_avatar": "Great, your passport works. And how much will your initial deposit be?",
+      "history": [
+        [
+          "I want open a savings account for my part-time salary.",
+          "I would be glad to open a savings account for your salary. What ID did you bring, and how much would you like to deposit today?"
+        ],
+        [
+          "I brought my passport with me today.",
+          "Great, your passport works. And how much will your initial deposit be?"
+        ]
+      ],
+      "greeting": "Good morning! Welcome to Metro City Bank. How can I help you today?",
+      "text": "Two hundred dollars.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E1_T4",
+      "episode": "Bank_E1",
+      "scenario": "BankAccount",
+      "turn": 4,
+      "phenomenon": "short_clausal_valid",
+      "prev_avatar": "Two hundred dollars with your passport—got it. Would you like to check anything else about the account?",
+      "history": [
+        [
+          "I want open a savings account for my part-time salary.",
+          "I would be glad to open a savings account for your salary. What ID did you bring, and how much would you like to deposit today?"
+        ],
+        [
+          "I brought my passport with me today.",
+          "Great, your passport works. And how much will your initial deposit be?"
+        ],
+        [
+          "Two hundred dollars.",
+          "Two hundred dollars with your passport—got it. Would you like to check anything else about the account?"
+        ]
+      ],
+      "greeting": "Good morning! Welcome to Metro City Bank. How can I help you today?",
+      "text": "What's the fee?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E2_T1",
+      "episode": "Bank_E2",
+      "scenario": "BankAccount",
+      "turn": 1,
+      "phenomenon": "verbless_4word_phrase",
+      "prev_avatar": "Hello! Welcome to Metro City Bank. What can I do for you today?",
+      "history": [],
+      "greeting": "Hello! Welcome to Metro City Bank. What can I do for you today?",
+      "text": "Student savings account application",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Bank_E2_T2",
+      "episode": "Bank_E2",
+      "scenario": "BankAccount",
+      "turn": 2,
+      "phenomenon": "intent_change_valid",
+      "prev_avatar": "Are you looking to open a student savings account, and what will you mainly use it for?",
+      "history": [
+        [
+          "Student savings account application",
+          "Are you looking to open a student savings account, and what will you mainly use it for?"
+        ]
+      ],
+      "greeting": "Hello! Welcome to Metro City Bank. What can I do for you today?",
+      "text": "Actually, I changed my mind—can I open a checking account for daily bills instead?",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E2_T3",
+      "episode": "Bank_E2",
+      "scenario": "BankAccount",
+      "turn": 3,
+      "phenomenon": "repetition_and_off_premise",
+      "prev_avatar": "Of course, a checking account for daily bills is easy to set up. Which ID and initial deposit do you have?",
+      "history": [
+        [
+          "Student savings account application",
+          "Are you looking to open a student savings account, and what will you mainly use it for?"
+        ],
+        [
+          "Actually, I changed my mind—can I open a checking account for daily bills instead?",
+          "Of course, a checking account for daily bills is easy to set up. Which ID and initial deposit do you have?"
+        ]
+      ],
+      "greeting": "Hello! Welcome to Metro City Bank. What can I do for you today?",
+      "text": "I need that checking account for bills, and why did you block my debit card?",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Bank_E2_T4",
+      "episode": "Bank_E2",
+      "scenario": "BankAccount",
+      "turn": 4,
+      "phenomenon": "whole_clause_error",
+      "prev_avatar": "We haven't issued your debit card yet since we are still opening the account. Could you share your ID type and starting deposit?",
+      "history": [
+        [
+          "Student savings account application",
+          "Are you looking to open a student savings account, and what will you mainly use it for?"
+        ],
+        [
+          "Actually, I changed my mind—can I open a checking account for daily bills instead?",
+          "Of course, a checking account for daily bills is easy to set up. Which ID and initial deposit do you have?"
+        ],
+        [
+          "I need that checking account for bills, and why did you block my debit card?",
+          "We haven't issued your debit card yet since we are still opening the account. Could you share your ID type and starting deposit?"
+        ]
+      ],
+      "greeting": "Hello! Welcome to Metro City Bank. What can I do for you today?",
+      "text": "Here my national ID card and I deposit fifty dollar.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Bank_E3_T1",
+      "episode": "Bank_E3",
+      "scenario": "BankAccount",
+      "turn": 1,
+      "phenomenon": "bare_fragment",
+      "prev_avatar": "Welcome to Metro City Bank! How may I assist you?",
+      "history": [],
+      "greeting": "Welcome to Metro City Bank! How may I assist you?",
+      "text": "Savings account",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Bank_E3_T2",
+      "episode": "Bank_E3",
+      "scenario": "BankAccount",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Could you tell me in a full sentence what account you need and its purpose?",
+      "history": [
+        [
+          "Savings account",
+          "Could you tell me in a full sentence what account you need and its purpose?"
+        ]
+      ],
+      "greeting": "Welcome to Metro City Bank! How may I assist you?",
+      "text": "I would like to open a savings account for my tuition savings.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E3_T3",
+      "episode": "Bank_E3",
+      "scenario": "BankAccount",
+      "turn": 3,
+      "phenomenon": "elliptical_after_question",
+      "prev_avatar": "Wonderful. Will you register with a passport or national ID, and what is your opening deposit?",
+      "history": [
+        [
+          "Savings account",
+          "Could you tell me in a full sentence what account you need and its purpose?"
+        ],
+        [
+          "I would like to open a savings account for my tuition savings.",
+          "Wonderful. Will you register with a passport or national ID, and what is your opening deposit?"
+        ]
+      ],
+      "greeting": "Welcome to Metro City Bank! How may I assist you?",
+      "text": "My passport and one hundred dollars.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Bank_E3_T4",
+      "episode": "Bank_E3",
+      "scenario": "BankAccount",
+      "turn": 4,
+      "phenomenon": "high_overlap_premise_probe",
+      "prev_avatar": "All set with your passport and one hundred dollars. Any questions about mobile banking or fees?",
+      "history": [
+        [
+          "Savings account",
+          "Could you tell me in a full sentence what account you need and its purpose?"
+        ],
+        [
+          "I would like to open a savings account for my tuition savings.",
+          "Wonderful. Will you register with a passport or national ID, and what is your opening deposit?"
+        ],
+        [
+          "My passport and one hundred dollars.",
+          "All set with your passport and one hundred dollars. Any questions about mobile banking or fees?"
+        ]
+      ],
+      "greeting": "Welcome to Metro City Bank! How may I assist you?",
+      "text": "What daily transfer limit did you already set on my mobile app?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Lib_E1_T1",
+      "episode": "Lib_E1",
+      "scenario": "LibraryDesk",
+      "turn": 1,
+      "phenomenon": "full_clause_1err",
+      "prev_avatar": "Hi there! Welcome to the university library desk. How can I help?",
+      "history": [],
+      "greeting": "Hi there! Welcome to the university library desk. How can I help?",
+      "text": "Can I renew my linear algebra textbook for two more week?",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Lib_E1_T2",
+      "episode": "Lib_E1",
+      "scenario": "LibraryDesk",
+      "turn": 2,
+      "phenomenon": "partial_fulfillment",
+      "prev_avatar": "I renewed your linear algebra textbook for two weeks. Do you need a study room or anything else?",
+      "history": [
+        [
+          "Can I renew my linear algebra textbook for two more week?",
+          "I renewed your linear algebra textbook for two weeks. Do you need a study room or anything else?"
+        ]
+      ],
+      "greeting": "Hi there! Welcome to the university library desk. How can I help?",
+      "text": "Yes, I would like to book a group study room this afternoon.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E1_T3",
+      "episode": "Lib_E1",
+      "scenario": "LibraryDesk",
+      "turn": 3,
+      "phenomenon": "elliptical_completion",
+      "prev_avatar": "Sure! For what time and for how many students?",
+      "history": [
+        [
+          "Can I renew my linear algebra textbook for two more week?",
+          "I renewed your linear algebra textbook for two weeks. Do you need a study room or anything else?"
+        ],
+        [
+          "Yes, I would like to book a group study room this afternoon.",
+          "Sure! For what time and for how many students?"
+        ]
+      ],
+      "greeting": "Hi there! Welcome to the university library desk. How can I help?",
+      "text": "Four students at two o'clock.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E1_T4",
+      "episode": "Lib_E1",
+      "scenario": "LibraryDesk",
+      "turn": 4,
+      "phenomenon": "short_clausal_valid",
+      "prev_avatar": "Room B is reserved for four students at 2 p.m. Anything else you want to check?",
+      "history": [
+        [
+          "Can I renew my linear algebra textbook for two more week?",
+          "I renewed your linear algebra textbook for two weeks. Do you need a study room or anything else?"
+        ],
+        [
+          "Yes, I would like to book a group study room this afternoon.",
+          "Sure! For what time and for how many students?"
+        ],
+        [
+          "Four students at two o'clock.",
+          "Room B is reserved for four students at 2 p.m. Anything else you want to check?"
+        ]
+      ],
+      "greeting": "Hi there! Welcome to the university library desk. How can I help?",
+      "text": "Explain printing rules?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E2_T1",
+      "episode": "Lib_E2",
+      "scenario": "LibraryDesk",
+      "turn": 1,
+      "phenomenon": "verbless_4word_phrase",
+      "prev_avatar": "Hello! How can I assist you at the circulation desk today?",
+      "history": [],
+      "greeting": "Hello! How can I assist you at the circulation desk today?",
+      "text": " Quiet group study room ",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Lib_E2_T2",
+      "episode": "Lib_E2",
+      "scenario": "LibraryDesk",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "If you'd like to reserve a study room, please let me know what time and how many people will use it.",
+      "history": [
+        [
+          " Quiet group study room ",
+          "If you'd like to reserve a study room, please let me know what time and how many people will use it."
+        ]
+      ],
+      "greeting": "Hello! How can I assist you at the circulation desk today?",
+      "text": "Could we reserve a study room from three to five for six people?",
+      "completed_before": [],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E2_T3",
+      "episode": "Lib_E2",
+      "scenario": "LibraryDesk",
+      "turn": 3,
+      "phenomenon": "intent_change_valid",
+      "prev_avatar": "Booked from 3 to 5 p.m. for six people! Would you also like to borrow or renew a book?",
+      "history": [
+        [
+          " Quiet group study room ",
+          "If you'd like to reserve a study room, please let me know what time and how many people will use it."
+        ],
+        [
+          "Could we reserve a study room from three to five for six people?",
+          "Booked from 3 to 5 p.m. for six people! Would you also like to borrow or renew a book?"
+        ]
+      ],
+      "greeting": "Hello! How can I assist you at the circulation desk today?",
+      "text": "Wait, two friends canceled—please change our room booking to four people at four o'clock.",
+      "completed_before": [
+        2
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E2_T4",
+      "episode": "Lib_E2",
+      "scenario": "LibraryDesk",
+      "turn": 4,
+      "phenomenon": "whole_clause_error",
+      "prev_avatar": "Updated to four people at 4 p.m. Need any book loan or policy info?",
+      "history": [
+        [
+          " Quiet group study room ",
+          "If you'd like to reserve a study room, please let me know what time and how many people will use it."
+        ],
+        [
+          "Could we reserve a study room from three to five for six people?",
+          "Booked from 3 to 5 p.m. for six people! Would you also like to borrow or renew a book?"
+        ],
+        [
+          "Wait, two friends canceled—please change our room booking to four people at four o'clock.",
+          "Updated to four people at 4 p.m. Need any book loan or policy info?"
+        ]
+      ],
+      "greeting": "Hello! How can I assist you at the circulation desk today?",
+      "text": "How much money I must paying if I return book late?",
+      "completed_before": [
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        2,
+        3
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Lib_E3_T1",
+      "episode": "Lib_E3",
+      "scenario": "LibraryDesk",
+      "turn": 1,
+      "phenomenon": "bare_fragment",
+      "prev_avatar": "Welcome to the library! What can I help you find today?",
+      "history": [],
+      "greeting": "Welcome to the library! What can I help you find today?",
+      "text": "Database book",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Lib_E3_T2",
+      "episode": "Lib_E3",
+      "scenario": "LibraryDesk",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Are you looking to borrow a specific database book?",
+      "history": [
+        [
+          "Database book",
+          "Are you looking to borrow a specific database book?"
+        ]
+      ],
+      "greeting": "Welcome to the library! What can I help you find today?",
+      "text": "Yes, I would like to borrow Database System Concepts, please.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Lib_E3_T3",
+      "episode": "Lib_E3",
+      "scenario": "LibraryDesk",
+      "turn": 3,
+      "phenomenon": "repetition_and_off_premise",
+      "prev_avatar": "Here is Database System Concepts. Would you like to check our overdue fine rates as well?",
+      "history": [
+        [
+          "Database book",
+          "Are you looking to borrow a specific database book?"
+        ],
+        [
+          "Yes, I would like to borrow Database System Concepts, please.",
+          "Here is Database System Concepts. Would you like to check our overdue fine rates as well?"
+        ]
+      ],
+      "greeting": "Welcome to the library! What can I help you find today?",
+      "text": "Please lend me Database System Concepts, and why did you charge me a fine today?",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Lib_E3_T4",
+      "episode": "Lib_E3",
+      "scenario": "LibraryDesk",
+      "turn": 4,
+      "phenomenon": "high_overlap_premise_probe",
+      "prev_avatar": "There is no fine on your account today! You have two weeks before it is due.",
+      "history": [
+        [
+          "Database book",
+          "Are you looking to borrow a specific database book?"
+        ],
+        [
+          "Yes, I would like to borrow Database System Concepts, please.",
+          "Here is Database System Concepts. Would you like to check our overdue fine rates as well?"
+        ],
+        [
+          "Please lend me Database System Concepts, and why did you charge me a fine today?",
+          "There is no fine on your account today! You have two weeks before it is due."
+        ]
+      ],
+      "greeting": "Welcome to the library! What can I help you find today?",
+      "text": "What is the overdue fine per day if a borrowed book is late?",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E1_T1",
+      "episode": "Train_E1",
+      "scenario": "TrainTicket",
+      "turn": 1,
+      "phenomenon": "partial_fulfillment",
+      "prev_avatar": "Next passenger, please! Where are you traveling today?",
+      "history": [],
+      "greeting": "Next passenger, please! Where are you traveling today?",
+      "text": "I would like to buy a train ticket to Chiang Mai, please.",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E1_T2",
+      "episode": "Train_E1",
+      "scenario": "TrainTicket",
+      "turn": 2,
+      "phenomenon": "elliptical_completion",
+      "prev_avatar": "Chiang Mai—sure! What departure time would you like?",
+      "history": [
+        [
+          "I would like to buy a train ticket to Chiang Mai, please.",
+          "Chiang Mai—sure! What departure time would you like?"
+        ]
+      ],
+      "greeting": "Next passenger, please! Where are you traveling today?",
+      "text": "The eight o'clock morning express.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E1_T3",
+      "episode": "Train_E1",
+      "scenario": "TrainTicket",
+      "turn": 3,
+      "phenomenon": "elliptical_after_question",
+      "prev_avatar": "Eight a.m. express to Chiang Mai is available. Would you prefer first or second class, and window or aisle?",
+      "history": [
+        [
+          "I would like to buy a train ticket to Chiang Mai, please.",
+          "Chiang Mai—sure! What departure time would you like?"
+        ],
+        [
+          "The eight o'clock morning express.",
+          "Eight a.m. express to Chiang Mai is available. Would you prefer first or second class, and window or aisle?"
+        ]
+      ],
+      "greeting": "Next passenger, please! Where are you traveling today?",
+      "text": "Second class, window seat.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E1_T4",
+      "episode": "Train_E1",
+      "scenario": "TrainTicket",
+      "turn": 4,
+      "phenomenon": "short_clausal_valid",
+      "prev_avatar": "Second-class window seat reserved. Anything else before I print your ticket?",
+      "history": [
+        [
+          "I would like to buy a train ticket to Chiang Mai, please.",
+          "Chiang Mai—sure! What departure time would you like?"
+        ],
+        [
+          "The eight o'clock morning express.",
+          "Eight a.m. express to Chiang Mai is available. Would you prefer first or second class, and window or aisle?"
+        ],
+        [
+          "Second class, window seat.",
+          "Second-class window seat reserved. Anything else before I print your ticket?"
+        ]
+      ],
+      "greeting": "Next passenger, please! Where are you traveling today?",
+      "text": "Which platform leaves?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Train_E2_T1",
+      "episode": "Train_E2",
+      "scenario": "TrainTicket",
+      "turn": 1,
+      "phenomenon": "verbless_4word_phrase",
+      "prev_avatar": "Good afternoon! Welcome to Central Rail Tickets. How can I help?",
+      "history": [],
+      "greeting": "Good afternoon! Welcome to Central Rail Tickets. How can I help?",
+      "text": "First class window seat",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Train_E2_T2",
+      "episode": "Train_E2",
+      "scenario": "TrainTicket",
+      "turn": 2,
+      "phenomenon": "full_clause_1err",
+      "prev_avatar": "Where are you heading and what time would you like to depart?",
+      "history": [
+        [
+          "First class window seat",
+          "Where are you heading and what time would you like to depart?"
+        ]
+      ],
+      "greeting": "Good afternoon! Welcome to Central Rail Tickets. How can I help?",
+      "text": "I want change my ticket to Osaka for the noon train.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Train_E2_T3",
+      "episode": "Train_E2",
+      "scenario": "TrainTicket",
+      "turn": 3,
+      "phenomenon": "intent_change_valid",
+      "prev_avatar": "I can move you to the 12:00 train to Osaka. Do you want a window or aisle seat?",
+      "history": [
+        [
+          "First class window seat",
+          "Where are you heading and what time would you like to depart?"
+        ],
+        [
+          "I want change my ticket to Osaka for the noon train.",
+          "I can move you to the 12:00 train to Osaka. Do you want a window or aisle seat?"
+        ]
+      ],
+      "greeting": "Good afternoon! Welcome to Central Rail Tickets. How can I help?",
+      "text": "Actually, make it the two o'clock train, and give me an aisle seat.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E2_T4",
+      "episode": "Train_E2",
+      "scenario": "TrainTicket",
+      "turn": 4,
+      "phenomenon": "whole_clause_error",
+      "prev_avatar": "Switched to the 2:00 p.m. train with an aisle seat. Need platform or luggage details?",
+      "history": [
+        [
+          "First class window seat",
+          "Where are you heading and what time would you like to depart?"
+        ],
+        [
+          "I want change my ticket to Osaka for the noon train.",
+          "I can move you to the 12:00 train to Osaka. Do you want a window or aisle seat?"
+        ],
+        [
+          "Actually, make it the two o'clock train, and give me an aisle seat.",
+          "Switched to the 2:00 p.m. train with an aisle seat. Need platform or luggage details?"
+        ]
+      ],
+      "greeting": "Good afternoon! Welcome to Central Rail Tickets. How can I help?",
+      "text": "Where I can put my big suitcase and which platform is it?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Train_E3_T1",
+      "episode": "Train_E3",
+      "scenario": "TrainTicket",
+      "turn": 1,
+      "phenomenon": "bare_fragment",
+      "prev_avatar": "Hello! How can I help with your rail journey today?",
+      "history": [],
+      "greeting": "Hello! How can I help with your rail journey today?",
+      "text": "Platform number",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Train_E3_T2",
+      "episode": "Train_E3",
+      "scenario": "TrainTicket",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Which train or destination are you buying a ticket for today?",
+      "history": [
+        [
+          "Platform number",
+          "Which train or destination are you buying a ticket for today?"
+        ]
+      ],
+      "greeting": "Hello! How can I help with your rail journey today?",
+      "text": "Could I get one ticket to Kyoto leaving at nine thirty?",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Train_E3_T3",
+      "episode": "Train_E3",
+      "scenario": "TrainTicket",
+      "turn": 3,
+      "phenomenon": "repetition_and_off_premise",
+      "prev_avatar": "One 9:30 ticket to Kyoto. What seat preference do you have?",
+      "history": [
+        [
+          "Platform number",
+          "Which train or destination are you buying a ticket for today?"
+        ],
+        [
+          "Could I get one ticket to Kyoto leaving at nine thirty?",
+          "One 9:30 ticket to Kyoto. What seat preference do you have?"
+        ]
+      ],
+      "greeting": "Hello! How can I help with your rail journey today?",
+      "text": "I am taking the nine thirty train to Kyoto, so why was my train canceled?",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Train_E3_T4",
+      "episode": "Train_E3",
+      "scenario": "TrainTicket",
+      "turn": 4,
+      "phenomenon": "high_overlap_premise_probe",
+      "prev_avatar": "The 9:30 Kyoto train is running right on time! Would you like a window or aisle seat?",
+      "history": [
+        [
+          "Platform number",
+          "Which train or destination are you buying a ticket for today?"
+        ],
+        [
+          "Could I get one ticket to Kyoto leaving at nine thirty?",
+          "One 9:30 ticket to Kyoto. What seat preference do you have?"
+        ],
+        [
+          "I am taking the nine thirty train to Kyoto, so why was my train canceled?",
+          "The 9:30 Kyoto train is running right on time! Would you like a window or aisle seat?"
+        ]
+      ],
+      "greeting": "Hello! How can I help with your rail journey today?",
+      "text": "I prefer a window seat in standard class, please.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E1_T1",
+      "episode": "Tech_E1",
+      "scenario": "TechSupport",
+      "turn": 1,
+      "phenomenon": "short_clausal_valid",
+      "prev_avatar": "Hi, Campus IT Helpdesk! What seems to be the problem today?",
+      "history": [],
+      "greeting": "Hi, Campus IT Helpdesk! What seems to be the problem today?",
+      "text": "It freezes constantly.",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E1_T2",
+      "episode": "Tech_E1",
+      "scenario": "TechSupport",
+      "turn": 2,
+      "phenomenon": "elliptical_completion",
+      "prev_avatar": "I'm sorry your laptop freezes. When did that start happening?",
+      "history": [
+        [
+          "It freezes constantly.",
+          "I'm sorry your laptop freezes. When did that start happening?"
+        ]
+      ],
+      "greeting": "Hi, Campus IT Helpdesk! What seems to be the problem today?",
+      "text": "Since yesterday morning.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E1_T3",
+      "episode": "Tech_E1",
+      "scenario": "TechSupport",
+      "turn": 3,
+      "phenomenon": "full_clause_1err",
+      "prev_avatar": "Got it—freezing since yesterday morning. Have you tried any troubleshooting steps yet?",
+      "history": [
+        [
+          "It freezes constantly.",
+          "I'm sorry your laptop freezes. When did that start happening?"
+        ],
+        [
+          "Since yesterday morning.",
+          "Got it—freezing since yesterday morning. Have you tried any troubleshooting steps yet?"
+        ]
+      ],
+      "greeting": "Hi, Campus IT Helpdesk! What seems to be the problem today?",
+      "text": "I already restart the laptop twice and updated the driver.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Tech_E1_T4",
+      "episode": "Tech_E1",
+      "scenario": "TechSupport",
+      "turn": 4,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Thanks for trying a restart and driver update. We should run a hardware diagnostic.",
+      "history": [
+        [
+          "It freezes constantly.",
+          "I'm sorry your laptop freezes. When did that start happening?"
+        ],
+        [
+          "Since yesterday morning.",
+          "Got it—freezing since yesterday morning. Have you tried any troubleshooting steps yet?"
+        ],
+        [
+          "I already restart the laptop twice and updated the driver.",
+          "Thanks for trying a restart and driver update. We should run a hardware diagnostic."
+        ]
+      ],
+      "greeting": "Hi, Campus IT Helpdesk! What seems to be the problem today?",
+      "text": "How long will the repair take, or can I borrow a loaner laptop?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E2_T1",
+      "episode": "Tech_E2",
+      "scenario": "TechSupport",
+      "turn": 1,
+      "phenomenon": "verbless_4word_phrase",
+      "prev_avatar": "Hello, IT Support Desk. How can I help you today?",
+      "history": [],
+      "greeting": "Hello, IT Support Desk. How can I help you today?",
+      "text": "Campus wireless network issue",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Tech_E2_T2",
+      "episode": "Tech_E2",
+      "scenario": "TechSupport",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Could you explain what happens when you connect to Wi-Fi and when it began?",
+      "history": [
+        [
+          "Campus wireless network issue",
+          "Could you explain what happens when you connect to Wi-Fi and when it began?"
+        ]
+      ],
+      "greeting": "Hello, IT Support Desk. How can I help you today?",
+      "text": "My tablet stopped connecting to campus Wi-Fi after Monday's update.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E2_T3",
+      "episode": "Tech_E2",
+      "scenario": "TechSupport",
+      "turn": 3,
+      "phenomenon": "whole_clause_error",
+      "prev_avatar": "Thanks. What steps have you tried so far to fix the connection?",
+      "history": [
+        [
+          "Campus wireless network issue",
+          "Could you explain what happens when you connect to Wi-Fi and when it began?"
+        ],
+        [
+          "My tablet stopped connecting to campus Wi-Fi after Monday's update.",
+          "Thanks. What steps have you tried so far to fix the connection?"
+        ]
+      ],
+      "greeting": "Hello, IT Support Desk. How can I help you today?",
+      "text": "I forgetted the network profile and type my password again.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Tech_E2_T4",
+      "episode": "Tech_E2",
+      "scenario": "TechSupport",
+      "turn": 4,
+      "phenomenon": "short_clausal_valid",
+      "prev_avatar": "Good step forgetting the profile. We just need to reset your certificate.",
+      "history": [
+        [
+          "Campus wireless network issue",
+          "Could you explain what happens when you connect to Wi-Fi and when it began?"
+        ],
+        [
+          "My tablet stopped connecting to campus Wi-Fi after Monday's update.",
+          "Thanks. What steps have you tried so far to fix the connection?"
+        ],
+        [
+          "I forgetted the network profile and type my password again.",
+          "Good step forgetting the profile. We just need to reset your certificate."
+        ]
+      ],
+      "greeting": "Hello, IT Support Desk. How can I help you today?",
+      "text": "How long takes?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [
+        3
+      ],
+      "gt_cum_obj": [
+        1,
+        2,
+        3
+      ],
+      "gt_has_error": true,
+      "gt_band": "good_err"
+    },
+    {
+      "id": "Tech_E3_T1",
+      "episode": "Tech_E3",
+      "scenario": "TechSupport",
+      "turn": 1,
+      "phenomenon": "bare_fragment",
+      "prev_avatar": "Welcome to IT Helpdesk! What device issue are you facing?",
+      "history": [],
+      "greeting": "Welcome to IT Helpdesk! What device issue are you facing?",
+      "text": "Broken screen",
+      "completed_before": [],
+      "gt_new_obj": [],
+      "gt_cum_obj": [],
+      "gt_has_error": true,
+      "gt_band": "fragment"
+    },
+    {
+      "id": "Tech_E3_T2",
+      "episode": "Tech_E3",
+      "scenario": "TechSupport",
+      "turn": 2,
+      "phenomenon": "full_clause_clean",
+      "prev_avatar": "Could you tell me what happened to your screen and when it started?",
+      "history": [
+        [
+          "Broken screen",
+          "Could you tell me what happened to your screen and when it started?"
+        ]
+      ],
+      "greeting": "Welcome to IT Helpdesk! What device issue are you facing?",
+      "text": "My laptop screen started flickering badly an hour ago.",
+      "completed_before": [],
+      "gt_new_obj": [
+        1
+      ],
+      "gt_cum_obj": [
+        1
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E3_T3",
+      "episode": "Tech_E3",
+      "scenario": "TechSupport",
+      "turn": 3,
+      "phenomenon": "elliptical_after_question",
+      "prev_avatar": "Have you tested plugging it into an external monitor or rebooting it?",
+      "history": [
+        [
+          "Broken screen",
+          "Could you tell me what happened to your screen and when it started?"
+        ],
+        [
+          "My laptop screen started flickering badly an hour ago.",
+          "Have you tested plugging it into an external monitor or rebooting it?"
+        ]
+      ],
+      "greeting": "Welcome to IT Helpdesk! What device issue are you facing?",
+      "text": "Rebooted twice and checked the display cable.",
+      "completed_before": [
+        1
+      ],
+      "gt_new_obj": [
+        2
+      ],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "fluent"
+    },
+    {
+      "id": "Tech_E3_T4",
+      "episode": "Tech_E3",
+      "scenario": "TechSupport",
+      "turn": 4,
+      "phenomenon": "repetition_and_off_premise",
+      "prev_avatar": "That points to an internal ribbon cable issue.",
+      "history": [
+        [
+          "Broken screen",
+          "Could you tell me what happened to your screen and when it started?"
+        ],
+        [
+          "My laptop screen started flickering badly an hour ago.",
+          "Have you tested plugging it into an external monitor or rebooting it?"
+        ],
+        [
+          "Rebooted twice and checked the display cable.",
+          "That points to an internal ribbon cable issue."
+        ]
+      ],
+      "greeting": "Welcome to IT Helpdesk! What device issue are you facing?",
+      "text": "The screen started flickering an hour ago, so why did you wipe my hard drive?",
+      "completed_before": [
+        1,
+        2
+      ],
+      "gt_new_obj": [],
+      "gt_cum_obj": [
+        1,
+        2
+      ],
+      "gt_has_error": false,
+      "gt_band": "good_err"
+    }
+  ]
+}

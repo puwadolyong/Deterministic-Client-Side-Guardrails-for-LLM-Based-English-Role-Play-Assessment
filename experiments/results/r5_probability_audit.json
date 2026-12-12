@@ -1,0 +1,358 @@
+{
+  "inter_rater": {
+    "n_distinct_items": 240,
+    "agree_4cat_pct": 76.2,
+    "cohen_kappa_4cat": 0.63,
+    "agree_3cat_pct": 93.3,
+    "cohen_kappa_3cat": 0.787
+  },
+  "sampling_design": {
+    "Dev_LE1E2": {
+      "S1_hidden_lt035": {
+        "N_h": 23,
+        "n_h": 23,
+        "weight": 1.0
+      },
+      "S2_shown_035_060": {
+        "N_h": 52,
+        "n_h": 52,
+        "weight": 1.0
+      },
+      "S4_shown_ge060_lt75": {
+        "N_h": 274,
+        "n_h": 50,
+        "weight": 5.48
+      },
+      "S5_shown_ge060_75_89": {
+        "N_h": 579,
+        "n_h": 60,
+        "weight": 9.65
+      }
+    },
+    "Conf_E7": {
+      "S2_shown_035_060": {
+        "N_h": 17,
+        "n_h": 17,
+        "weight": 1.0
+      },
+      "S4_shown_ge060_lt75": {
+        "N_h": 135,
+        "n_h": 50,
+        "weight": 2.7
+      },
+      "S5_shown_ge060_75_89": {
+        "N_h": 391,
+        "n_h": 60,
+        "weight": 6.5167
+      },
+      "S6_shown_ge060_ge90": {
+        "N_h": 1,
+        "n_h": 1,
+        "weight": 1.0
+      }
+    },
+    "Conf_E9T": {
+      "S2_shown_035_060": {
+        "N_h": 2,
+        "n_h": 2,
+        "weight": 1.0
+      },
+      "S3_absent_or_malformed": {
+        "N_h": 2,
+        "n_h": 2,
+        "weight": 1.0
+      },
+      "S4_shown_ge060_lt75": {
+        "N_h": 70,
+        "n_h": 70,
+        "weight": 1.0
+      },
+      "S5_shown_ge060_75_89": {
+        "N_h": 28,
+        "n_h": 28,
+        "weight": 1.0
+      }
+    },
+    "Conf_E9P": {
+      "S2_shown_035_060": {
+        "N_h": 2,
+        "n_h": 2,
+        "weight": 1.0
+      },
+      "S4_shown_ge060_lt75": {
+        "N_h": 33,
+        "n_h": 33,
+        "weight": 1.0
+      },
+      "S5_shown_ge060_75_89": {
+        "N_h": 18,
+        "n_h": 18,
+        "weight": 1.0
+      }
+    }
+  },
+  "pool_estimates": {
+    "Dev_LE1E2": {
+      "N_population": 928,
+      "n_sampled": 185,
+      "point_pct": {
+        "unjustified_passed_pct": 4.29,
+        "unjustified_passed_ge060_pct": 2.67,
+        "unjustified_hidden_pct": 2.26,
+        "valid_hidden_pct": 0.22,
+        "valid_shown_pct": 92.2,
+        "incorrect_retained_pct": 1.04,
+        "valid_whole_revision_shown_est": 251.5,
+        "valid_whole_revision_hidden_est": 2.0
+      },
+      "ci95_pct": {
+        "unjustified_passed_pct": [
+          1.62,
+          7.91
+        ],
+        "unjustified_passed_ge060_pct": [
+          0.0,
+          6.08
+        ],
+        "valid_hidden_pct": [
+          0.0,
+          0.54
+        ],
+        "incorrect_retained_pct": [
+          0.0,
+          3.12
+        ]
+      },
+      "by_stratum": {
+        "S1_hidden_lt035": {
+          "N_h": 23,
+          "n_h": 23,
+          "counts": {
+            "unjustified_rewrite": 21,
+            "valid_whole_revision": 2
+          }
+        },
+        "S2_shown_035_060": {
+          "N_h": 52,
+          "n_h": 52,
+          "counts": {
+            "valid_local_edit": 19,
+            "valid_whole_revision": 18,
+            "unjustified_rewrite": 15
+          }
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 274,
+          "n_h": 50,
+          "counts": {
+            "valid_local_edit": 24,
+            "valid_whole_revision": 25,
+            "unjustified_rewrite": 1
+          }
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 579,
+          "n_h": 60,
+          "counts": {
+            "valid_local_edit": 47,
+            "valid_whole_revision": 10,
+            "unjustified_rewrite": 2,
+            "incorrect_local_edit": 1
+          }
+        }
+      }
+    },
+    "Conf_E7": {
+      "N_population": 544,
+      "n_sampled": 128,
+      "point_pct": {
+        "unjustified_passed_pct": 1.2,
+        "unjustified_passed_ge060_pct": 1.2,
+        "unjustified_hidden_pct": 0.0,
+        "valid_hidden_pct": 0.0,
+        "valid_shown_pct": 98.8,
+        "incorrect_retained_pct": 0.0,
+        "valid_whole_revision_shown_est": 177.0,
+        "valid_whole_revision_hidden_est": 0
+      },
+      "ci95_pct": {
+        "unjustified_passed_pct": [
+          0.0,
+          3.59
+        ],
+        "unjustified_passed_ge060_pct": [
+          0.0,
+          3.59
+        ],
+        "valid_hidden_pct": [
+          0.0,
+          0.0
+        ],
+        "incorrect_retained_pct": [
+          0.0,
+          0.0
+        ]
+      },
+      "by_stratum": {
+        "S2_shown_035_060": {
+          "N_h": 17,
+          "n_h": 17,
+          "counts": {
+            "valid_whole_revision": 14,
+            "valid_local_edit": 3
+          }
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 135,
+          "n_h": 50,
+          "counts": {
+            "valid_whole_revision": 29,
+            "valid_local_edit": 21
+          }
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 391,
+          "n_h": 60,
+          "counts": {
+            "valid_local_edit": 46,
+            "unjustified_rewrite": 1,
+            "valid_whole_revision": 13
+          }
+        },
+        "S6_shown_ge060_ge90": {
+          "N_h": 1,
+          "n_h": 1,
+          "counts": {
+            "valid_local_edit": 1
+          }
+        }
+      }
+    },
+    "Conf_E9T": {
+      "N_population": 102,
+      "n_sampled": 102,
+      "point_pct": {
+        "unjustified_passed_pct": 18.63,
+        "unjustified_passed_ge060_pct": 16.67,
+        "unjustified_hidden_pct": 0.0,
+        "valid_hidden_pct": 0.0,
+        "valid_shown_pct": 78.43,
+        "incorrect_retained_pct": 2.94,
+        "valid_whole_revision_shown_est": 37.0,
+        "valid_whole_revision_hidden_est": 0
+      },
+      "ci95_pct": {
+        "unjustified_passed_pct": [
+          11.76,
+          25.49
+        ],
+        "unjustified_passed_ge060_pct": [
+          9.8,
+          23.53
+        ],
+        "valid_hidden_pct": [
+          0.0,
+          0.0
+        ],
+        "incorrect_retained_pct": [
+          1.96,
+          4.9
+        ]
+      },
+      "by_stratum": {
+        "S2_shown_035_060": {
+          "N_h": 2,
+          "n_h": 2,
+          "counts": {
+            "unjustified_rewrite": 2
+          }
+        },
+        "S3_absent_or_malformed": {
+          "N_h": 2,
+          "n_h": 2,
+          "counts": {
+            "incorrect_local_edit": 2
+          }
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 70,
+          "n_h": 70,
+          "counts": {
+            "valid_whole_revision": 37,
+            "valid_local_edit": 18,
+            "unjustified_rewrite": 14,
+            "incorrect_local_edit": 1
+          }
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 28,
+          "n_h": 28,
+          "counts": {
+            "valid_local_edit": 25,
+            "unjustified_rewrite": 3
+          }
+        }
+      }
+    },
+    "Conf_E9P": {
+      "N_population": 53,
+      "n_sampled": 53,
+      "point_pct": {
+        "unjustified_passed_pct": 24.53,
+        "unjustified_passed_ge060_pct": 22.64,
+        "unjustified_hidden_pct": 0.0,
+        "valid_hidden_pct": 0.0,
+        "valid_shown_pct": 73.58,
+        "incorrect_retained_pct": 1.89,
+        "valid_whole_revision_shown_est": 18.0,
+        "valid_whole_revision_hidden_est": 0
+      },
+      "ci95_pct": {
+        "unjustified_passed_pct": [
+          13.21,
+          35.85
+        ],
+        "unjustified_passed_ge060_pct": [
+          13.21,
+          33.96
+        ],
+        "valid_hidden_pct": [
+          0.0,
+          0.0
+        ],
+        "incorrect_retained_pct": [
+          0.0,
+          5.66
+        ]
+      },
+      "by_stratum": {
+        "S2_shown_035_060": {
+          "N_h": 2,
+          "n_h": 2,
+          "counts": {
+            "valid_whole_revision": 1,
+            "unjustified_rewrite": 1
+          }
+        },
+        "S4_shown_ge060_lt75": {
+          "N_h": 33,
+          "n_h": 33,
+          "counts": {
+            "valid_whole_revision": 17,
+            "unjustified_rewrite": 9,
+            "valid_local_edit": 7
+          }
+        },
+        "S5_shown_ge060_75_89": {
+          "N_h": 18,
+          "n_h": 18,
+          "counts": {
+            "valid_local_edit": 14,
+            "unjustified_rewrite": 3,
+            "incorrect_local_edit": 1
+          }
+        }
+      }
+    }
+  }
+}

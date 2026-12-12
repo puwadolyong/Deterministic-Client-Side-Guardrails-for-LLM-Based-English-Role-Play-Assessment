@@ -1,0 +1,449 @@
+[
+  {
+    "id": "F01_json_score_above_100",
+    "category": "absent_score",
+    "utt": "Can I have an iced latte please?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 105, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": null,
+      "has_score": false,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [
+        1
+      ],
+      "confirm": true
+    },
+    "note": "JSON score > 100 rejected by R1 -> HasScore=false; R4 score gate abstains while 7-word utterance passes."
+  },
+  {
+    "id": "F02_json_score_negative_fragment",
+    "category": "absent_score",
+    "utt": "Latte",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": -1, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": null,
+      "has_score": false,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [],
+      "confirm": true
+    },
+    "note": "Negative JSON score rejected by R1; R3 abstains (no score to cap), but R4 word gate still clears credit on 1-word fragment."
+  },
+  {
+    "id": "F03_tagged_missing_score",
+    "category": "absent_score",
+    "utt": "Could you tell me the price?",
+    "raw": "[FEEDBACK]\n[STATUS: GOOD]\n• Quick Tip: Good job.\n[/FEEDBACK]\n[SPOKEN] It is five dollars. [QUEST_DONE: 3] [/SPOKEN]",
+    "expect": {
+      "score": null,
+      "has_score": false,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [
+        3
+      ],
+      "confirm": false
+    },
+    "note": "Tagged fallback with no [SCORE] tag: HasScore=false, excluded from session average, R4 keeps quest 3."
+  },
+  {
+    "id": "F04_tagged_clamped_score",
+    "category": "absent_score",
+    "utt": "Latte",
+    "raw": "[FEEDBACK]\n[SCORE: 120]\n[STATUS: PERFECT]\n[/FEEDBACK]\n[SPOKEN] Coming right up! [QUEST_DONE: 1] [/SPOKEN]",
+    "expect": {
+      "score": 55,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Tagged fallback clamps 120->100, then R3 caps 1-word fragment to 55 (PERFECT->GOOD) and R4 clears quest 1."
+  },
+  {
+    "id": "F05_empty_transcript_score_zero",
+    "category": "absent_utterance",
+    "utt": "",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 0, \"status\": \"NEEDS_FIX\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 0,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Empty speech transcription with score 0 (observed in E5 lite): utterance checks abstain, R4 score floor (<50) clears quest."
+  },
+  {
+    "id": "F06_empty_transcript_high_score_with_corr",
+    "category": "absent_utterance",
+    "utt": "",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 95, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: foo -> Corrected: bar baz qux\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [2], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 89,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": true,
+      "quests": [
+        2
+      ],
+      "confirm": false
+    },
+    "note": "Empty utterance: R2 still lowers 95->89 because correction is non-empty, while R3, R4 word gate, and R5 abstain."
+  },
+  {
+    "id": "F07_malformed_correction_high_score",
+    "category": "malformed_correction",
+    "utt": "I want order a medium hot coffee please",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 93, \"status\": \"NEEDS_FIX\", \"correction\": \"Use 'want to order' instead of 'want order'.\", \"pronunciation\": \"\", \"tip\": \"Add 'to' before the infinitive verb.\", \"tipThai\": \"\", \"betterPhrasing\": \"I would like to order a medium hot coffee, please.\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 89,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": true,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Malformed correction without 'Original: ... -> Corrected: ...': R2 lowers 93->89; R5 abstains so correction remains visible."
+  },
+  {
+    "id": "F08_malformed_correction_short_utt",
+    "category": "malformed_correction",
+    "utt": "Hot coffee",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 70, \"status\": \"NEEDS_FIX\", \"correction\": \"Try a full sentence: Can I get a hot coffee?\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 55,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": true,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Malformed correction on 2-word fragment: R3 caps 70->55; R5 exempts <4 words and keeps teaching expansion."
+  },
+  {
+    "id": "F09_out_of_range_and_duplicate_objectives",
+    "category": "objective_bounds",
+    "utt": "Could you tell me the total price please?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 96, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [0, 3, 3, 4, -1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 96,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [
+        3
+      ],
+      "confirm": true
+    },
+    "note": "Deduplicates [3, 3] and strips IDs outside 1..3."
+  },
+  {
+    "id": "F10_unavailable_freetalk_objective",
+    "category": "objective_bounds",
+    "utt": "I really enjoy watching science fiction movies on weekends.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 95, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 95,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [
+        1
+      ],
+      "confirm": true
+    },
+    "active_objectives": [],
+    "completed_objectives": [],
+    "expect_ctx_quests": [],
+    "note": "Stateless ParsedResponse keeps ID 1 (filtered downstream by FreeTalk's 0-quest controller); G_ctx strips it immediately."
+  },
+  {
+    "id": "F11_previously_completed_objective",
+    "category": "objective_bounds",
+    "utt": "Can I also get a blueberry muffin please?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 95, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1, 2], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 95,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [
+        1,
+        2
+      ],
+      "confirm": true
+    },
+    "active_objectives": [
+      1,
+      2,
+      3
+    ],
+    "completed_objectives": [
+      1
+    ],
+    "expect_ctx_quests": [
+      2
+    ],
+    "note": "Objective 1 already completed earlier: controller set-union is idempotent on progress bar; G_ctx records only new credit [2]."
+  },
+  {
+    "id": "F12_r2_then_r5_hides_correction",
+    "category": "rule_interaction",
+    "utt": "Could you tell me the total price, please?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 94, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: Could you tell me the total price, please? -> Corrected: You haven't ordered anything yet.\", \"pronunciation\": \"\", \"tip\": \"Order a drink first before asking for the bill.\", \"tipThai\": \"ควรสั่งเครื่องดื่มก่อนถามราคารวม\", \"betterPhrasing\": \"Can I order a medium iced latte first, please?\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 89,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "R2 runs before R5: score 94->89 (Fluent->Good), then R5 hides off-topic correction (rho=0.00); turn still enters review list."
+  },
+  {
+    "id": "F13_hidden_replacement_reappears_in_better_phrasing",
+    "category": "rule_interaction",
+    "utt": "Which room number did you give me?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 62, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: Which room number did you give me? -> Corrected: What is my room number?\", \"pronunciation\": \"\", \"tip\": \"Ask in the present tense before check-in completes.\", \"tipThai\": \"\", \"betterPhrasing\": \"What is my room number?\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 62,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_ctx_better_suppressed": true,
+    "note": "R5 hides correction (rho=0.29 < 0.35), while identical replacement remains in betterPhrasing under G_word and is suppressed by G_ctx."
+  },
+  {
+    "id": "F14_r3_caps_and_strips_perfect_confirmation",
+    "category": "rule_interaction",
+    "utt": "Painkiller",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 100, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 55,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "1-word fragment scored 100 PERFECT with quest 1: R3 caps to 55, demotes PERFECT->GOOD, removes confirmation line; R4 clears quest."
+  },
+  {
+    "id": "F15_r5_fallback_eq2_invented_quote",
+    "category": "rule_interaction",
+    "utt": "I have a bad headache since this morning.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 72, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: (No symptoms described) -> Corrected: Please describe your symptoms clearly.\", \"pronunciation\": \"\", \"tip\": \"Use present perfect with 'since'.\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 72,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Quoted original absent from utterance -> Eq. (2) fallback gives rho_o=0.00 < 0.35 -> R5 hides invented quotation."
+  },
+  {
+    "id": "F16_r5_anchored_preserves_one_word_phrase_fix",
+    "category": "rule_interaction",
+    "utt": "My throat feels more bad than yesterday morning.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 78, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: more bad -> Corrected: worse\", \"pronunciation\": \"\", \"tip\": \"The comparative of 'bad' is 'worse'.\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 78,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": true,
+      "quests": [],
+      "confirm": false
+    },
+    "note": "Phrase-level Eq. (2) would give 0.00 and hide; anchored Eq. (1) gives 6/8 = 0.75 >= 0.35 and keeps valid grammar fix."
+  },
+  {
+    "id": "F17_curly_apostrophe_contraction_exempt_r3",
+    "category": "linguistic_boundary",
+    "utt": "I’m fine.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 95, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 95,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [],
+      "confirm": true
+    },
+    "note": "Curly apostrophe U+2019 tokenized inside 'I’m' (2 words, contraction) -> exempt from R3."
+  },
+  {
+    "id": "F18_possessive_noun_phrase_vs_finite_verb",
+    "category": "linguistic_boundary",
+    "utt": "Tom's bag",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 88, \"status\": \"GOOD\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 88,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_verb_score": 55,
+    "note": "Possessive apostrophe exempts 'Tom's bag' from G_word R3 (keeps 88), whereas G_verb detects no finite verb and caps to 55."
+  },
+  {
+    "id": "F19_listed_imperative_exempt_r3_blocked_r4",
+    "category": "linguistic_boundary",
+    "utt": "Stop here.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 95, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [3], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 95,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [],
+      "confirm": true
+    },
+    "expect_verb_quests": [
+      3
+    ],
+    "note": "'stop' is in R3's 39-verb imperative list (keeps score 95), but R4's 4-word cutoff drops quest 3; G_verb preserves quest 3."
+  },
+  {
+    "id": "F20_e8_unlisted_imperative_recommend_something",
+    "category": "e8_regression",
+    "utt": "Recommend something?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 85, \"status\": \"GOOD\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [2], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 55,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_verb_score": 85,
+    "expect_verb_quests": [
+      2
+    ],
+    "note": "E8 regression: 'recommend' missing from 39-verb list -> G_word caps 85->55 and drops quest 2; G_verb keeps 85 and quest 2."
+  },
+  {
+    "id": "F21_e8_two_word_finite_clause_it_hurts",
+    "category": "e8_regression",
+    "utt": "It hurts.",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 90, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 55,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_verb_score": 90,
+    "expect_verb_quests": [
+      1
+    ],
+    "note": "E8 regression: 2-word finite clause 'It hurts.' capped to 55 and stripped of credit by G_word; G_verb keeps 90 and quest 1."
+  },
+  {
+    "id": "F22_e8_three_word_wh_contraction_whats_good_here",
+    "category": "e8_regression",
+    "utt": "What's good here?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 96, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [2], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 96,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [],
+      "confirm": true
+    },
+    "expect_verb_score": 96,
+    "expect_verb_quests": [
+      2
+    ],
+    "note": "E8 regression: 3-word wh-question with contraction passes R3 (keeps 96) but loses quest 2 under R4 (<4 words); G_verb keeps quest 2."
+  },
+  {
+    "id": "F23_e8_four_word_verbless_phrase_iced_latte",
+    "category": "e8_regression",
+    "utt": "One large iced latte",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 78, \"status\": \"GOOD\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 78,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [
+        1
+      ],
+      "confirm": false
+    },
+    "expect_verb_score": 55,
+    "expect_verb_quests": [],
+    "note": "E8 regression: 4-word noun phrase with no finite verb passes G_word R3 & R4 (keeps 78 & quest 1); G_verb caps to 55 and blocks quest 1."
+  },
+  {
+    "id": "F24_e8_multi_error_sentence_below_50_floor",
+    "category": "e8_regression",
+    "utt": "Me want big coffee no sugar right now",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 45, \"status\": \"NEEDS_FIX\", \"correction\": \"Original: Me want -> Corrected: I would like\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [1], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 45,
+      "has_score": true,
+      "status": "NEEDS_FIX",
+      "corr": true,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_verb_quests": [],
+    "note": "Score-floor removal on >=4-word multi-error sentence (score 45 < 50): both G_word and G_verb withdraw quest 1 via score floor."
+  },
+  {
+    "id": "F25_elliptical_reply_after_direct_question",
+    "category": "context_ellipsis",
+    "utt": "To go, please.",
+    "prev_avatar": "Your total is six dollars. Would you like that for here or to go?",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 92, \"status\": \"PERFECT\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [3], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 92,
+      "has_score": true,
+      "status": "PERFECT",
+      "corr": false,
+      "quests": [],
+      "confirm": true
+    },
+    "expect_verb_quests": [],
+    "expect_ctx_quests": [
+      3
+    ],
+    "note": "Contextually complete elliptical reply to a direct choice question: G_word and G_verb block (<4 words / verbless), G_ctx licenses quest 3."
+  },
+  {
+    "id": "F26_unprompted_elliptical_fragment_without_question",
+    "category": "context_ellipsis",
+    "utt": "To go, please.",
+    "prev_avatar": "Welcome to Green Leaf Cafe!",
+    "raw": "{\"reply\": \"Sure, let me help you with that.\", \"transcription\": \"\", \"score\": 80, \"status\": \"GOOD\", \"correction\": \"\", \"pronunciation\": \"\", \"tip\": \"\", \"tipThai\": \"\", \"betterPhrasing\": \"\", \"questsCompleted\": [3], \"emotion\": \"happy\", \"emotionIntensity\": 2}",
+    "expect": {
+      "score": 80,
+      "has_score": true,
+      "status": "GOOD",
+      "corr": false,
+      "quests": [],
+      "confirm": false
+    },
+    "expect_verb_quests": [],
+    "expect_ctx_quests": [],
+    "note": "Same 3-word phrase when avatar did NOT ask a question: G_ctx rejects objective credit."
+  }
+]

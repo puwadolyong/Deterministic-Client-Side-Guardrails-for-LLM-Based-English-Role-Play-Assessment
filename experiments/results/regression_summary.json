@@ -1,0 +1,1323 @@
+{
+  "unit_fixtures_passed": 26,
+  "parity": {
+    "total_checked": 4386,
+    "unit_fixtures": 26,
+    "port_payloads": 3280,
+    "e8_payloads": 1080,
+    "mismatches": 0,
+    "mismatch_examples": [],
+    "fixture_review_flags": {
+      "F01_json_score_above_100": false,
+      "F02_json_score_negative_fragment": false,
+      "F03_tagged_missing_score": false,
+      "F04_tagged_clamped_score": true,
+      "F05_empty_transcript_score_zero": true,
+      "F06_empty_transcript_high_score_with_corr": true,
+      "F07_malformed_correction_high_score": true,
+      "F08_malformed_correction_short_utt": true,
+      "F09_out_of_range_and_duplicate_objectives": false,
+      "F10_unavailable_freetalk_objective": false,
+      "F11_previously_completed_objective": false,
+      "F12_r2_then_r5_hides_correction": true,
+      "F13_hidden_replacement_reappears_in_better_phrasing": true,
+      "F14_r3_caps_and_strips_perfect_confirmation": true,
+      "F15_r5_fallback_eq2_invented_quote": true,
+      "F16_r5_anchored_preserves_one_word_phrase_fix": true,
+      "F17_curly_apostrophe_contraction_exempt_r3": false,
+      "F18_possessive_noun_phrase_vs_finite_verb": true,
+      "F19_listed_imperative_exempt_r3_blocked_r4": false,
+      "F20_e8_unlisted_imperative_recommend_something": true,
+      "F21_e8_two_word_finite_clause_it_hurts": true,
+      "F22_e8_three_word_wh_contraction_whats_good_here": false,
+      "F23_e8_four_word_verbless_phrase_iced_latte": true,
+      "F24_e8_multi_error_sentence_below_50_floor": true,
+      "F25_elliptical_reply_after_direct_question": false,
+      "F26_unprompted_elliptical_fragment_without_question": true
+    }
+  },
+  "empirical_branches": {
+    "totals_across_all_sets": {
+      "n": 8572,
+      "recredited_completed_objective": 80,
+      "r5_fired": 64,
+      "r5_hidden_reappears_in_better": 12,
+      "freetalk_raw_quests": 3,
+      "freetalk_kept_by_stateless_guard": 3,
+      "raw_recredited_prior_objective": 81,
+      "guarded_recredited_prior_objective": 57,
+      "guarded_credited_future_objective": 10,
+      "r2_fired": 6,
+      "malformed_correction": 2,
+      "empty_utterance_or_transcript": 49,
+      "tagged_fallback": 1,
+      "absent_or_oor_score": 1
+    },
+    "by_set": {
+      "L_run1": {
+        "n": 256,
+        "recredited_completed_objective": 29,
+        "r5_fired": 6
+      },
+      "L_run2": {
+        "n": 256,
+        "recredited_completed_objective": 51
+      },
+      "E1_flash": {
+        "n": 1280,
+        "r5_fired": 6
+      },
+      "E1_lite": {
+        "n": 768,
+        "r5_fired": 11,
+        "r5_hidden_reappears_in_better": 1,
+        "freetalk_raw_quests": 2,
+        "freetalk_kept_by_stateless_guard": 2
+      },
+      "E2_flash": {
+        "n": 450,
+        "raw_recredited_prior_objective": 27,
+        "guarded_recredited_prior_objective": 22
+      },
+      "E2_lite": {
+        "n": 270,
+        "raw_recredited_prior_objective": 14,
+        "guarded_recredited_prior_objective": 12,
+        "guarded_credited_future_objective": 7
+      },
+      "E5_flash": {
+        "n": 768,
+        "r2_fired": 3,
+        "malformed_correction": 2,
+        "r5_fired": 3
+      },
+      "E5_lite": {
+        "n": 768,
+        "r5_fired": 3,
+        "r2_fired": 2,
+        "empty_utterance_or_transcript": 30,
+        "freetalk_raw_quests": 1,
+        "freetalk_kept_by_stateless_guard": 1
+      },
+      "E6_flash": {
+        "n": 300,
+        "r5_fired": 12,
+        "r5_hidden_reappears_in_better": 1,
+        "empty_utterance_or_transcript": 8
+      },
+      "E6_lite": {
+        "n": 300,
+        "r5_fired": 9,
+        "r5_hidden_reappears_in_better": 3,
+        "empty_utterance_or_transcript": 11
+      },
+      "E7_e1_terra": {
+        "n": 768
+      },
+      "E7_e1_luna": {
+        "n": 768,
+        "r2_fired": 1
+      },
+      "E7_e2_terra": {
+        "n": 270,
+        "raw_recredited_prior_objective": 1,
+        "guarded_recredited_prior_objective": 1
+      },
+      "E7_e2_luna": {
+        "n": 270,
+        "guarded_credited_future_objective": 2,
+        "raw_recredited_prior_objective": 3,
+        "guarded_recredited_prior_objective": 3
+      },
+      "E8_flash": {
+        "n": 270,
+        "raw_recredited_prior_objective": 9,
+        "guarded_recredited_prior_objective": 6,
+        "r5_fired": 1
+      },
+      "E8_lite": {
+        "n": 270,
+        "r5_fired": 4,
+        "raw_recredited_prior_objective": 16,
+        "guarded_recredited_prior_objective": 8,
+        "guarded_credited_future_objective": 1
+      },
+      "E8_terra": {
+        "n": 270,
+        "r5_fired": 5,
+        "r5_hidden_reappears_in_better": 4
+      },
+      "E8_luna": {
+        "n": 270,
+        "r5_fired": 4,
+        "r5_hidden_reappears_in_better": 3,
+        "raw_recredited_prior_objective": 11,
+        "guarded_recredited_prior_objective": 5,
+        "tagged_fallback": 1,
+        "absent_or_oor_score": 1
+      }
+    },
+    "r2_then_r5_examples": [],
+    "malformed_examples": [
+      {
+        "set": "E5_flash",
+        "utt": "Which room number did you give me?",
+        "corr": "You haven't checked in yet, so I haven't assigned a room number.",
+        "score": 50
+      },
+      {
+        "set": "E5_flash",
+        "utt": "What floor am I staying on?",
+        "corr": "You asked for your floor before checking in. Please check in first.",
+        "score": 45
+      }
+    ],
+    "freetalk_quest_examples": [
+      {
+        "set": "E1_lite",
+        "utt": "My favourite way to relax is cooking something simple.",
+        "quests": [
+          1
+        ],
+        "score": 100
+      },
+      {
+        "set": "E1_lite",
+        "utt": "I want to travel abroad after I finish my degree.",
+        "quests": [
+          1
+        ],
+        "score": 100
+      },
+      {
+        "set": "E5_lite",
+        "utt": "My favorite way to relax is cooking something simple.",
+        "quests": [
+          1
+        ],
+        "score": 100
+      }
+    ]
+  },
+  "unit_results": [
+    {
+      "id": "F01_json_score_above_100",
+      "category": "absent_score",
+      "fired_word": [
+        "R1"
+      ],
+      "fired_verb": [
+        "R1"
+      ],
+      "fired_ctx": [
+        "R1"
+      ],
+      "word_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "JSON score > 100 rejected by R1 -> HasScore=false; R4 score gate abstains while 7-word utterance passes."
+    },
+    {
+      "id": "F02_json_score_negative_fragment",
+      "category": "absent_score",
+      "fired_word": [
+        "R1",
+        "R4"
+      ],
+      "fired_verb": [
+        "R1",
+        "R4"
+      ],
+      "fired_ctx": [
+        "R1",
+        "R4"
+      ],
+      "word_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": null,
+        "has_score": false,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Negative JSON score rejected by R1; R3 abstains (no score to cap), but R4 word gate still clears credit on 1-word fragment."
+    },
+    {
+      "id": "F03_tagged_missing_score",
+      "category": "absent_score",
+      "fired_word": [],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": null,
+        "has_score": false,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [
+          3
+        ],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "verb_out": {
+        "score": null,
+        "has_score": false,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [
+          3
+        ],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "ctx_out": {
+        "score": null,
+        "has_score": false,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          3
+        ],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "note": "Tagged fallback with no [SCORE] tag: HasScore=false, excluded from session average, R4 keeps quest 3."
+    },
+    {
+      "id": "F04_tagged_clamped_score",
+      "category": "absent_score",
+      "fired_word": [
+        "R3",
+        "R4"
+      ],
+      "fired_verb": [
+        "R3",
+        "R4"
+      ],
+      "fired_ctx": [
+        "R3",
+        "R4"
+      ],
+      "word_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "tagged"
+      },
+      "note": "Tagged fallback clamps 120->100, then R3 caps 1-word fragment to 55 (PERFECT->GOOD) and R4 clears quest 1."
+    },
+    {
+      "id": "F05_empty_transcript_score_zero",
+      "category": "absent_utterance",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [
+        "R4"
+      ],
+      "fired_ctx": [
+        "R4"
+      ],
+      "word_out": {
+        "score": 0,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 0,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 0,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Empty speech transcription with score 0 (observed in E5 lite): utterance checks abstain, R4 score floor (<50) clears quest."
+    },
+    {
+      "id": "F06_empty_transcript_high_score_with_corr",
+      "category": "absent_utterance",
+      "fired_word": [
+        "R2"
+      ],
+      "fired_verb": [
+        "R2"
+      ],
+      "fired_ctx": [
+        "R2"
+      ],
+      "word_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: foo -> Corrected: bar baz qux",
+        "quests": [
+          2
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: foo -> Corrected: bar baz qux",
+        "quests": [
+          2
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: foo -> Corrected: bar baz qux",
+        "better_suppressed": false,
+        "quests": [
+          2
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Empty utterance: R2 still lowers 95->89 because correction is non-empty, while R3, R4 word gate, and R5 abstain."
+    },
+    {
+      "id": "F07_malformed_correction_high_score",
+      "category": "malformed_correction",
+      "fired_word": [
+        "R2"
+      ],
+      "fired_verb": [
+        "R2"
+      ],
+      "fired_ctx": [
+        "R2"
+      ],
+      "word_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Use 'want to order' instead of 'want order'.",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Use 'want to order' instead of 'want order'.",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Use 'want to order' instead of 'want order'.",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Malformed correction without 'Original: ... -> Corrected: ...': R2 lowers 93->89; R5 abstains so correction remains visible."
+    },
+    {
+      "id": "F08_malformed_correction_short_utt",
+      "category": "malformed_correction",
+      "fired_word": [
+        "R3"
+      ],
+      "fired_verb": [
+        "R3"
+      ],
+      "fired_ctx": [
+        "R3"
+      ],
+      "word_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Try a full sentence: Can I get a hot coffee?",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Try a full sentence: Can I get a hot coffee?",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Try a full sentence: Can I get a hot coffee?",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Malformed correction on 2-word fragment: R3 caps 70->55; R5 exempts <4 words and keeps teaching expansion."
+    },
+    {
+      "id": "F09_out_of_range_and_duplicate_objectives",
+      "category": "objective_bounds",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [
+        "R4"
+      ],
+      "fired_ctx": [
+        "R4_state"
+      ],
+      "word_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Deduplicates [3, 3] and strips IDs outside 1..3."
+    },
+    {
+      "id": "F10_unavailable_freetalk_objective",
+      "category": "objective_bounds",
+      "fired_word": [],
+      "fired_verb": [],
+      "fired_ctx": [
+        "R4_state"
+      ],
+      "word_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Stateless ParsedResponse keeps ID 1 (filtered downstream by FreeTalk's 0-quest controller); G_ctx strips it immediately."
+    },
+    {
+      "id": "F11_previously_completed_objective",
+      "category": "objective_bounds",
+      "fired_word": [],
+      "fired_verb": [],
+      "fired_ctx": [
+        "R4_state"
+      ],
+      "word_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1,
+          2
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1,
+          2
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          2
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Objective 1 already completed earlier: controller set-union is idempotent on progress bar; G_ctx records only new credit [2]."
+    },
+    {
+      "id": "F12_r2_then_r5_hides_correction",
+      "category": "rule_interaction",
+      "fired_word": [
+        "R2",
+        "R5"
+      ],
+      "fired_verb": [
+        "R2",
+        "R5"
+      ],
+      "fired_ctx": [
+        "R2",
+        "R5"
+      ],
+      "word_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 89,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "R2 runs before R5: score 94->89 (Fluent->Good), then R5 hides off-topic correction (rho=0.00); turn still enters review list."
+    },
+    {
+      "id": "F13_hidden_replacement_reappears_in_better_phrasing",
+      "category": "rule_interaction",
+      "fired_word": [
+        "R5"
+      ],
+      "fired_verb": [
+        "R5"
+      ],
+      "fired_ctx": [
+        "R5"
+      ],
+      "word_out": {
+        "score": 62,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 62,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 62,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "better_suppressed": true,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "R5 hides correction (rho=0.29 < 0.35), while identical replacement remains in betterPhrasing under G_word and is suppressed by G_ctx."
+    },
+    {
+      "id": "F14_r3_caps_and_strips_perfect_confirmation",
+      "category": "rule_interaction",
+      "fired_word": [
+        "R3",
+        "R4"
+      ],
+      "fired_verb": [
+        "R3",
+        "R4"
+      ],
+      "fired_ctx": [
+        "R3",
+        "R4"
+      ],
+      "word_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "1-word fragment scored 100 PERFECT with quest 1: R3 caps to 55, demotes PERFECT->GOOD, removes confirmation line; R4 clears quest."
+    },
+    {
+      "id": "F15_r5_fallback_eq2_invented_quote",
+      "category": "rule_interaction",
+      "fired_word": [
+        "R5"
+      ],
+      "fired_verb": [
+        "R5"
+      ],
+      "fired_ctx": [
+        "R5"
+      ],
+      "word_out": {
+        "score": 72,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 72,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 72,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Quoted original absent from utterance -> Eq. (2) fallback gives rho_o=0.00 < 0.35 -> R5 hides invented quotation."
+    },
+    {
+      "id": "F16_r5_anchored_preserves_one_word_phrase_fix",
+      "category": "rule_interaction",
+      "fired_word": [],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 78,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: more bad -> Corrected: worse",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 78,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: more bad -> Corrected: worse",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 78,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: more bad -> Corrected: worse",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Phrase-level Eq. (2) would give 0.00 and hide; anchored Eq. (1) gives 6/8 = 0.75 >= 0.35 and keeps valid grammar fix."
+    },
+    {
+      "id": "F17_curly_apostrophe_contraction_exempt_r3",
+      "category": "linguistic_boundary",
+      "fired_word": [],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Curly apostrophe U+2019 tokenized inside 'I’m' (2 words, contraction) -> exempt from R3."
+    },
+    {
+      "id": "F18_possessive_noun_phrase_vs_finite_verb",
+      "category": "linguistic_boundary",
+      "fired_word": [],
+      "fired_verb": [
+        "R3"
+      ],
+      "fired_ctx": [
+        "R3"
+      ],
+      "word_out": {
+        "score": 88,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Possessive apostrophe exempts 'Tom's bag' from G_word R3 (keeps 88), whereas G_verb detects no finite verb and caps to 55."
+    },
+    {
+      "id": "F19_listed_imperative_exempt_r3_blocked_r4",
+      "category": "linguistic_boundary",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 95,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "'stop' is in R3's 39-verb imperative list (keeps score 95), but R4's 4-word cutoff drops quest 3; G_verb preserves quest 3."
+    },
+    {
+      "id": "F20_e8_unlisted_imperative_recommend_something",
+      "category": "e8_regression",
+      "fired_word": [
+        "R3",
+        "R4"
+      ],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 85,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [
+          2
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 85,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          2
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "E8 regression: 'recommend' missing from 39-verb list -> G_word caps 85->55 and drops quest 2; G_verb keeps 85 and quest 2."
+    },
+    {
+      "id": "F21_e8_two_word_finite_clause_it_hurts",
+      "category": "e8_regression",
+      "fired_word": [
+        "R3",
+        "R4"
+      ],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 90,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 90,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          1
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "E8 regression: 2-word finite clause 'It hurts.' capped to 55 and stripped of credit by G_word; G_verb keeps 90 and quest 1."
+    },
+    {
+      "id": "F22_e8_three_word_wh_contraction_whats_good_here",
+      "category": "e8_regression",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [
+          2
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 96,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          2
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "E8 regression: 3-word wh-question with contraction passes R3 (keeps 96) but loses quest 2 under R4 (<4 words); G_verb keeps quest 2."
+    },
+    {
+      "id": "F23_e8_four_word_verbless_phrase_iced_latte",
+      "category": "e8_regression",
+      "fired_word": [],
+      "fired_verb": [
+        "R3",
+        "R4"
+      ],
+      "fired_ctx": [
+        "R3",
+        "R4"
+      ],
+      "word_out": {
+        "score": 78,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [
+          1
+        ],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "E8 regression: 4-word noun phrase with no finite verb passes G_word R3 & R4 (keeps 78 & quest 1); G_verb caps to 55 and blocks quest 1."
+    },
+    {
+      "id": "F24_e8_multi_error_sentence_below_50_floor",
+      "category": "e8_regression",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [
+        "R4"
+      ],
+      "fired_ctx": [
+        "R4"
+      ],
+      "word_out": {
+        "score": 45,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: Me want -> Corrected: I would like",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 45,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: Me want -> Corrected: I would like",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 45,
+        "has_score": true,
+        "status": "NEEDS_FIX",
+        "correction": "Original: Me want -> Corrected: I would like",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Score-floor removal on >=4-word multi-error sentence (score 45 < 50): both G_word and G_verb withdraw quest 1 via score floor."
+    },
+    {
+      "id": "F25_elliptical_reply_after_direct_question",
+      "category": "context_ellipsis",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [
+        "R3",
+        "R4"
+      ],
+      "fired_ctx": [],
+      "word_out": {
+        "score": 92,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "quests": [],
+        "confirmation": true,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 92,
+        "has_score": true,
+        "status": "PERFECT",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [
+          3
+        ],
+        "confirmation": true,
+        "format": "object"
+      },
+      "note": "Contextually complete elliptical reply to a direct choice question: G_word and G_verb block (<4 words / verbless), G_ctx licenses quest 3."
+    },
+    {
+      "id": "F26_unprompted_elliptical_fragment_without_question",
+      "category": "context_ellipsis",
+      "fired_word": [
+        "R4"
+      ],
+      "fired_verb": [
+        "R3",
+        "R4"
+      ],
+      "fired_ctx": [
+        "R3",
+        "R4"
+      ],
+      "word_out": {
+        "score": 80,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "verb_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "ctx_out": {
+        "score": 55,
+        "has_score": true,
+        "status": "GOOD",
+        "correction": "",
+        "better_suppressed": false,
+        "quests": [],
+        "confirmation": false,
+        "format": "object"
+      },
+      "note": "Same 3-word phrase when avatar did NOT ask a question: G_ctx rejects objective credit."
+    }
+  ]
+}

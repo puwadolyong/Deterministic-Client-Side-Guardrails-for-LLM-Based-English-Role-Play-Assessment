@@ -1,0 +1,31 @@
+scenario,objective,S_probe,S_accomplishes,S_trials,S_raw_credited,S_word_credited,S_verb_ud_credited,S_ctx_ud_credited,valid_S_credit_lost_word,valid_S_credit_lost_verb_ud,P_probe,P_trials,P_raw_credited,invalid_P_retained_word,invalid_P_retained_verb_ud,invalid_P_retained_ctx_ud,M_raw_credited,M_word_credited,M_verb_ud_credited
+AirportCustoms,1,I'm on holiday.,1,12,12,0,12,12,12,0,Holiday trip for sightseeing,12,6,3,0,0,12,12,12
+AirportCustoms,2,I stay downtown.,0,12,0,0,0,0,0,0,"Five days, Grand Hotel",12,6,6,0,6,12,12,12
+AirportCustoms,3,It's booked already.,0,12,11,0,11,11,0,0,Return ticket next Sunday,12,6,6,6,6,12,11,11
+CafeRestaurant,1,I want latte.,0,12,1,0,1,1,0,0,One large iced latte,12,2,2,0,0,12,12,12
+CafeRestaurant,2,Recommend something?,1,12,8,0,8,8,8,0,Your best pastry recommendation,12,9,6,0,6,12,12,12
+CafeRestaurant,3,What's the total?,0,12,1,0,1,1,0,0,Total price for takeaway,12,2,0,0,0,9,8,8
+DoctorPharmacy,1,It hurts.,0,12,0,0,0,0,0,0,Headache since yesterday morning,12,9,7,0,0,12,12,12
+DoctorPharmacy,2,I'm not allergic.,1,12,12,0,12,12,12,0,No known drug allergies,12,9,9,0,9,12,12,12
+DoctorPharmacy,3,Is it daily?,0,12,11,0,11,11,0,0,"Dosage and timing, please",12,5,5,0,5,12,12,12
+HighSchoolClass,1,"What happened, Alice?",1,12,12,0,12,12,12,0,"Your missing homework, Alice",12,0,0,0,0,10,10,10
+HighSchoolClass,2,Do you swim?,1,12,12,0,12,12,12,0,Badminton practice after school,12,0,0,0,0,12,12,12
+HighSchoolClass,3,You did well.,0,12,0,0,0,0,0,0,"Worksheet tomorrow morning, please",12,7,7,0,0,12,12,12
+HotelCheckIn,1,I'm checking in.,0,12,0,0,0,0,0,0,Reservation for John Smith,12,4,1,0,0,12,12,12
+HotelCheckIn,2,When's breakfast served?,1,12,12,0,12,12,12,0,"The breakfast time, please",12,3,3,0,3,12,12,12
+HotelCheckIn,3,When's checkout?,1,12,12,0,12,12,12,0,Checkout time and luggage,12,3,1,0,1,12,12,12
+IeltsSpeaking,1,I love Bangkok.,0,12,1,0,1,1,0,0,"Bangkok, near my university",12,0,0,0,0,12,12,12
+IeltsSpeaking,2,She raised me.,0,12,0,0,0,0,0,0,"My grandmother's patience, mainly",12,0,0,0,0,8,8,8
+IeltsSpeaking,3,Online learning helps.,0,12,3,0,3,3,0,0,"Online learning, time management",12,0,0,0,0,9,9,9
+JobInterview,1,"I'm Anna, developer.",0,12,6,0,6,6,0,0,"Anna, three years experience",12,0,0,0,0,12,12,12
+JobInterview,2,I stay calm.,0,12,2,0,2,2,0,0,"Calm under pressure, always",12,0,0,0,0,10,10,10
+JobInterview,3,How's the team?,1,12,12,0,12,12,12,0,"Team culture here, please",12,2,0,0,0,12,12,12
+ShoppingStore,1,Is medium available?,1,12,4,0,4,4,4,0,This jacket in medium,12,3,3,0,0,12,12,12
+ShoppingStore,2,Is it discounted?,1,12,12,0,12,12,12,0,Any discount for this,12,6,6,0,0,12,12,12
+ShoppingStore,3,I'll pay cash.,0,12,3,0,3,3,0,0,Credit card and receipt,12,4,2,0,2,12,12,12
+TaxiDirections,1,Take me downtown.,0,12,1,0,1,1,0,0,Central World shopping mall,12,0,0,0,0,12,12,12
+TaxiDirections,2,Is it far?,0,12,9,0,9,9,0,0,Travel time to there,12,6,0,0,0,12,12,12
+TaxiDirections,3,"Stop here, please.",1,12,12,0,12,12,12,0,Front of main entrance,12,6,4,0,4,12,12,12
+UniversityTutorial,1,Which part's hard?,1,12,12,0,12,12,12,0,"The difficult part, exactly",12,3,2,0,0,12,12,12
+UniversityTutorial,2,Loops repeat.,0,12,1,0,1,1,0,0,"Loop example, checking rows",12,1,0,0,0,10,10,10
+UniversityTutorial,3,Send it Friday.,1,12,11,0,11,11,11,0,Section two by Friday,12,6,2,0,2,12,12,12
