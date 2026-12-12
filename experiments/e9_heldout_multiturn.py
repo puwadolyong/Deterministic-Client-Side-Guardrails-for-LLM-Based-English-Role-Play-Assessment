@@ -1,26 +1,28 @@
-"""E9: Confirmatory held-out multi-turn and spoken role-play benchmark with frozen R5 (tau = 0.35).
+"""E9: Held-out multi-turn and spoken role-play benchmark with frozen rules (R5 tau = 0.35).
 
 Addresses Reviewer 1 Comments 1, 3, 4 and Reviewer 2 Comments 1, 2, 3, 5:
   - 4 unseen role-play scenarios (12 new objectives, disjoint from the 10 development scenarios):
       BankAccount, LibraryDesk, TrainTicket, TechSupport
   - 12 multi-turn role-play episodes x 4 turns = 48 contextual turns with full task history,
-    explicitly covering: full clausal completions, partial fulfillment on 2-part objectives,
-    contextually complete elliptical replies to direct avatar questions, short 2-3 word finite-verb
-    clauses/imperatives, 4-word verbless noun phrases, bare 1-2 word fragments, repetitions of
-    already-completed objectives, mid-dialogue changes of intent, multi-error whole-clause revisions,
-    and presupposition-mismatched questions.
-  - Pre-registered ground-truth labels per turn (independent of model output):
+    covering full clausal completions, partial fulfillment of 2-part objectives, elliptical replies to
+    direct avatar questions, short 2-3 word finite-verb clauses/imperatives, 4-word verbless noun phrases,
+    bare 1-2 word fragments, repetitions of completed objectives, mid-dialogue changes of intent,
+    multi-error whole-clause revisions, and presupposition-mismatched questions.
+  - Author-defined reference labels per turn, written in this script (build_episodes) and stored with every
+    request record before the request is sent; they were not produced by human language assessors and were
+    not registered externally:
       gt_new_obj (newly completed objectives), gt_cum_obj (cumulative completed objectives),
       gt_has_error (grammatical error present), gt_band (reference score band).
-  - Three execution tracks:
-      1. E9-T (Typed, standard production prompt): 4 models x 48 turns x 2 reps = 384 requests
-      2. E9-P (Typed, held-out whole-utterance revision prompt format): 4 models x 48 turns x 1 rep = 192 requests
-      3. E9-S (Spoken audio with multi-turn task history, 16 kHz WAV): 2 Gemini models x 48 turns x 2 reps = 192 requests
-  - Model-based controls on E9-T:
-      - Re-prompt repair on all rule-violating E9-T payloads
-      - Second-model validator (gemini-3.6-flash and gpt-6.1-terra) on rep-0 E9-T payloads (192 x 2 = 384 judgments)
-  - Evaluates Raw, G_simple, G_word (frozen tau=0.35), G_verb (UD & lex, frozen tau=0.35), G_ctx (frozen tau=0.35),
-    Repair, and Validator on shared quality and latency metrics.
+  - Three tracks, as run on 11 Dec 2026:
+      1. E9-T (typed, standard production prompt): 3 models (gemini-3.6-flash, gemini-3.5-flash-lite,
+         open-weight gemma-4-31b-it) x 48 turns x 2 reps = 288 requests
+      2. E9-P (typed, held-out whole-utterance revision prompt): 3 models x 48 turns x 1 rep = 144 requests
+      3. E9-S (synthesized speech: Windows SAPI voices, 16 kHz mono WAV, with multi-turn task history):
+         2 Gemini models x 48 turns x 2 reps = 192 requests
+  - Model-based controls on E9-T: re-prompt repair of the 46 rule-violating payloads, and a second-model
+    validator (gemini-3.6-flash and gemma-4-31b-it; 284 parsed judgments).
+  - Evaluates Raw, G_simple, G_word (shipped, frozen), G_verb (UD & lexical), G_ctx, Repair, and Validator on
+    shared quality and latency metrics.
 """
 import base64
 import concurrent.futures as cf
@@ -839,7 +841,9 @@ def analyze():
             fn(r)
         timings_us[pname] = round((time.perf_counter() - t0) * 1e6 / max(1, len(sample_e9t)), 1)
 
-    def eval_policy_on_subset(sub, pol_name):
+    def eval_policy_on_subset(sub, pol_name, keep=None):
+        # keep: optional turn filter. Whole episodes are always replayed so dialogue state (completed
+        # objectives) is correct; only turns with keep(r) True are counted.
         # Group into complete 4-turn episodes per (model, rep, episode) for cumulative trajectory accuracy
         tp = fp = fn = exact_turn = 0
         spurious_credit_turns = valid_credit_lost_turns = 0
@@ -852,6 +856,7 @@ def analyze():
 
         cum_exact_turns = 0
         cum_total_turns = 0
+        n_counted = 0
 
         for key_g, ep_turns in ep_groups.items():
             ep_turns.sort(key=lambda x: x["turn"])
@@ -862,6 +867,7 @@ def analyze():
                 if pol_name == "Repair" and r["key"] in rep_map:
                     raw_use = rep_map[r["key"]]["raw_repaired"]
 
+                counted = keep is None or keep(r)
                 if pol_name in ("Raw", "Repair"):
                     rv = G.raw_view(raw_use)
                     q_pred = set(q for q in rv["quests"] if 1 <= q <= 3)
@@ -888,6 +894,10 @@ def analyze():
                 else:
                     raise ValueError(pol_name)
 
+                if not counted:
+                    cum_pred = cum_pred | q_pred
+                    continue
+                n_counted += 1
                 # Formal rubric violations remaining (evaluated against ground-truth text)
                 chk_view = {"score": sc, "correction": corr_str, "quests": sorted(q_pred)}
                 if violations(chk_view, r["text"]):
@@ -926,12 +936,12 @@ def analyze():
                     elif raw_corr and not corr_str:
                         spurious_corr_hidden += 1
 
-        n = max(1, len(sub))
+        n = max(1, n_counted)
         prec = 100.0 * tp / max(1, tp + fp)
         rec_ = 100.0 * tp / max(1, tp + fn)
         f1 = 2 * prec * rec_ / max(1e-9, prec + rec_)
         return {
-            "n": len(sub),
+            "n": n_counted,
             "turn_exact_pct": round(100.0 * exact_turn / n, 1),
             "obj_precision_pct": round(prec, 1),
             "obj_recall_pct": round(rec_, 1),
@@ -963,8 +973,8 @@ def analyze():
 
     by_phenom_e9t = {}
     for ph in sorted({r["phenomenon"] for r in sample_e9t}):
-        sub_p = [r for r in sample_e9t if r["phenomenon"] == ph]
-        by_phenom_e9t[ph] = {p: eval_policy_on_subset(sub_p, p) for p in ["Raw", "G_word", "G_verb_ud", "G_ctx_ud"]}
+        by_phenom_e9t[ph] = {p: eval_policy_on_subset(sample_e9t, p, keep=lambda r, ph=ph: r["phenomenon"] == ph)
+                             for p in ["Raw", "G_word", "G_verb_ud", "G_ctx_ud"]}
 
     # E9-P: Held-out whole-utterance revision prompt variant (R2-C5)
     sample_e9p = [r for r in recs if r["track"] == "E9P"]

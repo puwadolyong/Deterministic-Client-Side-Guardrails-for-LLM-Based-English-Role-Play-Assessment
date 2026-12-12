@@ -1,6 +1,6 @@
 # Deterministic Client-Side Guardrails for LLM-Based English Role-Play Assessment
 
-Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.0-ijies-r1`) for the manuscript:
+Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.1-ijies-r1`; `v2.0.0-ijies-r1` is the first revision release) for the manuscript:
 
 > P. Kamin, A. Nimkoompai, and P. Sirikongtham, "Deterministic Client-Side Guarding of Large Language Model
 > Assessment and Objective Tracking in Role-Play English Speaking Practice" (*International Journal of Intelligent
@@ -39,7 +39,7 @@ Some earlier script and result filenames reflect pre-manuscript numbering:
 | E6 | Real learner speech (`SpeechOcean762`, 100 recordings across 62 speakers) | `speechocean_e5.py`, `revision_audits.py` | `results/e5_calls*.jsonl`, `results/e5_sample.json`, `results/e6_recording_identifiers.json` | `results/e5_summary.json`, `results/revision_audits.json` (Table 13) |
 | E7 | Second provider (`gpt-6.1-terra`, `gpt-6-luna`) on E1 & E2 | `openai_e7.py` | `results/e7_e1_calls_*.jsonl`, `results/e7_e2_calls_*.jsonl` | `results/e7_summary.json` (Table 7) |
 | E8 | 90 boundary probes (short clauses, 4-word phrases, multi-error) across 30 objectives | `e8_short.py`, `revision_audits.py` | `probes_e8.json`, `results/e8_calls_*.jsonl` | `results/e8_summary.json`, `results/e8_by_objective.csv` (Table 8) |
-| E9 | Confirmatory multi-turn & spoken role-plays on 4 unseen scenarios + whole-utterance prompt (`E9-T`, `E9-P`, `E9-S`) | `e9_heldout_multiturn.py` | `probes_e9.json`, `results/e9_calls.jsonl`, `results/e9_repair.jsonl`, `results/e9_validator.jsonl` | `results/e9_summary.json` (Table 9) |
+| E9 | Held-out multi-turn & spoken (synthesized speech) role-plays on 4 unseen scenarios + whole-utterance prompt (`E9-T`, `E9-P`, `E9-S`) | `e9_heldout_multiturn.py` | `probes_e9.json`, `results/e9_calls.jsonl`, `results/e9_repair.jsonl`, `results/e9_validator.jsonl` | `results/e9_summary.json` (Table 9) |
 
 Additional analyses and verification files:
 - `CoachTurnSchema.json` and `coach_prompt_body.txt`: exact schema and system rubric prompt.
@@ -62,7 +62,7 @@ python verify_port.py                  # Original 3,280-payload C# parity check
 python sensitivity.py                  # Threshold sweep (Table 6)
 python openai_e7.py analyze            # E7 second provider (Table 7)
 python e8_short.py analyze             # E8 raw/G_word summary (Table 8 base)
-python e9_heldout_multiturn.py analyze # E9 confirmatory multi-turn & spoken benchmark (Table 9)
+python e9_heldout_multiturn.py analyze # E9 held-out multi-turn & spoken benchmark (Table 9)
 python baseline_repair.py analyze      # E3 re-prompting repair (Table 10 base)
 python validator_e6.py analyze         # E4 Gemini validators (Table 11 base)
 python judge_openai.py analyze         # E4 OpenAI validators (Table 11 base)
@@ -92,7 +92,7 @@ python openai_e7.py run gpt-6.1-terra e1 3
 python openai_e7.py run gpt-6-luna e2 3
 python judge_openai.py run
 python e8_short.py run gemini-3.6-flash 3
-python e9_heldout_multiturn.py run 8          # Confirmatory E9-T, E9-P, E9-S + repair & validator controls
+python e9_heldout_multiturn.py run 8          # Held-out E9-T, E9-P, E9-S + repair & validator controls
 ```
 
 **SpeechOcean762.** E6 reads the test split of SpeechOcean762 (Zhang et al., Interspeech 2021; Apache 2.0), which is not redistributed here. Download it once:
@@ -106,9 +106,9 @@ or set `SPEECHOCEAN_PARQUET` to the file. `results/e6_recording_identifiers.json
 ## Audit labels and codebook
 
 - `AUDIT_CODEBOOK.md`: full classification rules, stratification weights, and blinding protocols.
-- `results/r5_dual_ratings_cache.jsonl` & `results/r5_probability_audit.json`: blind dual-family classifications (`gemini-3.8-flash` and open-weight `gemma-4-26b-a4b-it`, `240` distinct items / `468` occurrences; `76.2%` 4-way agreement, `kappa = 0.630`; `93.3%` 3-way validity agreement, `kappa = 0.787`) and Horvitz–Thompson IPW population estimates.
-- `results/e3_e4_shared_independent_labels.jsonl`: independent formal and beyond-rule defect labels for all `256` payloads in the shared E3/E4 evaluation sample.
-- `audit_labels.json`, `sensitivity_labels.json`, `e4_labels.json`, `short_sentence_labels.json`, `probes_e8.json`, and `probes_e9.json`: stimulus probes and exploratory audit labels.
+- `results/r5_dual_ratings_cache.jsonl` & `results/r5_probability_audit.json`: blinded classifications by two LLM raters (`gemini-3.8-flash` and open-weight `gemma-4-26b-a4b-it`; not human raters, `240` distinct items / `468` occurrences; `76.2%` 4-way agreement, `kappa = 0.630`; `93.3%` 3-way validity agreement, `kappa = 0.787`) and Horvitz–Thompson IPW population estimates.
+- `results/e3_e4_shared_independent_labels.jsonl`: formal and beyond-rule defect labels from a single LLM auditor (`gemini-3.8-flash`; not derived from the guard, not human labels) for all `256` payloads in the shared E3/E4 sample; `python run_part3.py` re-runs this part of `revision_audits.py`.
+- `audit_labels.json`, `sensitivity_labels.json`, `e4_labels.json`, `short_sentence_labels.json`, `probes_e8.json`, and `probes_e9.json`: stimulus probes and exploratory audit labels. The E9 reference labels in `probes_e9.json` were written by the authors and stored with each request before it was sent; they are not language-assessor labels and were not registered externally.
 
 ## Ethics, license, and patent
 

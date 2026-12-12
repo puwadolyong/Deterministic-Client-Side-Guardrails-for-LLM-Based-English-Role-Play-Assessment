@@ -701,8 +701,13 @@ def part3_e3_e4_shared_eval(workers=8):
             if l.strip():
                 r = json.loads(l)
                 uid = r.get("uid") or f"{r['exp']}|{r['src_key']}"
+                if r.get("notes") == "fallback":
+                    continue  # never let a parse failure inherit the guard's own verdict
                 ped_cache[uid] = r
 
+    with open(ped_cache_path, "w", encoding="utf-8") as f:
+        for r in ped_cache.values():
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
     todo = [x for x in shared_256 if x["uid"] not in ped_cache]
     print(f"Shared 256-payload independent audit: {len(todo)} to label", flush=True)
     if todo:
@@ -734,7 +739,7 @@ def part3_e3_e4_shared_eval(workers=8):
                 "systemInstruction": {"parts": [{"text": PEDAGOGICAL_AUDIT_SYS}]},
                 "contents": [{"role": "user", "parts": [{"text": msg}]}],
                 "generationConfig": {
-                    "temperature": 0.0, "maxOutputTokens": 300,
+                    "temperature": 0.0, "maxOutputTokens": 800,
                     "thinkingConfig": {"thinkingBudget": 0},
                     "responseMimeType": "application/json", "responseSchema": ped_schema_gem,
                 },
@@ -743,8 +748,7 @@ def part3_e3_e4_shared_eval(workers=8):
             try:
                 obj = json.loads(G.strip_fence((p_raw or "").strip()))
             except Exception:
-                obj = {"formal_rubric_defect": bool(item["violations"]), "semantic_objective_defect": False,
-                       "unflagged_error_or_bad_edit": False, "notes": "fallback"}
+                return False  # unparsed: leave unlabelled and retry on the next run
             rec = {"uid": item["uid"], "src_key": item["src_key"], "split": item["split"], "cls": item["cls"],
                    "exp": item["exp"], "producer": item["producer"], **obj}
             with lock:
@@ -756,14 +760,15 @@ def part3_e3_e4_shared_eval(workers=8):
         with cf.ThreadPoolExecutor(workers) as ex:
             list(ex.map(label_256, todo))
 
-    # Reconcile independent ground-truth defect label on the 256 payloads:
+    missing = [x["uid"] for x in shared_256 if x["uid"] not in ped_cache]
+    assert not missing, f"{len(missing)} shared payloads still unlabelled; rerun to retry"
+    # Reference labels on the 256 payloads come from the separate LLM auditor (gemini-3.8-flash) alone;
+    # no label is derived from G_word's V1-V6 checks or from its word-count proxies.
     for item in shared_256:
         pl = ped_cache[item["uid"]]
         rv = G.raw_view(item["raw"])
         utt = item["text"]
-        v = set(item["violations"])
-        is_valid_short_clause = ("V4" in v and not G.is_fragment(utt) and len(G.words(utt)) < 4)
-        true_formal = bool(v - ({"V4"} if is_valid_short_clause else set()))
+        true_formal = bool(pl["formal_rubric_defect"])
         prior_done = set(range(1, int(item["objective"]))) if item["exp"] == "e2" and item.get("objective") else set()
         dup_prior = bool(set(rv["quests"]) & prior_done)
         unflagged_b = (item["cls"] == "B" and rv["score"] is not None and rv["score"] >= 90 and not rv["correction"])
@@ -771,7 +776,24 @@ def part3_e3_e4_shared_eval(workers=8):
         item["indep_formal_defect"] = true_formal
         item["indep_beyond_rule_defect"] = beyond_rule_defect
         item["indep_any_defect"] = true_formal or beyond_rule_defect
-        item["is_valid_short_clause_v4"] = is_valid_short_clause
+        item["g_word_acts"] = item["split"] == "guard_flagged"
+        item["g_verb_acts"] = bool(P.finite_verb_guard(item["raw"], utt, mode="ud")[1])
+        item["g_verb_lex_acts"] = bool(P.finite_verb_guard(item["raw"], utt, mode="lex")[1])
+
+    def _policy_stats(key):
+        acts = [x for x in shared_256 if x[key]]
+        formal = [x for x in shared_256 if x["indep_formal_defect"]]
+        clean = [x for x in shared_256 if not x["indep_any_defect"]]
+        return {
+            "acts": len(acts),
+            "formal_detected": sum(x[key] for x in formal),
+            "recall_formal_pct": round(100.0 * sum(x[key] for x in formal) / max(1, len(formal)), 1),
+            "acts_on_clean": sum(x[key] for x in clean),
+            "false_alarm_clean_pct": round(100.0 * sum(x[key] for x in clean) / max(1, len(clean)), 1),
+            "acts_on_beyond_rule": sum(x[key] for x in shared_256 if x["indep_beyond_rule_defect"]),
+        }
+    local_policy_stats = {"G_word": _policy_stats("g_word_acts"), "G_verb_ud": _policy_stats("g_verb_acts"),
+                          "G_verb_lex": _policy_stats("g_verb_lex_acts")}
 
     # Validate every judge flag on the 128 guard-conforming payloads across all 4 judges!
     judge_records = defaultdict(list)
@@ -909,12 +931,18 @@ def part3_e3_e4_shared_eval(workers=8):
             "total": 256,
             "guard_flagged": 128,
             "guard_conforming": 128,
+            "label_source": "single LLM auditor gemini-3.8-flash, temperature 0 (not human raters)",
             "indep_formal_defects": sum(x["indep_formal_defect"] for x in shared_256),
-            "valid_short_clauses_flagged_by_v4": sum(x["is_valid_short_clause_v4"] for x in shared_256),
+            "formal_defects_in_flagged": sum(x["indep_formal_defect"] and x["split"] == "guard_flagged" for x in shared_256),
+            "formal_defects_in_conforming": sum(x["indep_formal_defect"] and x["split"] == "guard_conforming" for x in shared_256),
+            "flagged_without_formal_defect": sum((not x["indep_formal_defect"]) and x["split"] == "guard_flagged" for x in shared_256),
+            "flagged_clean": sum((not x["indep_any_defect"]) and x["split"] == "guard_flagged" for x in shared_256),
+            "indep_beyond_rule_defects": sum(x["indep_beyond_rule_defect"] for x in shared_256),
             "indep_beyond_rule_defects_in_conforming": sum(x["indep_beyond_rule_defect"] and x["split"] == "guard_conforming" for x in shared_256),
             "indep_any_defects": sum(x["indep_any_defect"] for x in shared_256),
             "indep_clean": sum(not x["indep_any_defect"] for x in shared_256),
         },
+        "local_policies_on_shared_256": local_policy_stats,
         "judge_reanalysis_on_shared_256": judge_reanalysis,
         "e3_latency_and_playback": e3_detailed,
     }

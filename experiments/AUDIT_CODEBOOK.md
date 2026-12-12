@@ -8,8 +8,8 @@ This codebook documents the classification rules, stratification weights, and bl
 All turns with `n(u) >= 4` words and a non-empty `correction` string are partitioned into four disjoint evaluation pools:
 - **`Dev_LE1E2`** (`N = 928`): exploratory development payloads from `L`, `E1`, and `E2`.
 - **`Conf_E7`** (`N = 544`): second-provider typed payloads (`gpt-6.1-terra`, `gpt-6-luna`).
-- **`Conf_E9T`** (`N = 102`): confirmatory multi-turn role-play payloads across four unseen scenarios (`BankAccount`, `LibraryDesk`, `TrainTicket`, `TechSupport`) under the standard prompt.
-- **`Conf_E9P`** (`N = 53`): confirmatory multi-turn role-play payloads under the held-out whole-utterance revision prompt format.
+- **`Conf_E9T`** (`N = 102`): held-out multi-turn role-play payloads across four unseen scenarios (`BankAccount`, `LibraryDesk`, `TrainTicket`, `TechSupport`) under the standard prompt.
+- **`Conf_E9P`** (`N = 53`): held-out multi-turn role-play payloads under the held-out whole-utterance revision prompt format.
 
 Within each pool, items are stratified into six mutually exclusive strata (with frozen R5 threshold `tau = 0.35`):
 - **`S1_hidden_lt035`**: `rho < 0.35` (hidden by R5) — **100% census** (`w_h = 1.0`).
@@ -20,7 +20,7 @@ Within each pool, items are stratified into six mutually exclusive strata (with 
 - **`S6_shown_ge060_ge90`**: `rho >= 0.60` and `s >= 90` — **100% census** (`w_h = 1.0`).
 
 ### 1.2 Blinding and Dual-Rater Protocol
-Each distinct `(scenario, utterance, correction, tip)` tuple (`240` unique items covering `468` sampled occurrences) is independently classified at `temperature = 0` by two non-tutor models from distinct model families (`gemini-3.8-flash` and open-weight `gemma-4-26b-a4b-it`), blinded to `rho`, score `s`, producing model, and R5's hide/show decision.
+Each distinct `(scenario, utterance, correction, tip)` tuple (`240` unique items covering `468` sampled occurrences) is classified separately at `temperature = 0` by two LLM raters that are not used as tutors (`gemini-3.8-flash` and the open-weight `gemma-4-26b-a4b-it`; both come from the same provider as the Gemini tutors), blinded to `rho`, score `s`, producing model, and R5's hide/show decision. These are model ratings, not human ratings; no human rater labeled any item.
 
 ### 1.3 Four-Category Pedagogical Taxonomy
 1. **`valid_local_edit`**: Repairs a genuine grammatical, lexical, article, preposition, tense, or word-choice error at the word/phrase level while preserving the learner's communicative intent and presuppositions.
@@ -30,9 +30,9 @@ Each distinct `(scenario, utterance, correction, tip)` tuple (`240` unique items
 
 Three-way validity collapses `valid_local_edit` and `valid_whole_revision` into `valid_correction` vs `unjustified_rewrite` vs `incorrect_local_edit`. Inter-rater agreement across the `240` distinct items: `76.2%` four-way (`kappa = 0.630`) and `93.3%` three-way (`kappa = 0.787`). Population rates and 95% confidence intervals are estimated via Horvitz–Thompson inverse-probability weighting (`2,000` stratified bootstrap replicates).
 
-## 2. Independent Shared 256-Payload Labels for E3 and E4 (Section 6.2)
+## 2. Shared 256-Payload Labels for E3 and E4 (Section 6.2)
 
-Each of the `256` payloads in the shared E4 evaluation sample (`128` flagged by `G_word`, `128` conforming to `G_word`) is labeled independently of `G_word`'s word-count proxies (`results/e3_e4_shared_independent_labels.jsonl`):
-- **`indep_formal_defect`**: True formal rubric violation — score outside `0..100`; score `>= 90` with a correction; verbless 1–2 word fragment scored `> 55`; bare verbless fragment credited with an objective (`s < 50` or lacking any finite/imperative verb); out-of-range objective ID; or an off-topic/premise-replacing correction on a `>= 4`-word utterance. Valid short clauses with a finite or imperative verb (`"Stop here"`, `"Turn left"`, `"Nothing to declare"`) are **not** formal defects (`14` payloads penalized only by `G_word`'s 4-word cutoff; `114` true formal defects).
-- **`indep_beyond_rule_defect`**: Semantic rubric defect invisible to stateless surface checks — crediting a multi-part objective on partial fulfillment (e.g., asking for a receipt without naming the payment method) or re-crediting an objective already completed in an earlier turn (`8` payloads total, `7` inside the `128` guard-conforming payloads).
-- **`indep_clean`**: Free of both formal and beyond-rule defects (`134` payloads; R5-exempt teaching expansions of `< 4`-word fragments such as `"Bank"` -> `"I want to go to the bank."` are explicitly permitted by the rubric and counted as clean).
+Each of the `256` payloads in the shared E4 evaluation sample (`128` flagged by `G_word`, `128` conforming to `G_word`) was labeled by a single LLM auditor (`gemini-3.8-flash`, `temperature = 0`, used neither as tutor nor as judge) with the prompt `PEDAGOGICAL_AUDIT_SYS` in `revision_audits.py`. The reference labels are the auditor's own answers; they are not derived from the guard's checks, and they are not human labels (`results/e3_e4_shared_independent_labels.jsonl`; `run_part3.py` re-runs this part):
+- **`formal_rubric_defect`** (auditor field) -> `indep_formal_defect`: score outside `0..100`; score `>= 90` with a correction; verbless 1–2 word fragment scored `> 55`; bare fragment credited with an objective; invalid objective ID; or a correction that replaces the learner's sentence with an unrelated utterance. Expanding a 1–3 word fragment in the correction (`"Bank"` -> `"I want to go to the bank."`) is permitted teaching. Result: `114` payloads (`113` flagged, `1` conforming); `15` flagged payloads have no formal defect (`10` clean, `5` beyond-rule only).
+- **`indep_beyond_rule_defect`**: no formal defect, but the auditor marked a semantic objective defect or an unflagged error or needless edit, or the payload re-credits an objective completed in an earlier turn. Result: `12` payloads (`7` among the conforming payloads).
+- **`indep_clean`**: neither of the above (`130` payloads).

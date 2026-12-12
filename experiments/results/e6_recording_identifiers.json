@@ -1,5 +1,6 @@
 [
   {
+    "utterance_id": "096120006",
     "parquet_test_idx": 2265,
     "speaker": "9612",
     "age": 20,
@@ -10,6 +11,7 @@
     "text": "BUT WHAT TRICK DO YOU HAVE FOR US NOW?"
   },
   {
+    "utterance_id": "096470013",
     "parquet_test_idx": 2489,
     "speaker": "9647",
     "age": 20,
@@ -20,6 +22,7 @@
     "text": "WOMAN NO, IT'S ALL RIGHT."
   },
   {
+    "utterance_id": "096230007",
     "parquet_test_idx": 2345,
     "speaker": "9623",
     "age": 21,
@@ -30,6 +33,7 @@
     "text": "WHAT WOULD IT BE LIKE THEN?"
   },
   {
+    "utterance_id": "096470015",
     "parquet_test_idx": 2491,
     "speaker": "9647",
     "age": 20,
@@ -40,6 +44,7 @@
     "text": "THE FIRST MAY BE THUS EXPLAINED."
   },
   {
+    "utterance_id": "096230018",
     "parquet_test_idx": 2356,
     "speaker": "9623",
     "age": 21,
@@ -50,6 +55,7 @@
     "text": "WE MUST THINK OF THE GOOD, AND NOT THE EVIL."
   },
   {
+    "utterance_id": "096260011",
     "parquet_test_idx": 2368,
     "speaker": "9626",
     "age": 37,
@@ -60,6 +66,7 @@
     "text": "HE HAD NOTHING BUT THIS PLACE."
   },
   {
+    "utterance_id": "005670303",
     "parquet_test_idx": 435,
     "speaker": "0567",
     "age": 21,
@@ -70,6 +77,7 @@
     "text": "THIS LIFE IS THE BEST LIFE"
   },
   {
+    "utterance_id": "003060025",
     "parquet_test_idx": 342,
     "speaker": "0306",
     "age": 21,
@@ -80,6 +88,7 @@
     "text": "BUT THE STREETS WERE RELATIVELY CALM SATURDAY MORNING"
   },
   {
+    "utterance_id": "096120003",
     "parquet_test_idx": 2262,
     "speaker": "9612",
     "age": 20,
@@ -90,6 +99,7 @@
     "text": "THERE WAS REALLY NO WINNING WITH HER, WAS THERE?"
   },
   {
+    "utterance_id": "096080006",
     "parquet_test_idx": 2222,
     "speaker": "9608",
     "age": 30,
@@ -100,6 +110,7 @@
     "text": "THEY WERE ALREADY IN, AND SEEMED LIKE THEY SAW NOTHING."
   },
   {
+    "utterance_id": "096290016",
     "parquet_test_idx": 2393,
     "speaker": "9629",
     "age": 25,
@@ -110,6 +121,7 @@
     "text": "I MADE IT TO HER HOUSE!"
   },
   {
+    "utterance_id": "096400004",
     "parquet_test_idx": 2462,
     "speaker": "9640",
     "age": 29,
@@ -120,6 +132,7 @@
     "text": "AND AFTER HE LEFT, I FEEL EMPTY."
   },
   {
+    "utterance_id": "096260019",
     "parquet_test_idx": 2376,
     "speaker": "9626",
     "age": 37,
@@ -130,6 +143,7 @@
     "text": "IT WAS TOO DARK TO SEE WHO IT WAS."
   },
   {
+    "utterance_id": "096170010",
     "parquet_test_idx": 2288,
     "speaker": "9617",
     "age": 35,
@@ -140,6 +154,7 @@
     "text": "THERE WAS NO OTHER WAY AROUND IT!"
   },
   {
+    "utterance_id": "096350007",
     "parquet_test_idx": 2441,
     "speaker": "9635",
     "age": 24,
@@ -150,6 +165,7 @@
     "text": "SHE WANTED TO KNOW MORE ABOUT HIM."
   },
   {
+    "utterance_id": "096350026",
     "parquet_test_idx": 2458,
     "speaker": "9635",
     "age": 24,
@@ -160,6 +176,7 @@
     "text": "I LOOKED OVER TO THE SIDE."
   },
   {
+    "utterance_id": "069020024",
     "parquet_test_idx": 1942,
     "speaker": "6902",
     "age": 12,
@@ -170,6 +187,7 @@
     "text": "WHAT DID I KNOW OF LIFE THEN"
   },
   {
+    "utterance_id": "014220115",
     "parquet_test_idx": 954,
     "speaker": "1422",
     "age": 7,
@@ -180,6 +198,7 @@
     "text": "THEN ALISA WALKED TO GARDEN"
   },
   {
+    "utterance_id": "069020168",
     "parquet_test_idx": 1958,
     "speaker": "6902",
     "age": 12,
@@ -190,6 +209,7 @@
     "text": "THE CHILDREN STOOD BACK"
   },
   {
+    "utterance_id": "014650145",
     "parquet_test_idx": 978,
     "speaker": "1465",
     "age": 8,
@@ -200,6 +220,7 @@
     "text": "ALISA LIKE A STUDENT CLASS AT SCHOOL"
   },
   {
+    "utterance_id": "001330155",
     "parquet_test_idx": 297,
     "speaker": "0133",
     "age": 7,
@@ -210,6 +231,7 @@
     "text": "YOU ARE PRINTERS"
   },
   {
+    "utterance_id": "050170099",
     "parquet_test_idx": 1725,
     "speaker": "5017",
     "age": 10,
@@ -220,6 +242,7 @@
     "text": "MY SONG MY SONG AND ALL THAT"
   },
   {
+    "utterance_id": "014220081",
     "parquet_test_idx": 951,
     "speaker": "1422",
     "age": 7,
@@ -230,6 +253,7 @@
     "text": "LET'S DRAW LUCY'S NOSE"
   },
   {
+    "utterance_id": "014040027",
     "parquet_test_idx": 882,
     "speaker": "1404",
     "age": 7,
@@ -240,6 +264,7 @@
     "text": "SHE LOVES CANADA"
   },
   {
+    "utterance_id": "010760111",
     "parquet_test_idx": 674,
     "speaker": "1076",
     "age": 7,
@@ -250,6 +275,7 @@
     "text": "BETTY CAN SEE THE MUSIC ROOM"
   },
   {
+    "utterance_id": "014220021",
     "parquet_test_idx": 942,
     "speaker": "1422",
     "age": 7,
@@ -260,6 +286,7 @@
     "text": "DORA CAN SEE THE GOOSE"
   },
   {
+    "utterance_id": "014220140",
     "parquet_test_idx": 955,
     "speaker": "1422",
     "age": 7,
@@ -270,6 +297,7 @@
     "text": "TIM IS NOT A REAL STUDENT"
   },
   {
+    "utterance_id": "014040090",
     "parquet_test_idx": 889,
     "speaker": "1404",
     "age": 7,
@@ -280,6 +308,7 @@
     "text": "HERE IS MARY'S SHOES"
   },
   {
+    "utterance_id": "020140032",
     "parquet_test_idx": 1103,
     "speaker": "2014",
     "age": 9,
@@ -290,6 +319,7 @@
     "text": "TWO NINE ZERO NINE TWO"
   },
   {
+    "utterance_id": "069020065",
     "parquet_test_idx": 1947,
     "speaker": "6902",
     "age": 12,
@@ -300,6 +330,7 @@
     "text": "SO I WENT AWAY AND SAID NOTHING"
   },
   {
+    "utterance_id": "001120013",
     "parquet_test_idx": 181,
     "speaker": "0112",
     "age": 6,
@@ -310,6 +341,7 @@
     "text": "LAYLA CAN DRAW THE DONKEY"
   },
   {
+    "utterance_id": "014040096",
     "parquet_test_idx": 890,
     "speaker": "1404",
     "age": 7,
@@ -320,6 +352,7 @@
     "text": "LOOK AT MIKE'S SUNGLASSES"
   },
   {
+    "utterance_id": "015010156",
     "parquet_test_idx": 1016,
     "speaker": "1501",
     "age": 7,
@@ -330,6 +363,7 @@
     "text": "AM I NOT HERE"
   },
   {
+    "utterance_id": "096330019",
     "parquet_test_idx": 2435,
     "speaker": "9633",
     "age": 21,
@@ -340,6 +374,7 @@
     "text": "AS IF TO BE BUT A MAN WERE NOTHING."
   },
   {
+    "utterance_id": "096220010",
     "parquet_test_idx": 2329,
     "speaker": "9622",
     "age": 20,
@@ -350,6 +385,7 @@
     "text": "BUT IT CAN DO SO MUCH MORE THAN THAT."
   },
   {
+    "utterance_id": "005630044",
     "parquet_test_idx": 401,
     "speaker": "0563",
     "age": 22,
@@ -360,6 +396,7 @@
     "text": "HOWEVER HE IS NOT LEGALLY RESPONSIBLE"
   },
   {
+    "utterance_id": "009810112",
     "parquet_test_idx": 504,
     "speaker": "0981",
     "age": 25,
@@ -370,6 +407,7 @@
     "text": "IT MAKES YOU WANT TO EAT THE CAKE"
   },
   {
+    "utterance_id": "011810067",
     "parquet_test_idx": 761,
     "speaker": "1181",
     "age": 23,
@@ -380,6 +418,7 @@
     "text": "IF I DO THAT I KNOW WILL MAKE THE TRICK"
   },
   {
+    "utterance_id": "011350190",
     "parquet_test_idx": 728,
     "speaker": "1135",
     "age": 25,
@@ -390,6 +429,7 @@
     "text": "WHAT DO YOU THINK OF BUD LIGHT'S NEW DESIGN"
   },
   {
+    "utterance_id": "005630017",
     "parquet_test_idx": 400,
     "speaker": "0563",
     "age": 22,
@@ -400,6 +440,7 @@
     "text": "HE WAS THOUGHT OF THAT HIGHLY"
   },
   {
+    "utterance_id": "011350345",
     "parquet_test_idx": 738,
     "speaker": "1135",
     "age": 25,
@@ -410,6 +451,7 @@
     "text": "BEST TO SAY NOTHING UNTIL THE ENTIRE AFFAIR WAS OVER"
   },
   {
+    "utterance_id": "011810377",
     "parquet_test_idx": 779,
     "speaker": "1181",
     "age": 23,
@@ -420,6 +462,7 @@
     "text": "IT'S A MUCH WORSE THAN HE HAD EXPECTED"
   },
   {
+    "utterance_id": "096220014",
     "parquet_test_idx": 2333,
     "speaker": "9622",
     "age": 20,
@@ -430,6 +473,7 @@
     "text": "NO, NO. HE WAS TOO GOOD A WORKMAN FOR THAT."
   },
   {
+    "utterance_id": "011090292",
     "parquet_test_idx": 712,
     "speaker": "1109",
     "age": 30,
@@ -440,6 +484,7 @@
     "text": "WE HAVE TO BE PATIENT AS MUCH AS IT SUCKS"
   },
   {
+    "utterance_id": "011090235",
     "parquet_test_idx": 708,
     "speaker": "1109",
     "age": 30,
@@ -450,6 +495,7 @@
     "text": "SEEING A LOT OF BACK AND GOOD"
   },
   {
+    "utterance_id": "003060291",
     "parquet_test_idx": 356,
     "speaker": "0306",
     "age": 21,
@@ -460,6 +506,7 @@
     "text": "I THINK IT'S STILL A MATTER OF TASTE THROUGH"
   },
   {
+    "utterance_id": "011350290",
     "parquet_test_idx": 735,
     "speaker": "1135",
     "age": 25,
@@ -470,6 +517,7 @@
     "text": "FALL IN LOVE WITH YOUR OWNER COMPANY"
   },
   {
+    "utterance_id": "007360281",
     "parquet_test_idx": 455,
     "speaker": "0736",
     "age": 21,
@@ -480,6 +528,7 @@
     "text": "SEE YOU IN THE SKIN"
   },
   {
+    "utterance_id": "011860317",
     "parquet_test_idx": 790,
     "speaker": "1186",
     "age": 23,
@@ -490,6 +539,7 @@
     "text": "IT EASY PREVAIL SYSTEM"
   },
   {
+    "utterance_id": "030140017",
     "parquet_test_idx": 1562,
     "speaker": "3014",
     "age": 9,
@@ -500,6 +550,7 @@
     "text": "I HAVE TOO MUCH ALREADY"
   },
   {
+    "utterance_id": "030600054",
     "parquet_test_idx": 1608,
     "speaker": "3060",
     "age": 9,
@@ -510,6 +561,7 @@
     "text": "IT WILL TAKE US ELL OUR TAME"
   },
   {
+    "utterance_id": "000940093",
     "parquet_test_idx": 132,
     "speaker": "0094",
     "age": 6,
@@ -520,6 +572,7 @@
     "text": "HERE IS YOUR NEW PANTS"
   },
   {
+    "utterance_id": "010460030",
     "parquet_test_idx": 582,
     "speaker": "1046",
     "age": 7,
@@ -530,6 +583,7 @@
     "text": "TWO ZERO SIX FOUR"
   },
   {
+    "utterance_id": "010760038",
     "parquet_test_idx": 664,
     "speaker": "1076",
     "age": 7,
@@ -540,6 +594,7 @@
     "text": "NINE NINE EIGHT THREE"
   },
   {
+    "utterance_id": "069020044",
     "parquet_test_idx": 1944,
     "speaker": "6902",
     "age": 12,
@@ -550,6 +605,7 @@
     "text": "SAY SHALL IT BE HERE OR WHERE THEY ARE STANDING"
   },
   {
+    "utterance_id": "001220037",
     "parquet_test_idx": 265,
     "speaker": "0122",
     "age": 6,
@@ -560,6 +616,7 @@
     "text": "FOUR FOUR ZERO"
   },
   {
+    "utterance_id": "014040155",
     "parquet_test_idx": 899,
     "speaker": "1404",
     "age": 7,
@@ -570,6 +627,7 @@
     "text": "O MY BROTHER'S CHILD"
   },
   {
+    "utterance_id": "010610067",
     "parquet_test_idx": 626,
     "speaker": "1061",
     "age": 7,
@@ -580,6 +638,7 @@
     "text": "PETER SMELLS FRESH TURKEY"
   },
   {
+    "utterance_id": "001110056",
     "parquet_test_idx": 165,
     "speaker": "0111",
     "age": 6,
@@ -590,6 +649,7 @@
     "text": "DRESSES JIM SCIENTIST"
   },
   {
+    "utterance_id": "010610129",
     "parquet_test_idx": 636,
     "speaker": "1061",
     "age": 7,
@@ -600,6 +660,7 @@
     "text": "DAVID THIS IS GARLIC"
   },
   {
+    "utterance_id": "030750078",
     "parquet_test_idx": 1629,
     "speaker": "3075",
     "age": 9,
@@ -610,6 +671,7 @@
     "text": "WELL THE PLACE LOOKS LIKE IT"
   },
   {
+    "utterance_id": "020270030",
     "parquet_test_idx": 1143,
     "speaker": "2027",
     "age": 8,
@@ -620,6 +682,7 @@
     "text": "SIX NINE ONE THREE"
   },
   {
+    "utterance_id": "015020045",
     "parquet_test_idx": 1027,
     "speaker": "1502",
     "age": 7,
@@ -630,6 +693,7 @@
     "text": "ONE ONE FIVE FOUR"
   },
   {
+    "utterance_id": "001120105",
     "parquet_test_idx": 191,
     "speaker": "0112",
     "age": 6,
@@ -640,6 +704,7 @@
     "text": "LISA LIKES YOUR BLUE CLOTH"
   },
   {
+    "utterance_id": "000960071",
     "parquet_test_idx": 152,
     "speaker": "0096",
     "age": 6,
@@ -650,6 +715,7 @@
     "text": "ANDY LIKES HANDBALL"
   },
   {
+    "utterance_id": "010610025",
     "parquet_test_idx": 623,
     "speaker": "1061",
     "age": 7,
@@ -660,6 +726,7 @@
     "text": "LILLY LOVES CHINA"
   },
   {
+    "utterance_id": "024410049",
     "parquet_test_idx": 1320,
     "speaker": "2441",
     "age": 19,
@@ -670,6 +737,7 @@
     "text": "I APOLOGIZE TO THE COURT"
   },
   {
+    "utterance_id": "020160295",
     "parquet_test_idx": 1133,
     "speaker": "2016",
     "age": 19,
@@ -680,6 +748,7 @@
     "text": "SO GOOD TO BE BACK AT THE SCHOOL"
   },
   {
+    "utterance_id": "020160093",
     "parquet_test_idx": 1122,
     "speaker": "2016",
     "age": 19,
@@ -690,6 +759,7 @@
     "text": "HE IS CONCERNED ABOUT PEACE AND FREEDOM"
   },
   {
+    "utterance_id": "024410160",
     "parquet_test_idx": 1327,
     "speaker": "2441",
     "age": 19,
@@ -700,6 +770,7 @@
     "text": "FINISHED RISE OF THE LAST NIGHT"
   },
   {
+    "utterance_id": "024510351",
     "parquet_test_idx": 1377,
     "speaker": "2451",
     "age": 23,
@@ -710,6 +781,7 @@
     "text": "THE PROFESSOR TURNED DOWN THE SHEETS"
   },
   {
+    "utterance_id": "011090335",
     "parquet_test_idx": 718,
     "speaker": "1109",
     "age": 30,
@@ -720,6 +792,7 @@
     "text": "HE HAD NO CLEAR IDEA AT ALL"
   },
   {
+    "utterance_id": "001570100",
     "parquet_test_idx": 325,
     "speaker": "0157",
     "age": 21,
@@ -730,6 +803,7 @@
     "text": "YOU HAVE TO BE VERY LOOSE"
   },
   {
+    "utterance_id": "010300128",
     "parquet_test_idx": 524,
     "speaker": "1030",
     "age": 27,
@@ -740,6 +814,7 @@
     "text": "LIKE IS A STRONG WORD"
   },
   {
+    "utterance_id": "012280343",
     "parquet_test_idx": 815,
     "speaker": "1228",
     "age": 26,
@@ -750,6 +825,7 @@
     "text": "YOU CAN DEPEND ON ME"
   },
   {
+    "utterance_id": "010300325",
     "parquet_test_idx": 538,
     "speaker": "1030",
     "age": 27,
@@ -760,6 +836,7 @@
     "text": "THE TWENTY THOUSAND POUNDS WERE NOTHING"
   },
   {
+    "utterance_id": "011090246",
     "parquet_test_idx": 709,
     "speaker": "1109",
     "age": 30,
@@ -770,6 +847,7 @@
     "text": "YES THANK YOU FOR REMINDING ME"
   },
   {
+    "utterance_id": "023550003",
     "parquet_test_idx": 1281,
     "speaker": "2355",
     "age": 20,
@@ -780,6 +858,7 @@
     "text": "SPEAKER AFTER SPEAKER CALLED FOR AN END TO MILITARY RULE"
   },
   {
+    "utterance_id": "028920131",
     "parquet_test_idx": 1447,
     "speaker": "2892",
     "age": 24,
@@ -790,6 +869,7 @@
     "text": "AND WE NEED TO KEEP FIGHTING FOR IT"
   },
   {
+    "utterance_id": "008110286",
     "parquet_test_idx": 495,
     "speaker": "0811",
     "age": 20,
@@ -800,6 +880,7 @@
     "text": "EVERYTHING IS STARTING TO FALL INTO PLACE PERFECTLY"
   },
   {
+    "utterance_id": "023550167",
     "parquet_test_idx": 1287,
     "speaker": "2355",
     "age": 20,
@@ -810,6 +891,7 @@
     "text": "THEY HAD A BIG TIME"
   },
   {
+    "utterance_id": "021160027",
     "parquet_test_idx": 1221,
     "speaker": "2116",
     "age": 20,
@@ -820,6 +902,7 @@
     "text": "THAT'S WHAT WE THINK THEY WERE LOOKING FOR"
   },
   {
+    "utterance_id": "029170181",
     "parquet_test_idx": 1489,
     "speaker": "2917",
     "age": 19,
@@ -830,6 +913,7 @@
     "text": "GREAT PICTURE OF THE FIELD"
   },
   {
+    "utterance_id": "015010151",
     "parquet_test_idx": 1015,
     "speaker": "1501",
     "age": 7,
@@ -840,6 +924,7 @@
     "text": "WHAT DO YOU SAY TO THAT"
   },
   {
+    "utterance_id": "001130155",
     "parquet_test_idx": 217,
     "speaker": "0113",
     "age": 6,
@@ -850,6 +935,7 @@
     "text": "AND I'M A CAT"
   },
   {
+    "utterance_id": "010500073",
     "parquet_test_idx": 605,
     "speaker": "1050",
     "age": 8,
@@ -860,6 +946,7 @@
     "text": "LYNDA HAS A BIG FOOT"
   },
   {
+    "utterance_id": "015030001",
     "parquet_test_idx": 1040,
     "speaker": "1503",
     "age": 7,
@@ -870,6 +957,7 @@
     "text": "DOOR WILL PAINT MY HOUSE ORANGE"
   },
   {
+    "utterance_id": "060670144",
     "parquet_test_idx": 1918,
     "speaker": "6067",
     "age": 12,
@@ -880,6 +968,7 @@
     "text": "AND THESE MEN WOULD LET HER GO AGAIN"
   },
   {
+    "utterance_id": "015030125",
     "parquet_test_idx": 1056,
     "speaker": "1503",
     "age": 7,
@@ -890,6 +979,7 @@
     "text": "JACK LOVES CHART"
   },
   {
+    "utterance_id": "020140055",
     "parquet_test_idx": 1108,
     "speaker": "2014",
     "age": 9,
@@ -900,6 +990,7 @@
     "text": "MOON HAS A BIG GLOVES"
   },
   {
+    "utterance_id": "036310041",
     "parquet_test_idx": 1684,
     "speaker": "3631",
     "age": 9,
@@ -910,6 +1001,7 @@
     "text": "TRY AND DO GOOD WHERE YOU ARE"
   },
   {
+    "utterance_id": "030750034",
     "parquet_test_idx": 1622,
     "speaker": "3075",
     "age": 9,
@@ -920,6 +1012,7 @@
     "text": "IT WAS EASY WHAT HE HAD TO DO"
   },
   {
+    "utterance_id": "034120052",
     "parquet_test_idx": 1666,
     "speaker": "3412",
     "age": 9,
@@ -930,6 +1023,7 @@
     "text": "I WAIT AND WAIT AND WAIT"
   },
   {
+    "utterance_id": "001490131",
     "parquet_test_idx": 314,
     "speaker": "0149",
     "age": 7,
@@ -940,6 +1034,7 @@
     "text": "I ASKED MY MOON"
   },
   {
+    "utterance_id": "034120067",
     "parquet_test_idx": 1667,
     "speaker": "3412",
     "age": 9,
@@ -950,6 +1045,7 @@
     "text": "WOULD IT NOT BE SWEET"
   },
   {
+    "utterance_id": "036310062",
     "parquet_test_idx": 1686,
     "speaker": "3631",
     "age": 9,
@@ -960,6 +1056,7 @@
     "text": "YOU TAKE AND GO AND LOOK AT IT NOW"
   },
   {
+    "utterance_id": "081530139",
     "parquet_test_idx": 2015,
     "speaker": "8153",
     "age": 14,
@@ -970,6 +1067,7 @@
     "text": "I SHALL BE READY TO ACT"
   },
   {
+    "utterance_id": "000030012",
     "parquet_test_idx": 0,
     "speaker": "0003",
     "age": 6,
@@ -980,6 +1078,7 @@
     "text": "MARK IS GOING TO SEE ELEPHANT"
   },
   {
+    "utterance_id": "060670075",
     "parquet_test_idx": 1913,
     "speaker": "6067",
     "age": 12,
@@ -990,6 +1089,7 @@
     "text": "AND HOW ABOUT YOUR DAD LAST NIGHT"
   },
   {
+    "utterance_id": "052200162",
     "parquet_test_idx": 1818,
     "speaker": "5220",
     "age": 11,
