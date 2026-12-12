@@ -44,7 +44,7 @@ Some earlier script and result filenames reflect pre-manuscript numbering:
 Additional analyses and verification files:
 - `CoachTurnSchema.json` and `coach_prompt_body.txt`: exact schema and system rubric prompt.
 - `regression_suite.py`: 26 deterministic unit/edge-case fixtures (`results/regression_fixtures.json`), 4,386-case C#/Python parity verification (`results/port_cs_4386.csv`), and 8,572-payload empirical branch scan (`results/regression_summary.json`).
-- `revision_audits.py` and `AUDIT_CODEBOOK.md`: per-objective E8 breakdown (`results/e8_by_objective.csv`), dual-rater stratified probability audit of frozen R5 across the full score and retention range (`results/r5_probability_audit.json`, `results/r5_dual_ratings_cache.jsonl`), independent shared 256-payload E3/E4 labels (`results/e3_e4_shared_independent_labels.jsonl`), and 3-stage speech error decomposition + 62-speaker clustered bootstrap CIs (`results/revision_audits.json`).
+- `revision_audits.py` and `AUDIT_CODEBOOK.md`: per-objective E8 breakdown (`results/e8_by_objective.csv`), stratified probability audit of frozen R5 by two LLM raters across the full score and retention range (`results/r5_probability_audit.json`, `results/r5_dual_ratings_cache.jsonl`), shared 256-payload E3/E4 labels from a single LLM auditor, not human labels (`results/e3_e4_shared_independent_labels.jsonl`), and 3-stage speech error decomposition + 62-speaker clustered bootstrap CIs (`results/revision_audits.json`).
 - `sensitivity.py` (Table 6, `results/sensitivity.json`), `ci_extra.py` (`results/ci_extra.json`), `review_extra.py` (`results/review_extra.json`), `figures.py`, and `fig_architecture.py` (Figs. 1–3).
 
 ## Reproducing all tables, figures, and regression checks (offline, no API calls)
