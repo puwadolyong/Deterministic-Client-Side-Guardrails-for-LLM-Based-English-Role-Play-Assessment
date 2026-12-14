@@ -1,0 +1,35 @@
+{
+  "tail_fence_unparsed": {
+    "E9T|gemma-4-31b-it": {
+      "n": 96,
+      "unparsed_tail_fence": 5,
+      "unparsed_with_gt_credit": 1
+    },
+    "E9P|gemma-4-31b-it": {
+      "n": 48,
+      "unparsed_tail_fence": 3,
+      "unparsed_with_gt_credit": 1
+    }
+  },
+  "g_ctx_ud_e9t_lost_credit": {
+    "total": 24,
+    "causes": {
+      "already_credited_earlier": 10,
+      "score_floor": 14
+    },
+    "by_model_cause_score": {
+      "gemini-3.6-flash|already_credited_earlier|98": 3,
+      "gemini-3.5-flash-lite|already_credited_earlier|100": 2,
+      "gemini-3.5-flash-lite|already_credited_earlier|98": 1,
+      "gemini-3.5-flash-lite|score_floor|45": 3,
+      "gemma-4-31b-it|score_floor|45": 11,
+      "gemma-4-31b-it|already_credited_earlier|100": 2,
+      "gemma-4-31b-it|already_credited_earlier|55": 1,
+      "gemma-4-31b-it|already_credited_earlier|98": 1
+    }
+  },
+  "e9t_repair": {
+    "flagged_turns": 47,
+    "usable_repairs": 46
+  }
+}
