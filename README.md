@@ -1,6 +1,6 @@
 # Deterministic Client-Side Guardrails for LLM-Based English Role-Play Assessment
 
-Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.1-ijies-r1`; `v2.0.0-ijies-r1` is the first revision release) for the manuscript:
+Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.4-ijies-r1`, which the manuscript cites; `v2.0.0-ijies-r1` is the first revision release) for the manuscript:
 
 > P. Kamin, A. Nimkoompai, and P. Sirikongtham, "Deterministic Client-Side Guarding of Large Language Model
 > Assessment and Objective Tracking in Role-Play English Speaking Practice" (*International Journal of Intelligent
