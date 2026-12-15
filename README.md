@@ -111,6 +111,6 @@ or set `SPEECHOCEAN_PARQUET` to the file. `results/e6_recording_identifiers.json
 - `results/e3_e4_shared_independent_labels.jsonl`: formal and beyond-rule defect labels from a single LLM auditor (`gemini-3.8-flash`; not derived from the guard, not human labels) for all `256` payloads in the shared E3/E4 sample; `python run_part3.py` re-runs this part of `revision_audits.py`.
 - `audit_labels.json`, `sensitivity_labels.json`, `e4_labels.json`, `short_sentence_labels.json`, `probes_e8.json`, and `probes_e9.json`: stimulus probes and exploratory audit labels. The E9 reference labels in `probes_e9.json` were written by the authors and stored with each request before it was sent; they are not language-assessor labels and were not registered externally.
 
-## Ethics, license, and patent
+## Ethics and license
 
-No human participants took part in this study: the role-play utterances were scripted by the authors, synthesized speech was produced with built-in Windows voices, and learner recordings come from the public SpeechOcean762 corpus (Apache 2.0 license). Code and data in this repository are released under the MIT License (`LICENSE`). The deterministic client-side guard is the subject of a Thai petty patent application by the Thai-Nichi Institute of Technology.
+No human participants took part in this study: the role-play utterances were scripted by the authors, synthesized speech was produced with built-in Windows voices, and learner recordings come from the public SpeechOcean762 corpus (Apache 2.0 license). Code and data in this repository are released under the MIT License (`LICENSE`).
