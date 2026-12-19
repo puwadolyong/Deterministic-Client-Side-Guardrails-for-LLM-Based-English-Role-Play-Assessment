@@ -1178,6 +1178,7 @@
           "unjustified_hidden_pct": 2.26,
           "valid_hidden_pct": 0.22,
           "valid_shown_pct": 92.2,
+          "valid_hidden_among_valid_pct": 0.23,
           "incorrect_retained_pct": 1.04,
           "valid_whole_revision_shown_est": 251.5,
           "valid_whole_revision_hidden_est": 2.0
@@ -1198,6 +1199,10 @@
           "incorrect_retained_pct": [
             0.0,
             3.12
+          ],
+          "valid_hidden_among_valid_pct": [
+            0.0,
+            0.58
           ]
         },
         "by_stratum": {
@@ -1248,6 +1253,7 @@
           "unjustified_hidden_pct": 0.0,
           "valid_hidden_pct": 0.0,
           "valid_shown_pct": 98.8,
+          "valid_hidden_among_valid_pct": 0.0,
           "incorrect_retained_pct": 0.0,
           "valid_whole_revision_shown_est": 177.0,
           "valid_whole_revision_hidden_est": 0
@@ -1266,6 +1272,10 @@
             0.0
           ],
           "incorrect_retained_pct": [
+            0.0,
+            0.0
+          ],
+          "valid_hidden_among_valid_pct": [
             0.0,
             0.0
           ]
@@ -1314,6 +1324,7 @@
           "unjustified_hidden_pct": 0.0,
           "valid_hidden_pct": 0.0,
           "valid_shown_pct": 78.43,
+          "valid_hidden_among_valid_pct": 0.0,
           "incorrect_retained_pct": 2.94,
           "valid_whole_revision_shown_est": 37.0,
           "valid_whole_revision_hidden_est": 0
@@ -1334,6 +1345,10 @@
           "incorrect_retained_pct": [
             1.96,
             4.9
+          ],
+          "valid_hidden_among_valid_pct": [
+            0.0,
+            0.0
           ]
         },
         "by_stratum": {
@@ -1380,6 +1395,7 @@
           "unjustified_hidden_pct": 0.0,
           "valid_hidden_pct": 0.0,
           "valid_shown_pct": 73.58,
+          "valid_hidden_among_valid_pct": 0.0,
           "incorrect_retained_pct": 1.89,
           "valid_whole_revision_shown_est": 18.0,
           "valid_whole_revision_hidden_est": 0
@@ -1400,6 +1416,10 @@
           "incorrect_retained_pct": [
             0.0,
             5.66
+          ],
+          "valid_hidden_among_valid_pct": [
+            0.0,
+            0.0
           ]
         },
         "by_stratum": {

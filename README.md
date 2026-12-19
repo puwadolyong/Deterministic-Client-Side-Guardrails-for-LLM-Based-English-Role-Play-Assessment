@@ -1,6 +1,6 @@
 # Deterministic Client-Side Guardrails for LLM-Based English Role-Play Assessment
 
-Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.4-ijies-r1`, which the manuscript cites; `v2.0.0-ijies-r1` is the first revision release) for the manuscript:
+Code, schemas, prompts, recorded payloads, and audit labels (release `v2.0.5-ijies-r2`, which the manuscript cites; `v2.0.0-ijies-r1` is the first revision release and `v2.0.4-ijies-r1` the second) for the manuscript:
 
 > P. Kamin, A. Nimkoompai, and P. Sirikongtham, "Deterministic Client-Side Guarding of Large Language Model
 > Assessment and Objective Tracking in Role-Play English Speaking Practice" (*International Journal of Intelligent
@@ -35,8 +35,8 @@ Some earlier script and result filenames reflect pre-manuscript numbering:
 | E2 | 90 objective-specific probes across all 30 objectives | `runs.py e2`, `analyze.py` | `results/e2_calls*.jsonl`, `results/e2_paths.json` | `results/summary.json` (Table 3, Fig. 3) |
 | E3 | Repair by re-prompting (per-request & tail latency, playback conflict) | `baseline_repair.py`, `revision_audits.py` | `results/e3_repair.jsonl` | `results/e3_summary.json`, `results/revision_audits.json` (Table 10) |
 | E4 | Second-model validators (4 judges) on shared 256-payload sample | `validator_e6.py`, `judge_openai.py`, `revision_audits.py` | `results/e6_judge.jsonl`, `results/e6_judge_openai.jsonl` | `results/e6_summary*.json`, `results/e3_e4_shared_independent_labels.jsonl` (Table 11) |
-| E5 | Synthesized speech (256 utterances × 3, macro/micro WER, 3-stage audit) | `synth_sapi.ps1`, `speech_e4.py`, `revision_audits.py` | `results/e4_calls*.jsonl` | `results/e4_summary.json`, `results/revision_audits.json` (Table 12) |
-| E6 | Real learner speech (`SpeechOcean762`, 100 recordings across 62 speakers) | `speechocean_e5.py`, `revision_audits.py` | `results/e5_calls*.jsonl`, `results/e5_sample.json`, `results/e6_recording_identifiers.json` | `results/e5_summary.json`, `results/revision_audits.json` (Table 13) |
+| E5 | Synthesized speech (256 utterances × 3, macro/micro WER, 3-stage audit) | `synth_sapi.ps1`, `speech_e4.py`, `revision_audits.py` | `results/e4_calls*.jsonl` | `results/e4_summary.json`, `results/revision_audits.json` (Table 13) |
+| E6 | Real learner speech (`SpeechOcean762`, 100 recordings across 62 speakers) | `speechocean_e5.py`, `revision_audits.py` | `results/e5_calls*.jsonl`, `results/e5_sample.json`, `results/e6_recording_identifiers.json` | `results/e5_summary.json`, `results/revision_audits.json` (Table 14) |
 | E7 | Second provider (`gpt-6.1-terra`, `gpt-6-luna`) on E1 & E2 | `openai_e7.py` | `results/e7_e1_calls_*.jsonl`, `results/e7_e2_calls_*.jsonl` | `results/e7_summary.json` (Table 7) |
 | E8 | 90 boundary probes (short clauses, 4-word phrases, multi-error) across 30 objectives | `e8_short.py`, `revision_audits.py` | `probes_e8.json`, `results/e8_calls_*.jsonl` | `results/e8_summary.json`, `results/e8_by_objective.csv` (Table 8) |
 | E9 | Held-out multi-turn & spoken (synthesized speech) role-plays on 4 unseen scenarios + whole-utterance prompt (`E9-T`, `E9-P`, `E9-S`) | `e9_heldout_multiturn.py` | `probes_e9.json`, `results/e9_calls.jsonl`, `results/e9_repair.jsonl`, `results/e9_validator.jsonl` | `results/e9_summary.json` (Table 9) |
@@ -45,6 +45,7 @@ Additional analyses and verification files:
 - `CoachTurnSchema.json` and `coach_prompt_body.txt`: exact schema and system rubric prompt.
 - `regression_suite.py`: 26 deterministic unit/edge-case fixtures (`results/regression_fixtures.json`), 4,386-case C#/Python parity verification (`results/port_cs_4386.csv`), and 8,572-payload empirical branch scan (`results/regression_summary.json`).
 - `revision_audits.py` and `AUDIT_CODEBOOK.md`: per-objective E8 breakdown (`results/e8_by_objective.csv`), stratified probability audit of frozen R5 by two LLM raters across the full score and retention range (`results/r5_probability_audit.json`, `results/r5_dual_ratings_cache.jsonl`), shared 256-payload E3/E4 labels from a single LLM auditor, not human labels (`results/e3_e4_shared_independent_labels.jsonl`), and 3-stage speech error decomposition + 62-speaker clustered bootstrap CIs (`results/revision_audits.json`).
+- `paired_enforcement_audit.py`: paired quality audit of the displayed output after `G_word` and after E3 repair on the shared 256-payload sample (Section 6.3, Table 12): the same single LLM auditor and criteria as Section 6.2, unflagged payloads unchanged, plus a side-by-side request per flagged output for defects resolved or introduced and valid feedback lost (`results/paired_enforcement_labels.jsonl`, `results/paired_enforcement_audit.json`). From the cached labels it runs offline.
 - `sensitivity.py` (Table 6, `results/sensitivity.json`), `ci_extra.py` (`results/ci_extra.json`), `review_extra.py` (`results/review_extra.json`), `figures.py`, and `fig_architecture.py` (Figs. 1–3).
 
 ## Reproducing all tables, figures, and regression checks (offline, no API calls)
@@ -67,10 +68,11 @@ python e9_extra_counts.py           # E9 extra counts in Section 5.9 (unparsed f
 python baseline_repair.py analyze      # E3 re-prompting repair (Table 10 base)
 python validator_e6.py analyze         # E4 Gemini validators (Table 11 base)
 python judge_openai.py analyze         # E4 OpenAI validators (Table 11 base)
-python speech_e4.py analyze            # E5 synthesized speech (Table 12 base)
-python speechocean_e5.py analyze       # E6 real learner speech (Table 13 base)
+python speech_e4.py analyze            # E5 synthesized speech (Table 13 base)
+python speechocean_e5.py analyze       # E6 real learner speech (Table 14 base)
 python ci_extra.py                     # Cluster bootstrap CIs for E3-E6
-python revision_audits.py              # Tables 8, 10-13 extended metrics, R5 IPW audit, E8 CSV, speaker CIs
+python revision_audits.py              # Tables 8, 10-14 extended metrics, R5 IPW audit (incl. rate among valid corrections), E8 CSV, speaker CIs
+python paired_enforcement_audit.py     # Section 6.3 / Table 12 paired quality audit (from cached labels)
 python figures.py                      # Regenerates figures/fig2_scores.png and figures/fig3_credit.png
 python fig_architecture.py             # Regenerates figures/fig1_architecture.png
 ```

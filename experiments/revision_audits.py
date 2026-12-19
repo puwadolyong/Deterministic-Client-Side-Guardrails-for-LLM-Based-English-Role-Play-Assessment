@@ -597,6 +597,8 @@ def part2_r5_stratified_audit(workers=8):
                 "unjustified_hidden_pct": 100.0 * unj_hidden / max(1e-9, w_tot),
                 "valid_hidden_pct": 100.0 * val_hid / max(1e-9, w_tot),
                 "valid_shown_pct": 100.0 * val_shown / max(1e-9, w_tot),
+                # conditional rate: share of the valid corrections (valid_edit) that R5 hid
+                "valid_hidden_among_valid_pct": 100.0 * val_hid / max(1e-9, val_hid + val_shown),
                 "incorrect_retained_pct": 100.0 * inc_ret / max(1e-9, w_tot),
                 "valid_whole_revision_shown_est": round(whole_rev_shown, 1),
                 "valid_whole_revision_hidden_est": round(whole_rev_hid, 1),
@@ -614,7 +616,8 @@ def part2_r5_stratified_audit(workers=8):
                 idxs = rng_b.integers(0, len(h_list), size=len(h_list))
                 bs_sample.extend(h_list[i] for i in idxs)
             br = calc_rates(bs_sample)
-            for k in ("unjustified_passed_pct", "unjustified_passed_ge060_pct", "valid_hidden_pct", "incorrect_retained_pct"):
+            for k in ("unjustified_passed_pct", "unjustified_passed_ge060_pct", "valid_hidden_pct", "incorrect_retained_pct",
+                      "valid_hidden_among_valid_pct"):
                 boots[k].append(br[k])
 
         cis = {k: [round(float(np.percentile(v, 2.5)), 2), round(float(np.percentile(v, 97.5)), 2)] for k, v in boots.items()}

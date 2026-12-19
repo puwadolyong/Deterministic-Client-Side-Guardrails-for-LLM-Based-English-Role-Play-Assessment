@@ -1,0 +1,167 @@
+{
+  "auditor": "gemini-3.8-flash",
+  "label_source": "single LLM auditor, temperature 0 (not human raters)",
+  "n_flagged": 128,
+  "n_unflagged": 128,
+  "repair_trials_per_payload": 3,
+  "auditor_retest_on_flagged_raw": {
+    "any_defect_agreement_pct": 97.7,
+    "formal_defect_agreement_pct": 97.7,
+    "raw_any_first": 118,
+    "raw_any_retest": 119
+  },
+  "arms": {
+    "raw": {
+      "flagged_any_defect": 118.0,
+      "flagged_formal": 113.0,
+      "flagged_beyond_rule": 5.0,
+      "all256_any_defect": 126.0,
+      "all256_any_defect_pct": 49.2,
+      "all256_formal_pct": 44.5,
+      "all256_beyond_rule_pct": 4.7
+    },
+    "G_word": {
+      "flagged_any_defect": 1.0,
+      "flagged_formal": 0.0,
+      "flagged_beyond_rule": 1.0,
+      "all256_any_defect": 9.0,
+      "all256_any_defect_pct": 3.5,
+      "all256_formal_pct": 0.4,
+      "all256_beyond_rule_pct": 3.1
+    },
+    "repair": {
+      "flagged_any_defect": 5.33,
+      "flagged_formal": 2.67,
+      "flagged_beyond_rule": 2.67,
+      "all256_any_defect": 13.33,
+      "all256_any_defect_pct": 5.2,
+      "all256_formal_pct": 1.4,
+      "all256_beyond_rule_pct": 3.8
+    }
+  },
+  "unflagged_unchanged": {
+    "any": 8,
+    "formal": 1,
+    "beyond_rule": 7
+  },
+  "transitions_vs_raw_label": {
+    "G_word": {
+      "defect_removed": 117.0,
+      "defect_added": 0.0,
+      "formal_removed": 113.0,
+      "formal_added": 0.0
+    },
+    "repair": {
+      "defect_removed": 113.0,
+      "defect_added": 0.33,
+      "formal_removed": 110.33,
+      "formal_added": 0.0
+    }
+  },
+  "transitions_vs_retest_label": {
+    "G_word": {
+      "defect_removed": 118.0,
+      "defect_added": 0.0,
+      "formal_removed": 112.0,
+      "formal_added": 0.0
+    },
+    "repair": {
+      "defect_removed": 114.0,
+      "defect_added": 0.33,
+      "formal_removed": 109.33,
+      "formal_added": 0.0
+    }
+  },
+  "paired_audit": {
+    "G_word": {
+      "defect_resolved": 124.0,
+      "new_defect_introduced": 0.0,
+      "valid_credit_lost": 1.0,
+      "valid_correction_lost": 2.0,
+      "valid_score_lost": 0.0,
+      "valid_other_feedback_lost": 0.0,
+      "any_valid_feedback_lost": 3.0,
+      "any_valid_feedback_lost_pct_of_flagged": 2.3,
+      "new_defect_pct_of_flagged": 0.0,
+      "defect_resolved_pct_of_flagged": 96.9
+    },
+    "repair": {
+      "defect_resolved": 126.33,
+      "new_defect_introduced": 0.0,
+      "valid_credit_lost": 0.0,
+      "valid_correction_lost": 1.0,
+      "valid_score_lost": 0.0,
+      "valid_other_feedback_lost": 0.0,
+      "any_valid_feedback_lost": 1.0,
+      "any_valid_feedback_lost_pct_of_flagged": 0.8,
+      "new_defect_pct_of_flagged": 0.0,
+      "defect_resolved_pct_of_flagged": 98.7
+    }
+  },
+  "paired_diff_repair_minus_G_word_on_flagged": {
+    "defect_resolved": {
+      "diff_pct_points": 1.8,
+      "ci95": [
+        -0.5,
+        4.9
+      ]
+    },
+    "new_defect_introduced": {
+      "diff_pct_points": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "any_valid_feedback_lost": {
+      "diff_pct_points": -1.6,
+      "ci95": [
+        -4.4,
+        0.8
+      ]
+    },
+    "defect_left_single_audit": {
+      "diff_pct_points": 3.4,
+      "ci95": [
+        0.5,
+        6.8
+      ]
+    }
+  },
+  "G_word_feedback_lost_by_rule": {
+    "R5": {
+      "n": 17,
+      "lost": 2
+    },
+    "R4": {
+      "n": 109,
+      "lost": 1
+    },
+    "R3": {
+      "n": 16,
+      "lost": 0
+    }
+  },
+  "G_word_flagged_unchanged_payloads": 0,
+  "defects_left_counts": {
+    "G_word_payloads": 1,
+    "repair_trials": 16,
+    "repair_trials_n": 384,
+    "repair_payloads_with_any": 9
+  },
+  "new_defect_counts_single_audit": {
+    "G_word_payloads": 0,
+    "repair_trials": 1
+  },
+  "paired_feedback_lost_counts": {
+    "G_word_payloads": 3,
+    "repair_trials": 3
+  },
+  "conservative_feedback_lost": {
+    "flagged_payloads_labelled_clean": 10,
+    "G_word_payloads": 10,
+    "G_word_pct": 7.8,
+    "repair_trials": 30,
+    "repair_pct": 7.8
+  }
+}
