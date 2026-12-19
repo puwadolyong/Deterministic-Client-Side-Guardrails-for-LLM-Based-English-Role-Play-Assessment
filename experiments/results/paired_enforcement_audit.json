@@ -72,6 +72,11 @@
       "formal_added": 0.0
     }
   },
+  "bootstrap": {
+    "unit": "scripted utterance (E1) or probe (E2) behind each flagged payload",
+    "n_clusters": 36,
+    "replicates": 10000
+  },
   "paired_audit": {
     "G_word": {
       "defect_resolved": 124.0,
@@ -102,8 +107,8 @@
     "defect_resolved": {
       "diff_pct_points": 1.8,
       "ci95": [
-        -0.5,
-        4.9
+        -0.9,
+        5.6
       ]
     },
     "new_defect_introduced": {
@@ -116,15 +121,15 @@
     "any_valid_feedback_lost": {
       "diff_pct_points": -1.6,
       "ci95": [
-        -4.4,
-        0.8
+        -5.1,
+        1.0
       ]
     },
     "defect_left_single_audit": {
       "diff_pct_points": 3.4,
       "ci95": [
         0.5,
-        6.8
+        7.4
       ]
     }
   },
@@ -149,6 +154,13 @@
     "repair_trials_n": 384,
     "repair_payloads_with_any": 9
   },
+  "repair_defect_kinds_trials": {
+    "classA_bad_edit": 6,
+    "classA_objective": 1,
+    "classD_bad_edit": 1,
+    "fragment_bad_edit": 1,
+    "fragment_bad_edit_turn_left": 7
+  },
   "new_defect_counts_single_audit": {
     "G_word_payloads": 0,
     "repair_trials": 1
@@ -161,7 +173,7 @@
     "flagged_payloads_labelled_clean": 10,
     "G_word_payloads": 10,
     "G_word_pct": 7.8,
-    "repair_trials": 30,
-    "repair_pct": 7.8
+    "repair_trials": 32,
+    "repair_pct": 8.3
   }
 }

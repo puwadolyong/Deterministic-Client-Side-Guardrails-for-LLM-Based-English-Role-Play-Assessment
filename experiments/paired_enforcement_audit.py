@@ -123,11 +123,23 @@ def derived_defects(lbl, item, payload):
     return {"formal": formal, "beyond": beyond, "any": formal or beyond}
 
 
-def boot_ci(per_payload_diffs, n_boot=10000, seed=20261219):
-    """Percentile CI of a mean over payloads (repair trials already averaged within payload)."""
+def boot_ci(per_payload_diffs, clusters, n_boot=10000, seed=20261219):
+    """Percentile CI of the mean over payloads (repair trials averaged within payload), resampling clusters:
+    the scripted utterance (E1) or probe (E2) behind each payload, as the cluster bootstrap of Section 4 does."""
+    groups = defaultdict(list)
+    for d, c in zip(per_payload_diffs, clusters):
+        groups[c].append(d)
+    keys = sorted(groups)
     rng = random.Random(seed)
-    n = len(per_payload_diffs)
-    means = sorted(sum(per_payload_diffs[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_boot))
+    means = []
+    for _ in range(n_boot):
+        tot = cnt = 0
+        for _ in keys:
+            g = groups[keys[rng.randrange(len(keys))]]
+            tot += sum(g)
+            cnt += len(g)
+        means.append(tot / cnt)
+    means.sort()
     return [round(100 * means[int(0.025 * n_boot)], 1), round(100 * means[int(0.975 * n_boot) - 1], 1)]
 
 
@@ -219,7 +231,7 @@ def main(workers=8):
         g_p = cache[f"paired|G_word|{x['uid']}"]
         r_d = [single(f"single|repair{t}|{x['uid']}", x, rr) for t, rr in sorted(rep[x["uid"]])]
         r_p = [cache[f"paired|repair{t}|{x['uid']}"] for t, _ in sorted(rep[x["uid"]])]
-        per.append({"uid": x["uid"], "violations": x["violations"], "fired": x["g_fired"], "raw": raw_d, "retest": rt_d,
+        per.append({"uid": x["uid"], "cluster": f"{x['exp']}|{x['scenario']}|{x['text']}", "violations": x["violations"], "fired": x["g_fired"], "raw": raw_d, "retest": rt_d,
                     "G": g_d, "Gp": g_p, "R": r_d, "Rp": r_p})
 
     unflagged = [derived_defects(raw_lbl[x["uid"]], x, x["raw"]) for x in conforming]
@@ -284,13 +296,16 @@ def main(workers=8):
         d["defect_resolved_pct_of_flagged"] = round(100 * d["defect_resolved"] / nF, 1)
         pa[name] = d
     # paired differences repair - G_word over flagged payloads, payload-clustered bootstrap
+    clus = [p["cluster"] for p in per]
     diffs = {}
     for k in ["defect_resolved", "new_defect_introduced", "any_valid_feedback_lost"]:
         f = (lambda r, k=k: any(r[j] for j in PAIRED_KEYS[2:])) if k == "any_valid_feedback_lost" else (lambda r, k=k: bool(r[k]))
         dd = [sum(f(r) for r in p["Rp"]) / 3 - f(p["Gp"]) for p in per]
-        diffs[k] = {"diff_pct_points": round(100 * sum(dd) / nF, 1), "ci95": boot_ci(dd)}
+        diffs[k] = {"diff_pct_points": round(100 * sum(dd) / nF, 1), "ci95": boot_ci(dd, clus)}
     dd = [sum(d["any"] for d in p["R"]) / 3 - p["G"]["any"] for p in per]
-    diffs["defect_left_single_audit"] = {"diff_pct_points": round(100 * sum(dd) / nF, 1), "ci95": boot_ci(dd)}
+    diffs["defect_left_single_audit"] = {"diff_pct_points": round(100 * sum(dd) / nF, 1), "ci95": boot_ci(dd, clus)}
+    out["bootstrap"] = {"unit": "scripted utterance (E1) or probe (E2) behind each flagged payload",
+                        "n_clusters": len(set(clus)), "replicates": 10000}
     out["paired_audit"] = pa
     out["paired_diff_repair_minus_G_word_on_flagged"] = diffs
 
@@ -307,24 +322,34 @@ def main(workers=8):
         "G_word_payloads": sum(p["G"]["any"] for p in per),
         "repair_trials": sum(d["any"] for p in per for d in p["R"]), "repair_trials_n": 3 * nF,
         "repair_payloads_with_any": sum(any(d["any"] for d in p["R"]) for p in per)}
+    kinds = defaultdict(int)
+    for x, p in zip(flagged, per):
+        for (t, _), d in zip(sorted(rep[x["uid"]]), p["R"]):
+            if not d["any"]:
+                continue
+            lb = cache[f"single|repair{t}|{x['uid']}"]
+            kind = ("fragment_" if x["cls"] == "C" else f"class{x['cls']}_") + (
+                "bad_edit" if lb["unflagged_error_or_bad_edit"] or lb["formal_rubric_defect"] else "objective")
+            kinds[kind + ("_turn_left" if x["text"] == "Turn left" else "")] += 1
+    out["repair_defect_kinds_trials"] = dict(sorted(kinds.items()))
     out["new_defect_counts_single_audit"] = {
         "G_word_payloads": sum((not p["raw"]["any"]) and p["G"]["any"] for p in per),
         "repair_trials": sum((not p["raw"]["any"]) and d["any"] for p in per for d in p["R"])}
     out["paired_feedback_lost_counts"] = {
         "G_word_payloads": sum(any(p["Gp"][k] for k in PAIRED_KEYS[2:]) for p in per),
         "repair_trials": sum(any(r[k] for k in PAIRED_KEYS[2:]) for p in per for r in p["Rp"])}
-    # conservative count: every withdrawn credit or changed correction on a payload that the Section 6.2 labels
-    # call defect-free counts as valid feedback lost, whatever the side-by-side judgment says
+    # conservative count (an upper bound): an output loses valid feedback if the side-by-side judgment says so, or if
+    # it withdrew a credit or changed the correction of a payload that the Section 6.2 labels call defect-free
     cons_g = cons_r = clean = 0
+    lost = lambda r: any(r[k] for k in PAIRED_KEYS[2:])
     for x, p in zip(flagged, per):
-        if p["raw"]["any"]:
-            continue
-        clean += 1
         rv = G.raw_view(x["raw"])
+        is_clean = not p["raw"]["any"]
+        clean += is_clean
         def changed(view):
-            return bool(set(rv["quests"]) - set(view["quests"])) or rv["correction"] != view["correction"]
-        cons_g += changed(G.guard(x["raw"], x["text"])[0])
-        cons_r += sum(changed(G.raw_view(rr)) for _, rr in rep[x["uid"]])
+            return is_clean and (bool(set(rv["quests"]) - set(view["quests"])) or rv["correction"] != view["correction"])
+        cons_g += changed(G.guard(x["raw"], x["text"])[0]) or lost(p["Gp"])
+        cons_r += sum(changed(G.raw_view(rr)) or lost(pr) for (_, rr), pr in zip(sorted(rep[x["uid"]]), p["Rp"]))
     out["conservative_feedback_lost"] = {"flagged_payloads_labelled_clean": clean, "G_word_payloads": cons_g,
                                          "G_word_pct": round(100 * cons_g / nF, 1), "repair_trials": cons_r,
                                          "repair_pct": round(100 * cons_r / (3 * nF), 1)}
